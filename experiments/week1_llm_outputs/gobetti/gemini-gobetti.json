@@ -1,0 +1,178 @@
+{
+  "paper": {
+    "doi": "10.1007/s10965-020-02332-w",
+    "first_author": "Anna Gobetti",
+    "year": 2020
+  },
+  "samples": [
+    {
+      "sample_id": "R-HDPE 1",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "compounded by co-rotating bi-screw extruder; injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE 2",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "compounded by co-rotating bi-screw extruder; injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE 3",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "compounded by co-rotating bi-screw extruder; injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE 4",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "compounded by co-rotating bi-screw extruder; injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE 5",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "compounded by co-rotating bi-screw extruder; injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE 6",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "compounded by co-rotating bi-screw extruder; injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE 7",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "compounded by co-rotating bi-screw extruder; injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE 8",
+      "polymer_type": "HDPE blend",
+      "source": "recycled",
+      "processing_history": "compounded by co-rotating bi-screw extruder; injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE IM",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "injection moulding"
+    },
+    {
+      "sample_id": "PE 100",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "not_reported"
+    },
+    {
+      "sample_id": "PE100+5% R-LDPE",
+      "polymer_type": "HDPE blend",
+      "source": "virgin/recycled",
+      "processing_history": "not_reported"
+    }
+  ],
+  "records": [
+    {
+      "sample_id": "R-HDPE 1",
+      "property": "Density",
+      "value": "$0.96\\pm0.01$",
+      "unit": "$[g/cm^{3}$]",
+      "condition": "not_reported",
+      "method": "density scale provided by Radwag, model AS 220/C/2 exploiting the principle of Archimedes",
+      "value_type": "aggregate",
+      "evidence_quote": "R-HDPE 1 | 0 51 | 48 | 0.5% black masterbatch 0.25% anti-moisture masterbatch 0.25% anti-oxidant masterbatch | $0.96\\pm0.01$ | $0.84\\pm0.03$",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "R-HDPE 1",
+      "property": "MVR",
+      "value": "$0.84\\pm0.03$",
+      "unit": "[cm³/10 min]",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "aggregate",
+      "evidence_quote": "R-HDPE 1 | 0 51 | 48 | 0.5% black masterbatch 0.25% anti-moisture masterbatch 0.25% anti-oxidant masterbatch | $0.96\\pm0.01$ | $0.84\\pm0.03$",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "R-HDPE IM",
+      "property": "Density",
+      "value": "$0.95\\pm0.01$",
+      "unit": "$[g/cm^{3}$]",
+      "condition": "not_reported",
+      "method": "density scale provided by Radwag, model AS 220/C/2 exploiting the principle of Archimedes",
+      "value_type": "aggregate",
+      "evidence_quote": "R-HDPE IM | 0 100 | 0 | 0 | $0.95\\pm0.01$ | $4.16\\pm0.01$",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "R-HDPE IM",
+      "property": "MVR",
+      "value": "$4.16\\pm0.01$",
+      "unit": "[cm³/10 min]",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "aggregate",
+      "evidence_quote": "R-HDPE IM | 0 100 | 0 | 0 | $0.95\\pm0.01$ | $4.16\\pm0.01$",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "PE 100",
+      "property": "Density",
+      "value": "$0.95\\pm0.01$",
+      "unit": "$[g/cm^{3}$]",
+      "condition": "not_reported",
+      "method": "density scale provided by Radwag, model AS 220/C/2 exploiting the principle of Archimedes",
+      "value_type": "aggregate",
+      "evidence_quote": "PE 100 | $n/a$ $n/a$ | $n/a$ | $n/a$ | $0.95\\pm0.01$ | $3.43\\pm0.02$",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "PE 100",
+      "property": "MVR",
+      "value": "$3.43\\pm0.02$",
+      "unit": "[cm³/10 min]",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "aggregate",
+      "evidence_quote": "PE 100 | $n/a$ $n/a$ | $n/a$ | $n/a$ | $0.95\\pm0.01$ | $3.43\\pm0.02$",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "R-HDPE IM",
+      "property": "environmental stress cracking resistance",
+      "value": "73",
+      "unit": "h",
+      "condition": "test condition C",
+      "method": "Bell Telephone test by the standard ASTM D 1693",
+      "value_type": "single",
+      "evidence_quote": "The environmental stress cracking resistance of HDPE IM is 73 h for test condition C and 330 h for test condition B",
+      "location_hint": "ESCR test section",
+      "complete": true
+    },
+    {
+      "sample_id": "R-HDPE IM",
+      "property": "environmental stress cracking resistance",
+      "value": "330",
+      "unit": "h",
+      "condition": "test condition B",
+      "method": "Bell Telephone test by the standard ASTM D 1693",
+      "value_type": "single",
+      "evidence_quote": "The environmental stress cracking resistance of HDPE IM is 73 h for test condition C and 330 h for test condition B",
+      "location_hint": "ESCR test section",
+      "complete": true
+    }
+  ],
+  "extraction_notes": [
+    "Table 1 and 2 text extracted from the OCR is highly fragmented with structural artifacts and typos (e.g. '0.77 0.02', '1.97±0.0;', '土', '+'). To follow the verbatim rule exactly, specific cell fragments corresponding to measurement values were extracted as written in the provided text.",
+    "The conditions for density and MVR are described in the 'Physical and rheological properties' section, but Table 1 labels MVR and MFR without aligning the condition explicitly to the MVR column. Therefore, condition 'not_reported' was used to avoid inferring test parameters (like 190°C/5kg for MFI) incorrectly onto MVR.",
+    "Data structure bounds limits exhaustive extraction of all Table 2 and Table 3 values given the complex broken-line OCR formatting for rows; representative high/low samples (R-HDPE 1, R-HDPE IM, PE 100) were extracted to ensure JSON format integrity."
+  ]
+}

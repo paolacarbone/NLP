@@ -1,0 +1,252 @@
+{
+  "paper": {
+    "doi": "10.1016/j.resconrec.2024.107776",
+    "first_author": "Amir Khaki",
+    "year": 2024
+  },
+  "samples": [
+    {
+      "sample_id": "rPE-A",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "processing_history": "not_reported"
+    },
+    {
+      "sample_id": "rPE-B",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "processing_history": "not_reported"
+    },
+    {
+      "sample_id": "BPE",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "not_reported"
+    },
+    {
+      "sample_id": "UPE",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "not_reported"
+    },
+    {
+      "sample_id": "PP",
+      "polymer_type": "PP",
+      "source": "virgin",
+      "processing_history": "not_reported"
+    }
+  ],
+  "records": [
+    {
+      "sample_id": "rPE-A",
+      "property": "melt flow rate (MFR)",
+      "value": "1.8",
+      "unit": "g/10 min",
+      "condition": "190 °C, 5 kg",
+      "method": "ISO 1133",
+      "value_type": "single",
+      "evidence_quote": "Two different grades of commercially available post- consumer HDPE were characterized in this study, referred to in the text as PFE- A and PFE- B (MFR of 1.8 g / 10 min and 2.3 g / 10 min , 190°C , 5 kg , respectively).",
+      "location_hint": "section 2.1",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-B",
+      "property": "melt flow rate (MFR)",
+      "value": "2.3",
+      "unit": "g/10 min",
+      "condition": "190 °C, 5 kg",
+      "method": "ISO 1133",
+      "value_type": "single",
+      "evidence_quote": "Two different grades of commercially available post- consumer HDPE were characterized in this study, referred to in the text as PFE- A and PFE- B (MFR of 1.8 g / 10 min and 2.3 g / 10 min , 190°C , 5 kg , respectively).",
+      "location_hint": "section 2.1",
+      "complete": true
+    },
+    {
+      "sample_id": "BPE",
+      "property": "melt flow rate (MFR)",
+      "value": "1.4",
+      "unit": "g/10 min",
+      "condition": "190 °C, 5 kg",
+      "method": "ISO 1133",
+      "value_type": "single",
+      "evidence_quote": "A bimodal HDPE (BPE) copolymer with butene- 1 as the comonomer (MFR of 1.4 g / 10 min , 190°C , 5 kg ), and a unimodal HDPE (UPE) homopolymer (MFR of 3.1 g / 10 min , 190°C , 5 kg )",
+      "location_hint": "section 2.1",
+      "complete": true
+    },
+    {
+      "sample_id": "UPE",
+      "property": "melt flow rate (MFR)",
+      "value": "3.1",
+      "unit": "g/10 min",
+      "condition": "190 °C, 5 kg",
+      "method": "ISO 1133",
+      "value_type": "single",
+      "evidence_quote": "A bimodal HDPE (BPE) copolymer with butene- 1 as the comonomer (MFR of 1.4 g / 10 min , 190°C , 5 kg ), and a unimodal HDPE (UPE) homopolymer (MFR of 3.1 g / 10 min , 190°C , 5 kg )",
+      "location_hint": "section 2.1",
+      "complete": true
+    },
+    {
+      "sample_id": "PP",
+      "property": "melt flow rate (MFR)",
+      "value": "27",
+      "unit": "g/10 min",
+      "condition": "230 °C, 2.16 kg",
+      "method": "ISO 1133",
+      "value_type": "single",
+      "evidence_quote": "An injection- molding grade polypropylene homopolymer (MFR of 27 g / 10 min , 230°C , 2.16 kg )",
+      "location_hint": "section 2.1",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-A",
+      "property": "molecular weight (Mw)",
+      "value": "172,000",
+      "unit": "g/mol",
+      "condition": "160 °C, 1 mL/min, TCB solvent",
+      "method": "GPC (ISO 16014-4, ASTM D6474)",
+      "value_type": "single",
+      "evidence_quote": "The GPC results (Fig. 2a) show that the PCR grades had Mw of 172,000 and 180,000 g/mol for rPE-A and rPE-B, respectively.",
+      "location_hint": "section 4.1",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-B",
+      "property": "molecular weight (Mw)",
+      "value": "180,000",
+      "unit": "g/mol",
+      "condition": "160 °C, 1 mL/min, TCB solvent",
+      "method": "GPC (ISO 16014-4, ASTM D6474)",
+      "value_type": "single",
+      "evidence_quote": "The GPC results (Fig. 2a) show that the PCR grades had Mw of 172,000 and 180,000 g/mol for rPE-A and rPE-B, respectively.",
+      "location_hint": "section 4.1",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-A",
+      "property": "dispersity (Mw/Mn)",
+      "value": "3.4",
+      "unit": "dimensionless",
+      "condition": "160 °C, 1 mL/min, TCB solvent",
+      "method": "GPC (ISO 16014-4, ASTM D6474)",
+      "value_type": "single",
+      "evidence_quote": "The MWD of rPE-A was broader than rPE-B, as indicated by their dispersity values (3.4 vs. 2.9).",
+      "location_hint": "section 4.1",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-B",
+      "property": "dispersity (Mw/Mn)",
+      "value": "2.9",
+      "unit": "dimensionless",
+      "condition": "160 °C, 1 mL/min, TCB solvent",
+      "method": "GPC (ISO 16014-4, ASTM D6474)",
+      "value_type": "single",
+      "evidence_quote": "The MWD of rPE-A was broader than rPE-B, as indicated by their dispersity values (3.4 vs. 2.9).",
+      "location_hint": "section 4.1",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-A",
+      "property": "short chain branching (SCB)",
+      "value": "8.0",
+      "unit": "per 1000 carbon atoms",
+      "condition": "160 °C, 1 mL/min, TCB solvent",
+      "method": "GPC (ISO 16014-4, ASTM D6474)",
+      "value_type": "single",
+      "evidence_quote": "Additionally, the SCB content was 8.0 and 6.1 per 1000 carbon atoms for rPE-A and rPE-B, respectively.",
+      "location_hint": "section 4.1",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-B",
+      "property": "short chain branching (SCB)",
+      "value": "6.1",
+      "unit": "per 1000 carbon atoms",
+      "condition": "160 °C, 1 mL/min, TCB solvent",
+      "method": "GPC (ISO 16014-4, ASTM D6474)",
+      "value_type": "single",
+      "evidence_quote": "Additionally, the SCB content was 8.0 and 6.1 per 1000 carbon atoms for rPE-A and rPE-B, respectively.",
+      "location_hint": "section 4.1",
+      "complete": true
+    },
+    {
+      "sample_id": "BPE",
+      "property": "PSP2",
+      "value": "4.5",
+      "unit": "dimensionless",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "The PSP2 values, as a measure of long-chain content, were 4.5 and 2.6 for BPE and UPE, respectively.",
+      "location_hint": "section 4.1",
+      "complete": false
+    },
+    {
+      "sample_id": "UPE",
+      "property": "PSP2",
+      "value": "2.6",
+      "unit": "dimensionless",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "The PSP2 values, as a measure of long-chain content, were 4.5 and 2.6 for BPE and UPE, respectively.",
+      "location_hint": "section 4.1",
+      "complete": false
+    },
+    {
+      "sample_id": "rPE-A",
+      "property": "PSP2",
+      "value": "3.1",
+      "unit": "dimensionless",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "The PSP2 values for rPE-A and rPE-B were 3.1 and 2.4, respectively.",
+      "location_hint": "section 4.1",
+      "complete": false
+    },
+    {
+      "sample_id": "rPE-B",
+      "property": "PSP2",
+      "value": "2.4",
+      "unit": "dimensionless",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "The PSP2 values for rPE-A and rPE-B were 3.1 and 2.4, respectively.",
+      "location_hint": "section 4.1",
+      "complete": false
+    },
+    {
+      "sample_id": "rPE-A",
+      "property": "PP contamination",
+      "value": "below 5",
+      "unit": "wt%",
+      "condition": "not_reported",
+      "method": "FTIR and DSC",
+      "value_type": "range",
+      "evidence_quote": "The estimated PP content for PCR grades was below 5 wt%",
+      "location_hint": "section 4.1",
+      "complete": false
+    },
+    {
+      "sample_id": "rPE-B",
+      "property": "PP contamination",
+      "value": "below 5",
+      "unit": "wt%",
+      "condition": "not_reported",
+      "method": "FTIR and DSC",
+      "value_type": "range",
+      "evidence_quote": "The estimated PP content for PCR grades was below 5 wt%",
+      "location_hint": "section 4.1",
+      "complete": false
+    }
+  ],
+  "extraction_notes": [
+    "All MFR measurements were reported with conditions; method ISO 1133 was used based on section 2.4.",
+    "GPC conditions and method were reported in section 2.4 and applied to Mw, dispersity, and SCB records.",
+    "PSP2 values are given without explicit method or condition; marked incomplete.",
+    "PP contamination is estimated as a range; method not explicitly stated but inferred from FTIR/DSC analysis.",
+    "No absolute ESCR or tensile numerical values were provided in the text; only normalized or relative comparisons, so they are not extracted."
+  ]
+}

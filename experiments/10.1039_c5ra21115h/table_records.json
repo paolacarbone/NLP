@@ -1,0 +1,11 @@
+{
+  "paper": {
+    "doi": "10.1039/c5ra21115h"
+  },
+  "source": "tables",
+  "model": "llama3.1:8b-ctx",
+  "tables": 0,
+  "records": [],
+  "extraction_notes": [],
+  "usage": {}
+}

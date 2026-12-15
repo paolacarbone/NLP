@@ -1,0 +1,230 @@
+{
+  "model": "llama-3.3-70b-versatile",
+  "provider": "https://api.groq.com/openai/v1",
+  "when": "2026-08-12T22:38:45",
+  "seconds": 277,
+  "papers": [
+    {
+      "paper": "A data-driven analysis of HDPE post-consumer recyclate for sustainable bottle packaging ",
+      "tables": [],
+      "printed": 0,
+      "extracted": 0
+    },
+    {
+      "paper": "Application of short-term methods to estimate the environmental stress cracking resistance of recycled HDPE",
+      "tables": [
+        {
+          "number": "1",
+          "page": 3,
+          "values_in_table": 22,
+          "counted_by": "uncertainties",
+          "values_extracted": 36,
+          "coverage": 1.64
+        },
+        {
+          "number": "2",
+          "page": 4,
+          "values_in_table": 44,
+          "counted_by": "uncertainties",
+          "values_extracted": 44,
+          "coverage": 1.0
+        },
+        {
+          "number": "3",
+          "page": 5,
+          "values_in_table": 44,
+          "counted_by": "uncertainties",
+          "values_extracted": 44,
+          "coverage": 1.0
+        }
+      ],
+      "printed": 110,
+      "extracted": 124,
+      "usage": {
+        "calls": 3,
+        "tokens": 12654,
+        "cost_usd": 0.009349,
+        "seconds": 71.9
+      }
+    },
+    {
+      "paper": "Assessment of Commercially Available Polyethylene Recyclates for Blow Molding Applications by a Novel Environmental Stress Cracking Method",
+      "tables": [
+        {
+          "number": "1",
+          "page": 8,
+          "values_in_table": 16,
+          "counted_by": "uncertainties",
+          "values_extracted": 16,
+          "coverage": 1.0
+        },
+        {
+          "number": "2",
+          "page": 10,
+          "values_in_table": 20,
+          "counted_by": "uncertainties",
+          "values_extracted": 37,
+          "coverage": 1.85
+        }
+      ],
+      "printed": 36,
+      "extracted": 53,
+      "usage": {
+        "calls": 2,
+        "tokens": 5264,
+        "cost_usd": 0.003867,
+        "seconds": 6.2
+      }
+    },
+    {
+      "paper": "Characterization of Composition and Structure–Property Relationships of Commercial Post-Consumer Polyethylene and Polypropylene Recyclates",
+      "tables": [
+        {
+          "number": "1",
+          "page": 2,
+          "values_in_table": 54,
+          "counted_by": "numbers",
+          "values_extracted": 30,
+          "coverage": 0.56
+        },
+        {
+          "number": "2",
+          "page": 3,
+          "values_in_table": 42,
+          "counted_by": "numbers",
+          "values_extracted": 32,
+          "coverage": 0.76
+        },
+        {
+          "number": "3",
+          "page": 11,
+          "values_in_table": 75,
+          "counted_by": "numbers",
+          "values_extracted": 60,
+          "coverage": 0.8
+        }
+      ],
+      "printed": 171,
+      "extracted": 122,
+      "usage": {
+        "calls": 3,
+        "tokens": 10712,
+        "cost_usd": 0.007958,
+        "seconds": 125.1
+      }
+    },
+    {
+      "paper": "Defining quality by quantifying degradation in the mechanical recycling of polyethylene",
+      "tables": [],
+      "printed": 0,
+      "extracted": 0
+    },
+    {
+      "paper": "One step closer to circularity recycling post-consumer PE-HD into shampoo bottles",
+      "tables": [
+        {
+          "number": "1",
+          "page": 7,
+          "values_in_table": 4,
+          "counted_by": "uncertainties",
+          "values_extracted": 4,
+          "coverage": 1.0
+        },
+        {
+          "number": "2",
+          "page": 13,
+          "values_in_table": 15,
+          "counted_by": "uncertainties",
+          "values_extracted": 12,
+          "coverage": 0.8
+        }
+      ],
+      "printed": 19,
+      "extracted": 16,
+      "usage": {
+        "calls": 2,
+        "tokens": 2432,
+        "cost_usd": 0.00166,
+        "seconds": 2.1
+      }
+    },
+    {
+      "paper": "Root causes of post-consumer high-density polyethylene failing in new bottles",
+      "tables": [
+        {
+          "number": "1",
+          "page": 3,
+          "values_in_table": 66,
+          "counted_by": "numbers",
+          "values_extracted": 56,
+          "coverage": 0.85
+        }
+      ],
+      "printed": 66,
+      "extracted": 56,
+      "usage": {
+        "calls": 1,
+        "tokens": 4468,
+        "cost_usd": 0.003355,
+        "seconds": 67.5
+      }
+    },
+    {
+      "paper": "Short- and Long-Term Performance of Pipe Compounds Containing Polyethylene Post-Consumer Recyclates from Packaging Waste",
+      "tables": [
+        {
+          "number": "1",
+          "page": 3,
+          "values_in_table": 12,
+          "counted_by": "numbers",
+          "values_extracted": 12,
+          "coverage": 1.0
+        }
+      ],
+      "printed": 12,
+      "extracted": 12,
+      "usage": {
+        "calls": 1,
+        "tokens": 1223,
+        "cost_usd": 0.000855,
+        "seconds": 1.4
+      }
+    },
+    {
+      "paper": "The effect of PP contamination in recycled high-density polyethylene (rPE-HD) from post-consumer bottle waste and their compatibilization with olefin block copolymer (OBC)",
+      "tables": [
+        {
+          "number": "1",
+          "page": 3,
+          "values_in_table": 11,
+          "counted_by": "numbers",
+          "values_extracted": 4,
+          "coverage": 0.36
+        }
+      ],
+      "printed": 11,
+      "extracted": 4,
+      "usage": {
+        "calls": 1,
+        "tokens": 999,
+        "cost_usd": 0.000653,
+        "seconds": 0.7
+      }
+    },
+    {
+      "paper": "anchoring-ties-improving-environmental-stress-crack-resistance-in-hdpe-with-styrenic-triblock-copolymer",
+      "tables": [],
+      "printed": 0,
+      "extracted": 0
+    }
+  ],
+  "totals": {
+    "papers": 10,
+    "tables": 13,
+    "values_printed": 425,
+    "values_extracted": 387,
+    "coverage": 0.911,
+    "coverage_exact_only": 1.17,
+    "failures": 0
+  }
+}

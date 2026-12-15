@@ -1,0 +1,34 @@
+priority,first_author,year,short_title,doi,access_status,notes
+A,Smith,2024,Data-driven analysis of HDPE PCR for bottle packaging,10.1016/j.resconrec.2024.107538,,"23 resins 56 features; best paper to pilot annotation schema"
+A,McLauchlin,2023,Improving PCR feedstocks for rigid packaging (pilot-scale),10.1016/j.resconrec.2023.107209,,"additives screening to bottle performance"
+A,Khaki,2024,Root causes of PCR HDPE failing in new bottles,10.1016/j.resconrec.2024.107776,,"PP contamination wt%; ESCR vs extrusion cycles; cornerstone failure paper"
+A,Gobetti,2020,Short-term methods to estimate ESCR of recycled HDPE,10.1007/s10965-020-02332-w,,"8 R-HDPE compounds; SIS/SHM/NDR"
+A,Freudenthaler,2023,Novel ESC method for blow-molding PE recyclates,10.3390/polym15010046,,"open access MDPI; same tensile different durability"
+A,Gall,2021,Composition & structure-property of commercial rPE/rPP,10.3390/polym13101574,,"open access MDPI; MFR 0.3-2.5 g/10min; Charpy 12-65 kJ/m2"
+A,Karaagac,2021,PP contamination in rPE-HD + OBC compatibilization,10.1016/j.wasman.2020.10.011,,"controlled contamination scenarios"
+A,Freudenthaler,2022,Pipe compounds with PE post-consumer recyclates,10.3390/polym14081581,,"open access MDPI; blends 25/50/75 m%; tensile n=5"
+A,Patel,2024,Defining quality by quantifying degradation (Vdeg),10.1038/s41467-024-52856-8,,"open access Nature Comms; degradation parameter"
+A,Bichler,2025,Recycling post-consumer PE-HD into shampoo bottles,10.1007/s10163-025-02464-5,,"MFR 0.94±0.01; ~4wt% PP; drop tests"
+B,Khaki,2024,Anchoring ties: styrenic triblock copolymer for ESCR,10.1021/acsapm.4c02936,,
+B,Khaki,2026,Interphase anchoring mechanism for ESCR in rHDPE,10.1016/j.polymer.2026.129623,,"mechanistic sequel"
+B,Jones,2023,Thermomechanical properties of virgin/recycled PP-HDPE blends,10.3390/polym15214200,,"open access MDPI"
+B,Cecon,2024,Application grades of PCR polyolefins from US MRFs,10.1021/acsapm.4c01927,,
+B,Boz Noyan,2024,Blow molding of recycled rigid PE packaging waste,10.1002/pen.26962,,
+B,Boz Noyan,2024,Rheological & functional properties of recycled rigid PE,10.3390/ma17081855,,"open access MDPI"
+B,Boz Noyan,2022,Mechanical & thermal properties of mixed PE fractions,10.1021/acsomega.2c05621,,"open access ACS Omega"
+B,Boz Noyan,2022,Washing post-consumer flexible PE packaging waste,10.3390/recycling7060090,,"open access MDPI; process history"
+B,Boz Noyan,2024,Lab vs large-scale washing of flexible PE waste,10.1002/pen.26674,,
+B,Zhang,2024,Degradation impact of rPE/rPP on blends,10.3390/molecules29184499,,"open access MDPI"
+B,Vazquez,2026,PCR HDPE under realistic mechanical recycling conditions,10.3390/recycling11020026,,"verify DOI"
+B,Fischer,2025,Seasonal input stream fluctuations in HDPE recyclates,10.3390/polym17131828,,"verify DOI; batch variance"
+B,MDPI,2026,Deodorization of recycled HDPE,10.3390/polym18121441,,"verify DOI"
+B,Kucbel,2026,Degradation pathways & additive transformation in PCR HDPE,10.3390/polym18111369,,"verify DOI"
+B,Rose,2024,Formulated HDPE by MAS NMR,10.1039/D4PY00010B,,"from McDonald's main list"
+C,Brandt,2024,GC/MS screening of substances from PCR HDPE,10.3390/recycling9050101,,"volatiles not mechanics"
+C,Juan,2020,Recycled HDPE in PE pipe grade resins,10.1016/j.jclepro.2020.124081,,
+C,Madi,2013,Recycled HDPE blends with virgin iPP,10.1016/j.matdes.2012.10.004,,
+C,Jose,2004,iPP/HDPE blends morphology & crystallisation,10.1016/j.eurpolymj.2004.02.026,,"clean virgin benchmark"
+C,Fang,2013,Waste PP-PE blends with compatibilizer & nano-filler,10.1016/j.compositesb.2013.06.046,,
+C,Parameswaranpillai,2019,PP/HDPE blends & nanocomposites toughness,10.1088/2053-1591/ab18cd,,
+C,Strapasson,2005,Tensile & impact of PP/LDPE blends,10.1016/j.polymertesting.2005.01.001,,
+,Shirkavand,2015,Microstructure vs rheology of broad MWD HDPE,10.1007/s13726-015-0383-7,have PDF,"Miltiades' annotated example; already in corpus/pdfs"

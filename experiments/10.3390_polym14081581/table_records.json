@@ -1,0 +1,162 @@
+{
+  "paper": {
+    "doi": "10.3390/polym14081581"
+  },
+  "source": "tables",
+  "model": "llama3.1:8b-ctx",
+  "tables": 1,
+  "table_coverage": [
+    {
+      "number": "1",
+      "page": 3,
+      "values_in_table": 12,
+      "counted_by": "cells",
+      "values_extracted": 12,
+      "coverage": 1.0
+    }
+  ],
+  "values_printed_in_tables": 12,
+  "records": [
+    {
+      "sample_id": "A25",
+      "property": "PE100-RC content",
+      "value": "75",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row A25, column PE100-RC",
+      "source_table": "1",
+      "evidence": "Table 1, row A25, column PE100-RC",
+      "property_as_written": "PE100-RC content"
+    },
+    {
+      "sample_id": "A25",
+      "property": "rPE-A content",
+      "value": "25",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row A25, column rPE-A",
+      "source_table": "1",
+      "evidence": "Table 1, row A25, column rPE-A",
+      "property_as_written": "rPE-A content"
+    },
+    {
+      "sample_id": "A50",
+      "property": "PE100-RC content",
+      "value": "50",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row A50, column PE100-RC",
+      "source_table": "1",
+      "evidence": "Table 1, row A50, column PE100-RC",
+      "property_as_written": "PE100-RC content"
+    },
+    {
+      "sample_id": "A50",
+      "property": "rPE-A content",
+      "value": "50",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row A50, column rPE-A",
+      "source_table": "1",
+      "evidence": "Table 1, row A50, column rPE-A",
+      "property_as_written": "rPE-A content"
+    },
+    {
+      "sample_id": "A75",
+      "property": "PE100-RC content",
+      "value": "25",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row A75, column PE100-RC",
+      "source_table": "1",
+      "evidence": "Table 1, row A75, column PE100-RC",
+      "property_as_written": "PE100-RC content"
+    },
+    {
+      "sample_id": "A75",
+      "property": "rPE-A content",
+      "value": "75",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row A75, column rPE-A",
+      "source_table": "1",
+      "evidence": "Table 1, row A75, column rPE-A",
+      "property_as_written": "rPE-A content"
+    },
+    {
+      "sample_id": "B25",
+      "property": "PE100-RC content",
+      "value": "75",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row B25, column PE100-RC",
+      "source_table": "1",
+      "evidence": "Table 1, row B25, column PE100-RC",
+      "property_as_written": "PE100-RC content"
+    },
+    {
+      "sample_id": "B25",
+      "property": "rPE-B content",
+      "value": "25",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row B25, column rPE-B",
+      "source_table": "1",
+      "evidence": "Table 1, row B25, column rPE-B",
+      "property_as_written": "rPE-B content"
+    },
+    {
+      "sample_id": "B50",
+      "property": "PE100-RC content",
+      "value": "50",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row B50, column PE100-RC",
+      "source_table": "1",
+      "evidence": "Table 1, row B50, column PE100-RC",
+      "property_as_written": "PE100-RC content"
+    },
+    {
+      "sample_id": "B50",
+      "property": "rPE-B content",
+      "value": "50",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row B50, column rPE-B",
+      "source_table": "1",
+      "evidence": "Table 1, row B50, column rPE-B",
+      "property_as_written": "rPE-B content"
+    },
+    {
+      "sample_id": "B75",
+      "property": "PE100-RC content",
+      "value": "25",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row B75, column PE100-RC",
+      "source_table": "1",
+      "evidence": "Table 1, row B75, column PE100-RC",
+      "property_as_written": "PE100-RC content"
+    },
+    {
+      "sample_id": "B75",
+      "property": "rPE-B content",
+      "value": "75",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row B75, column rPE-B",
+      "source_table": "1",
+      "evidence": "Table 1, row B75, column rPE-B",
+      "property_as_written": "rPE-B content"
+    }
+  ],
+  "extraction_notes": [
+    "Table 1: dropped 6 record(s) with no value"
+  ],
+  "usage": {
+    "calls": 1,
+    "tokens": 2185,
+    "cost_usd": 0.0,
+    "seconds": 147.9
+  }
+}

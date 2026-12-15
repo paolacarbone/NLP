@@ -1,0 +1,284 @@
+{
+  "paper": {
+    "doi": "10.3390/polym15010046"
+  },
+  "made_by": "generated from the reconstructed table grid (pipeline/make_answer_key.py)",
+  "notes": [
+    "Table 1 is transposed — samples are columns",
+    "Table 2 is transposed — samples are columns",
+    "Built from where the words sit on the page, so it is independent of the extractor, the prompt and the model — but not of the grid code itself.",
+    "Covers results tables only. Values stated in prose or figures are not here, so recall against this key is recall against the tables, not the paper."
+  ],
+  "samples": [
+    "rPE-A",
+    "rPE-B",
+    "vPE-1",
+    "vPE-2"
+  ],
+  "records": [
+    {
+      "sample_name": "vPE-1",
+      "property": "(untreated)",
+      "property_as_written": "(untreated) [◦C]",
+      "value": "132.0 ±0.8",
+      "unit": "◦C",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "vPE-2",
+      "property": "(untreated)",
+      "property_as_written": "(untreated) [◦C]",
+      "value": "132.1 ±0.3",
+      "unit": "◦C",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "rPE-A",
+      "property": "(untreated)",
+      "property_as_written": "(untreated) [◦C]",
+      "value": "132.8 ±0.2",
+      "unit": "◦C",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "rPE-B",
+      "property": "(untreated)",
+      "property_as_written": "(untreated) [◦C]",
+      "value": "132.5 ±0.3",
+      "unit": "◦C",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "vPE-1",
+      "property": "(tempered)",
+      "property_as_written": "(tempered) [◦C]",
+      "value": "132.2 ±0.2",
+      "unit": "◦C",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "vPE-2",
+      "property": "(tempered)",
+      "property_as_written": "(tempered) [◦C]",
+      "value": "133.1 ±0.3",
+      "unit": "◦C",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "rPE-A",
+      "property": "(tempered)",
+      "property_as_written": "(tempered) [◦C]",
+      "value": "133.0 ±0.2",
+      "unit": "◦C",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "rPE-B",
+      "property": "(tempered)",
+      "property_as_written": "(tempered) [◦C]",
+      "value": "132.3 ±0.2",
+      "unit": "◦C",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "vPE-2",
+      "property": "212.9 ±1.9",
+      "property_as_written": "212.9 ±1.9",
+      "value": "213.6 ±2.4",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "rPE-A",
+      "property": "212.9 ±1.9",
+      "property_as_written": "212.9 ±1.9",
+      "value": "181.3 ±3.8",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "rPE-B",
+      "property": "212.9 ±1.9",
+      "property_as_written": "212.9 ±1.9",
+      "value": "204.3 ±3.0",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "vPE-2",
+      "property": "215.9 ±0.8",
+      "property_as_written": "215.9 ±0.8",
+      "value": "224.5 ±1.8",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "rPE-A",
+      "property": "215.9 ±0.8",
+      "property_as_written": "215.9 ±0.8",
+      "value": "190.9 ±4.3",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "rPE-B",
+      "property": "215.9 ±0.8",
+      "property_as_written": "215.9 ±0.8",
+      "value": "206.7 ±0.2",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "vPE-1",
+      "property": "Tensile modulus",
+      "property_as_written": "Tensile modulus [MPa]",
+      "value": "977 ±7.2",
+      "unit": "MPa",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "vPE-2",
+      "property": "Tensile modulus",
+      "property_as_written": "Tensile modulus [MPa]",
+      "value": "1020 ±5.6",
+      "unit": "MPa",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "rPE-A",
+      "property": "Tensile modulus",
+      "property_as_written": "Tensile modulus [MPa]",
+      "value": "939 ±3.1",
+      "unit": "MPa",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "rPE-B",
+      "property": "Tensile modulus",
+      "property_as_written": "Tensile modulus [MPa]",
+      "value": "914 ±2.9",
+      "unit": "MPa",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "vPE-1",
+      "property": "Yield stress",
+      "property_as_written": "Yield stress [MPa]",
+      "value": "25.2 ±0.1",
+      "unit": "MPa",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "vPE-2",
+      "property": "Yield stress",
+      "property_as_written": "Yield stress [MPa]",
+      "value": "28.7 ±0.2",
+      "unit": "MPa",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "rPE-A",
+      "property": "Yield stress",
+      "property_as_written": "Yield stress [MPa]",
+      "value": "24.8 ±0.0",
+      "unit": "MPa",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "rPE-B",
+      "property": "Yield stress",
+      "property_as_written": "Yield stress [MPa]",
+      "value": "25.3 ±0.1",
+      "unit": "MPa",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "vPE-1",
+      "property": "Strain at yield",
+      "property_as_written": "Strain at yield [%]",
+      "value": "8.6 ±0.2",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "vPE-2",
+      "property": "Strain at yield",
+      "property_as_written": "Strain at yield [%]",
+      "value": "9.6 ±0.2",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "rPE-A",
+      "property": "Strain at yield",
+      "property_as_written": "Strain at yield [%]",
+      "value": "9.5 ±0.2",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "rPE-B",
+      "property": "Strain at yield",
+      "property_as_written": "Strain at yield [%]",
+      "value": "9.6 ±0.1",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "vPE-1",
+      "property": "Strain at break",
+      "property_as_written": "Strain at break [%]",
+      "value": "31.7 ±3.6",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "vPE-2",
+      "property": "Strain at break",
+      "property_as_written": "Strain at break [%]",
+      "value": "23.9 ±3.7",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "rPE-A",
+      "property": "Strain at break",
+      "property_as_written": "Strain at break [%]",
+      "value": "59.9 ±20.8",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "rPE-B",
+      "property": "Strain at break",
+      "property_as_written": "Strain at break [%]",
+      "value": "39.3 ±1.7",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "vPE-2",
+      "property": "35.9 ±0.8",
+      "property_as_written": "35.9 ±0.8",
+      "value": "46.6 ±6.3",
+      "unit": "",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "rPE-A",
+      "property": "35.9 ±0.8",
+      "property_as_written": "35.9 ±0.8",
+      "value": "23.5 ±3.0",
+      "unit": "",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "rPE-B",
+      "property": "35.9 ±0.8",
+      "property_as_written": "35.9 ±0.8",
+      "value": "26.8 ±1.6",
+      "unit": "",
+      "location": "Table 2"
+    }
+  ]
+}

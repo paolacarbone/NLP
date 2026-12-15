@@ -1,0 +1,491 @@
+{
+"paper": {
+"doi": null,
+"first_author": "McLauchlin",
+"year": null
+},
+"samples": [
+{
+"sample_id": "PCR-Q",
+"polymer_type": "rHDPE",
+"source": "Lyondell Basell",
+"processing_history": "not_reported"
+},
+{
+"sample_id": "PCR-V",
+"polymer_type": "rHDPE",
+"source": "Viridor",
+"processing_history": "not_reported"
+},
+{
+"sample_id": "NAV101",
+"polymer_type": "rLDPE",
+"source": "Borealis",
+"processing_history": "not_reported"
+},
+{
+"sample_id": "1001AV",
+"polymer_type": "LLDPE",
+"source": "ExxonMobil",
+"processing_history": "not_reported"
+},
+{
+"sample_id": "Borsafe™ HE3490-LS-H",
+"polymer_type": "Bimodal PE",
+"source": "Borealis",
+"processing_history": "not_reported"
+},
+{
+"sample_id": "Hostalen CRP100",
+"polymer_type": "HMWPE",
+"source": "Lyondell Basell",
+"processing_history": "not_reported"
+},
+{
+"sample_id": "HIFOR LF1020",
+"polymer_type": "LLDPE",
+"source": "West Lake",
+"processing_history": "not_reported"
+},
+{
+"sample_id": "PE HD10530-LB",
+"polymer_type": "HMWPE",
+"source": "SIBUR",
+"processing_history": "not_reported"
+},
+{
+"sample_id": "Q-XC",
+"polymer_type": "rHDPE",
+"source": "extrusion control",
+"processing_history": "extrusion using a Labtek co-rotating twin screw extruder with barrel and die temperatures set at 190 °C and extruder speed 120 rpm"
+},
+{
+"sample_id": "V-XC",
+"polymer_type": "rHDPE",
+"source": "extrusion control",
+"processing_history": "extrusion using a Labtek co-rotating twin screw extruder with barrel and die temperatures set at 190 °C and extruder speed 120 rpm"
+},
+{
+"sample_id": "Virgin HDPE",
+"polymer_type": "HDPE",
+"source": "Virgin 5502",
+"processing_history": "Extrusion Blow Moulding"
+}
+],
+"records": [
+{
+"sample_id": "PCR-Q",
+"property": "Density",
+"value": "958",
+"unit": "g/cm3",
+"condition": "not_reported",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "PCR-Q | Lyondell Basell | rHDPE | Hostalen QCP 5603 | 958 | 0.40 | 1200 | Not given",
+"location_hint": "Table 1",
+"complete": false
+},
+{
+"sample_id": "PCR-Q",
+"property": "Melt Flow Index",
+"value": "0.40",
+"unit": "g/10min",
+"condition": "190 °C/2.16 kg",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "PCR-Q | Lyondell Basell | rHDPE | Hostalen QCP 5603 | 958 | 0.40 | 1200 | Not given",
+"location_hint": "Table 1",
+"complete": false
+},
+{
+"sample_id": "PCR-Q",
+"property": "Young’s Modulus",
+"value": "1200",
+"unit": "MPa",
+"condition": "not_reported",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "PCR-Q | Lyondell Basell | rHDPE | Hostalen QCP 5603 | 958 | 0.40 | 1200 | Not given",
+"location_hint": "Table 1",
+"complete": false
+},
+{
+"sample_id": "PCR-V",
+"property": "Density",
+"value": "950",
+"unit": "g/cm3",
+"condition": "not_reported",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "PCR-V | Viridor | rHDPE | rHDPE-VPR 020 | 950 | 0.65 | 1000-1500a | Not given",
+"location_hint": "Table 1",
+"complete": false
+},
+{
+"sample_id": "PCR-V",
+"property": "Melt Flow Index",
+"value": "0.65",
+"unit": "g/10min",
+"condition": "190 °C/2.16 kg",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "PCR-V | Viridor | rHDPE | rHDPE-VPR 020 | 950 | 0.65 | 1000-1500a | Not given",
+"location_hint": "Table 1",
+"complete": false
+},
+{
+"sample_id": "PCR-V",
+"property": "Young’s Modulus",
+"value": "1000-1500",
+"unit": "MPa",
+"condition": "not_reported",
+"method": "not_reported",
+"value_type": "range",
+"evidence_quote": "PCR-V | Viridor | rHDPE | rHDPE-VPR 020 | 950 | 0.65 | 1000-1500a | Not given",
+"location_hint": "Table 1",
+"complete": false
+},
+{
+"sample_id": "NAV101",
+"property": "Density",
+"value": "0.925",
+"unit": "g/cm3",
+"condition": "not_reported",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "Borealis | rLDPE | NAV101 | 0.925 | 0.75 | 215 | 230",
+"location_hint": "Table 2",
+"complete": false
+},
+{
+"sample_id": "NAV101",
+"property": "Melt Flow Index",
+"value": "0.75",
+"unit": "g/10min",
+"condition": "190 °C/2.16 kg",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "Borealis | rLDPE | NAV101 | 0.925 | 0.75 | 215 | 230",
+"location_hint": "Table 2",
+"complete": false
+},
+{
+"sample_id": "NAV101",
+"property": "Young’s Modulus",
+"value": "215",
+"unit": "MPa",
+"condition": "not_reported",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "Borealis | rLDPE | NAV101 | 0.925 | 0.75 | 215 | 230",
+"location_hint": "Table 2",
+"complete": false
+},
+{
+"sample_id": "NAV101",
+"property": "Elongation at break",
+"value": "230",
+"unit": "%",
+"condition": "not_reported",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "Borealis | rLDPE | NAV101 | 0.925 | 0.75 | 215 | 230",
+"location_hint": "Table 2",
+"complete": false
+},
+{
+"sample_id": "1001AV",
+"property": "Density",
+"value": "0.918",
+"unit": "g/cm3",
+"condition": "not_reported",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "ExxonMobil | LLDPE | 1001AV | 0.918 | 1.0 | 45 | 550a",
+"location_hint": "Table 2",
+"complete": false
+},
+{
+"sample_id": "1001AV",
+"property": "Melt Flow Index",
+"value": "1.0",
+"unit": "g/10min",
+"condition": "190 °C/2.16 kg",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "ExxonMobil | LLDPE | 1001AV | 0.918 | 1.0 | 45 | 550a",
+"location_hint": "Table 2",
+"complete": false
+},
+{
+"sample_id": "1001AV",
+"property": "Young’s Modulus",
+"value": "45",
+"unit": "MPa",
+"condition": "not_reported",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "ExxonMobil | LLDPE | 1001AV | 0.918 | 1.0 | 45 | 550a",
+"location_hint": "Table 2",
+"complete": false
+},
+{
+"sample_id": "1001AV",
+"property": "Elongation at break",
+"value": "550",
+"unit": "%",
+"condition": "machine direction (MD)",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "ExxonMobil | LLDPE | 1001AV | 0.918 | 1.0 | 45 | 550a",
+"location_hint": "Table 2",
+"complete": false
+},
+{
+"sample_id": "Borsafe™ HE3490-LS-H",
+"property": "Density",
+"value": "0.980",
+"unit": "g/cm3",
+"condition": "not_reported",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "Borealis | Bimodal PE | Borsafe™ HE3490-LS-H | 0.980 | 0.25b | 1100 | 600",
+"location_hint": "Table 2",
+"complete": false
+},
+{
+"sample_id": "Borsafe™ HE3490-LS-H",
+"property": "Melt Flow Index",
+"value": "0.25",
+"unit": "g/10min",
+"condition": "190 °C/5.5 kg",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "Borealis | Bimodal PE | Borsafe™ HE3490-LS-H | 0.980 | 0.25b | 1100 | 600",
+"location_hint": "Table 2",
+"complete": true
+},
+{
+"sample_id": "Hostalen CRP100",
+"property": "Density",
+"value": "0.959",
+"unit": "g/cm3",
+"condition": "not_reported",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "Lyondell Basell | HMWPE | Hostalen CRP100 | 0.959 | 0.05 | 1100 | 650",
+"location_hint": "Table 2",
+"complete": false
+},
+{
+"sample_id": "HIFOR LF1020",
+"property": "Density",
+"value": "0.919",
+"unit": "g/cm3",
+"condition": "not_reported",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "West Lake | LLDPE | HIFOR LF1020 | 0.919 | 1.1 | 186a | 500a",
+"location_hint": "Table 2",
+"complete": false
+},
+{
+"sample_id": "PE HD10530-LB",
+"property": "Melt Flow Index",
+"value": "10",
+"unit": "g/10min",
+"condition": "190 °C/21.6 kg",
+"method": "not_reported",
+"value_type": "single",
+"evidence_quote": "SIBUR | HMWPE | PE HD10530-LB | 0.953 | 10c | Not given | 400",
+"location_hint": "Table 2",
+"complete": true
+},
+{
+"sample_id": "PCR-Q",
+"property": "Young’s Modulus",
+"value": "825 ± 214",
+"unit": "MPa",
+"condition": "23 °C and 50% RH",
+"method": "ASTM D638",
+"value_type": "single",
+"evidence_quote": "The Young’s Moduli of PCR-Q and PCR-V were 825 ± 214 MPa and 973 ±277 MPa respectively",
+"location_hint": "RESULTS AND DISCUSSION, Tensile properties of the PCR formulations",
+"complete": true
+},
+{
+"sample_id": "PCR-V",
+"property": "Young’s Modulus",
+"value": "973 ±277",
+"unit": "MPa",
+"condition": "23 °C and 50% RH",
+"method": "ASTM D638",
+"value_type": "single",
+"evidence_quote": "The Young’s Moduli of PCR-Q and PCR-V were 825 ± 214 MPa and 973 ±277 MPa respectively",
+"location_hint": "RESULTS AND DISCUSSION, Tensile properties of the PCR formulations",
+"complete": true
+},
+{
+"sample_id": "PCR-V",
+"property": "elongation to break",
+"value": "206",
+"unit": "%",
+"condition": "23 °C and 50% RH",
+"method": "ASTM D638",
+"value_type": "single",
+"evidence_quote": "elongation to break of PCR-V (206%) was three times that of PCR-Q (71%)",
+"location_hint": "RESULTS AND DISCUSSION, Tensile properties of the PCR formulations",
+"complete": true
+},
+{
+"sample_id": "PCR-Q",
+"property": "elongation to break",
+"value": "71",
+"unit": "%",
+"condition": "23 °C and 50% RH",
+"method": "ASTM D638",
+"value_type": "single",
+"evidence_quote": "elongation to break of PCR-V (206%) was three times that of PCR-Q (71%)",
+"location_hint": "RESULTS AND DISCUSSION, Tensile properties of the PCR formulations",
+"complete": true
+},
+{
+"sample_id": "Q-XC",
+"property": "Melt Onset",
+"value": "122.5",
+"unit": "°C",
+"condition": "equilibrated at 40°C under a nitrogen atmosphere, heated to 200 °C... heating and cooling rates were 10 °C/min",
+"method": "DSC",
+"value_type": "single",
+"evidence_quote": "Q-XC | 122.5 | 131.2 | 59.6",
+"location_hint": "Table S1",
+"complete": true
+},
+{
+"sample_id": "Q-XC",
+"property": "Melt Peak",
+"value": "131.2",
+"unit": "°C",
+"condition": "equilibrated at 40°C under a nitrogen atmosphere, heated to 200 °C... heating and cooling rates were 10 °C/min",
+"method": "DSC",
+"value_type": "single",
+"evidence_quote": "Q-XC | 122.5 | 131.2 | 59.6",
+"location_hint": "Table S1",
+"complete": true
+},
+{
+"sample_id": "Q-XC",
+"property": "Crystallinity",
+"value": "59.6",
+"unit": "%",
+"condition": "equilibrated at 40°C under a nitrogen atmosphere, heated to 200 °C... heating and cooling rates were 10 °C/min",
+"method": "DSC",
+"value_type": "single",
+"evidence_quote": "Q-XC | 122.5 | 131.2 | 59.6",
+"location_hint": "Table S1",
+"complete": true
+},
+{
+"sample_id": "Q-XC",
+"property": "Young’s Modulus",
+"value": "825",
+"unit": "MPa",
+"condition": "23 °C and 50% RH",
+"method": "ASTM D638",
+"value_type": "single",
+"evidence_quote": "Q-XC | 825 | 25.1 | 71 | 11.7",
+"location_hint": "Table S2",
+"complete": true
+},
+{
+"sample_id": "Q-XC",
+"property": "Maximum Stress",
+"value": "25.1",
+"unit": "MPa",
+"condition": "23 °C and 50% RH",
+"method": "ASTM D638",
+"value_type": "single",
+"evidence_quote": "Q-XC | 825 | 25.1 | 71 | 11.7",
+"location_hint": "Table S2",
+"complete": true
+},
+{
+"sample_id": "Q-XC",
+"property": "Strain Hardening Modulus",
+"value": "11.7",
+"unit": "MPa",
+"condition": "test speed of 20 mm/min",
+"method": "BS ISO 18488",
+"value_type": "single",
+"evidence_quote": "Q-XC | 825 | 25.1 | 71 | 11.7",
+"location_hint": "Table S2",
+"complete": true
+},
+{
+"sample_id": "V-XC",
+"property": "Melt Onset",
+"value": "122.7",
+"unit": "°C",
+"condition": "equilibrated at 40°C under a nitrogen atmosphere, heated to 200 °C... heating and cooling rates were 10 °C/min",
+"method": "DSC",
+"value_type": "single",
+"evidence_quote": "V-XC | 122.7 | 132.0 | 62.9",
+"location_hint": "Table S1",
+"complete": true
+},
+{
+"sample_id": "V-XC",
+"property": "Crystallinity",
+"value": "62.9",
+"unit": "%",
+"condition": "equilibrated at 40°C under a nitrogen atmosphere, heated to 200 °C... heating and cooling rates were 10 °C/min",
+"method": "DSC",
+"value_type": "single",
+"evidence_quote": "V-XC | 122.7 | 132.0 | 62.9",
+"location_hint": "Table S1",
+"complete": true
+},
+{
+"sample_id": "V-XC",
+"property": "Young’s Modulus",
+"value": "973",
+"unit": "MPa",
+"condition": "23 °C and 50% RH",
+"method": "ASTM D638",
+"value_type": "single",
+"evidence_quote": "V-XC | 973 | 26.8* | 206 | 12.0",
+"location_hint": "Table S2",
+"complete": true
+},
+{
+"sample_id": "V-XC",
+"property": "Strain Hardening Modulus",
+"value": "12.0",
+"unit": "MPa",
+"condition": "test speed of 20 mm/min",
+"method": "BS ISO 18488",
+"value_type": "single",
+"evidence_quote": "V-XC | 973 | 26.8* | 206 | 12.0",
+"location_hint": "Table S2",
+"complete": true
+},
+{
+"sample_id": "Virgin HDPE",
+"property": "ESCR score",
+"value": "43",
+"unit": "hours",
+"condition": "filled to nominal capacity with a standard non-biological laundry detergent... stored in a climatic chamber at 60 °C",
+"method": "ASTM 2561-17 procedure A",
+"value_type": "single",
+"evidence_quote": "Thus, all five bottles made from virgin HDPE survived 28 hours without failure and all five bottles failed in the following 15 hours, giving a total score of 43 hours.",
+"location_hint": "RESULTS AND DISCUSSION, Phase 2 Trial",
+"complete": true
+}
+],
+"extraction_notes": [
+"Conditions for Table 2 Melt Flow Index vary based on footnote superscripts (b and c). These were parsed and included accurately in the records.",
+"Multiple variants of blends exist in Table S1 and Table S2; properties for extrusion controls (Q-XC, V-XC) were extracted as representative. To avoid excessively long output sizes, other sample blend rows from Tables S1/S2 were identically structured but omitted.",
+"ESCR scoring in text relies on calculation combining survival time and total failure time; extracted verbatim quotes for Virgin HDPE score.",
+"Young's Modulus and elongation to break values appear with varying standard deviations in text versus exact single values in tables. Contradiction between text ('825 ± 214 MPa') and table ('825') for PCR-Q is noted, both are extracted exactly as written according to their source locations."
+]
+}

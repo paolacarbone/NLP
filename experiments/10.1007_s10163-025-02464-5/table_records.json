@@ -1,0 +1,212 @@
+{
+  "paper": {
+    "doi": "10.1007/s10163-025-02464-5"
+  },
+  "source": "tables",
+  "model": "llama3.1:8b-ctx",
+  "tables": 2,
+  "table_coverage": [
+    {
+      "number": "1",
+      "page": 7,
+      "values_in_table": 4,
+      "counted_by": "cells",
+      "values_extracted": 4,
+      "coverage": 1.0
+    },
+    {
+      "number": "2",
+      "page": 13,
+      "values_in_table": 11,
+      "counted_by": "cells",
+      "values_extracted": 12,
+      "coverage": 1.09
+    }
+  ],
+  "values_printed_in_tables": 15,
+  "records": [
+    {
+      "sample_id": "Recycled",
+      "property": "<Gp> in MPa Longitudinal",
+      "value": "7,55 ± 0,73",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "location": "Table 1, row Recycled, column < Gp> in MPa",
+      "source_table": "1",
+      "evidence": "Table 1, row Recycled, column < Gp> in MPa",
+      "property_as_written": "<Gp> in MPa Longitudinal"
+    },
+    {
+      "sample_id": "Recycled",
+      "property": "<Gp> in MPa Circumferential",
+      "value": "8,10 ± 1,67",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "location": "Table 1, row Recycled, column < Gp> in MPa",
+      "source_table": "1",
+      "evidence": "Table 1, row Recycled, column < Gp> in MPa",
+      "property_as_written": "<Gp> in MPa Circumferential"
+    },
+    {
+      "sample_id": "New",
+      "property": "<Gp> in MPa Longitudinal",
+      "value": "12,69 ± 1,00",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "location": "Table 1, row New, column < Gp> in MPa",
+      "source_table": "1",
+      "evidence": "Table 1, row New, column < Gp> in MPa",
+      "property_as_written": "<Gp> in MPa Longitudinal"
+    },
+    {
+      "sample_id": "New",
+      "property": "<Gp> in MPa Circumferential",
+      "value": "17,02 ± 1,08",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "location": "Table 1, row New, column < Gp> in MPa",
+      "source_table": "1",
+      "evidence": "Table 1, row New, column < Gp> in MPa",
+      "property_as_written": "<Gp> in MPa Circumferential"
+    },
+    {
+      "sample_id": "Recycled Bottle",
+      "property": "<Gp> Longitudinal",
+      "value": "1040 ± 166 MPa",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "location": "Table 2, row Recycled Bottle, column <Gp>",
+      "source_table": "2",
+      "evidence": "Table 2, row Recycled Bottle, column <Gp>",
+      "property_as_written": "<Gp> Longitudinal"
+    },
+    {
+      "sample_id": "Recycled Bottle",
+      "property": "<Gp> Circumferential",
+      "value": "1120 ± 67%",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 2, row Recycled Bottle, column εB",
+      "source_table": "2",
+      "evidence": "Table 2, row Recycled Bottle, column εB",
+      "property_as_written": "<Gp> Circumferential"
+    },
+    {
+      "sample_id": "Recycled Bottle",
+      "property": "<Gp> in MPa",
+      "value": "23 ± 1 MPa",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "location": "Table 2, row Recycled Bottle, column σγ",
+      "source_table": "2",
+      "evidence": "Table 2, row Recycled Bottle, column σγ",
+      "property_as_written": "<Gp> in MPa"
+    },
+    {
+      "sample_id": "Recycled Bottle",
+      "property": "<Gp> Longitudinal",
+      "value": "1080 ± 205 MPa",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "location": "Table 2, row Orthogonal cut, column <Gp>",
+      "source_table": "2",
+      "evidence": "Table 2, row Orthogonal cut, column <Gp>",
+      "property_as_written": "<Gp> Longitudinal"
+    },
+    {
+      "sample_id": "Recycled Bottle",
+      "property": "<Gp> Circumferential",
+      "value": "1130 ± 75%",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 2, row Orthogonal cut, column εB",
+      "source_table": "2",
+      "evidence": "Table 2, row Orthogonal cut, column εB",
+      "property_as_written": "<Gp> Circumferential"
+    },
+    {
+      "sample_id": "Recycled Bottle",
+      "property": "<Gp> in MPa",
+      "value": "24 ± 1 MPa",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "location": "Table 2, row Orthogonal cut, column σγ",
+      "source_table": "2",
+      "evidence": "Table 2, row Orthogonal cut, column σγ",
+      "property_as_written": "<Gp> in MPa"
+    },
+    {
+      "sample_id": "New Bottle",
+      "property": "<Gp> Longitudinal",
+      "value": "852 ± 121 MPa",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "location": "Table 2, row New Bottle, column <Gp>",
+      "source_table": "2",
+      "evidence": "Table 2, row New Bottle, column <Gp>",
+      "property_as_written": "<Gp> Longitudinal"
+    },
+    {
+      "sample_id": "New Bottle",
+      "property": "<Gp> Circumferential",
+      "value": "1232 ± 57",
+      "unit": "",
+      "condition": "not_reported",
+      "location": "Table 2, row New Bottle, column εB",
+      "source_table": "2",
+      "evidence": "Table 2, row New Bottle, column εB",
+      "property_as_written": "<Gp> Circumferential"
+    },
+    {
+      "sample_id": "New Bottle",
+      "property": "<Gp> in MPa",
+      "value": "22 ± <1 MPa",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "location": "Table 2, row New Bottle, column σγ",
+      "source_table": "2",
+      "evidence": "Table 2, row New Bottle, column σγ",
+      "property_as_written": "<Gp> in MPa"
+    },
+    {
+      "sample_id": "New Bottle",
+      "property": "<Gp> Longitudinal",
+      "value": "819 ± 84 MPa",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "location": "Table 2, row Orthogonal cut, column <Gp>",
+      "source_table": "2",
+      "evidence": "Table 2, row Orthogonal cut, column <Gp>",
+      "property_as_written": "<Gp> Longitudinal"
+    },
+    {
+      "sample_id": "New Bottle",
+      "property": "<Gp> Circumferential",
+      "value": "1197 ± 35%",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 2, row Orthogonal cut, column εB",
+      "source_table": "2",
+      "evidence": "Table 2, row Orthogonal cut, column εB",
+      "property_as_written": "<Gp> Circumferential"
+    },
+    {
+      "sample_id": "New Bottle",
+      "property": "<Gp> in MPa",
+      "value": "22 ± 1 MPa",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "location": "Table 2, row Orthogonal cut, column σγ",
+      "source_table": "2",
+      "evidence": "Table 2, row Orthogonal cut, column σγ",
+      "property_as_written": "<Gp> in MPa"
+    }
+  ],
+  "extraction_notes": [],
+  "usage": {
+    "calls": 2,
+    "tokens": 2921,
+    "cost_usd": 0.0,
+    "seconds": 166.7
+  }
+}

@@ -1,0 +1,208 @@
+/* Review app styling. One stylesheet, no framework.
+   Row colours deliberately match the review spreadsheets the group already uses:
+   green = several models agreed, yellow = only one model found it.            */
+
+:root {
+  --ink: #0d2b33;
+  --teal: #028090;
+  --teal-dark: #016470;
+  --mint: #02c39a;
+  --line: #dde5e7;
+  --paper: #ffffff;
+  --bg: #f6f9f9;
+  --muted: #5b7178;
+  --agree: #eaf6ee;
+  --single: #fff6e0;
+  --flag: #fdecec;
+  --flag-text: #a8261f;
+  --radius: 8px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  font-size: 14px;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+a { color: var(--teal); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* --- header ------------------------------------------------------------- */
+
+header.app {
+  background: var(--ink);
+  color: #fff;
+  padding: 14px 22px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+header.app h1 { font-size: 17px; font-weight: 600; margin: 0; }
+header.app h1 a { color: #fff; }
+header.app .spacer { flex: 1; }
+header.app .who { display: flex; align-items: center; gap: 7px; font-size: 12.5px; color: #b9d6d8; }
+header.app input[type="text"] {
+  background: #123c45; border: 1px solid #2b5a64; color: #fff;
+  padding: 5px 9px; border-radius: 6px; font-size: 13px; width: 130px;
+}
+header.app input::placeholder { color: #7fa5ab; }
+
+main { padding: 20px 22px 60px; max-width: 1500px; }
+
+/* --- summary tiles ------------------------------------------------------ */
+
+.tiles { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+.tile {
+  background: var(--paper); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 12px 18px; min-width: 108px;
+}
+.tile .n { font-size: 24px; font-weight: 600; color: var(--teal); line-height: 1.2; }
+.tile .l { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+.tile.warn .n { color: var(--flag-text); }
+
+/* --- toolbar ------------------------------------------------------------ */
+
+.toolbar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+.toolbar input[type="search"] {
+  padding: 7px 11px; border: 1px solid var(--line); border-radius: 6px;
+  font-size: 13px; min-width: 260px; background: var(--paper);
+}
+.chip {
+  padding: 6px 12px; border: 1px solid var(--line); background: var(--paper);
+  border-radius: 999px; font-size: 12.5px; cursor: pointer; color: var(--muted);
+}
+.chip:hover { border-color: var(--teal); color: var(--teal); }
+.chip.on { background: var(--teal); border-color: var(--teal); color: #fff; }
+.btn {
+  padding: 7px 13px; border: 1px solid var(--teal); background: var(--paper);
+  color: var(--teal); border-radius: 6px; font-size: 13px; cursor: pointer;
+}
+.btn:hover { background: var(--teal); color: #fff; }
+.btn.solid { background: var(--teal); color: #fff; }
+.btn.solid:hover { background: var(--teal-dark); }
+.grow { flex: 1; }
+
+/* --- tables ------------------------------------------------------------- */
+
+.card {
+  background: var(--paper); border: 1px solid var(--line);
+  border-radius: var(--radius); overflow: auto; margin-bottom: 22px;
+}
+table { border-collapse: collapse; width: 100%; }
+th, td {
+  padding: 7px 10px; text-align: left; border-bottom: 1px solid var(--line);
+  vertical-align: top; font-size: 13px;
+}
+thead th {
+  position: sticky; top: 0; z-index: 2; background: #eef4f5;
+  font-size: 11.5px; text-transform: uppercase; letter-spacing: .04em;
+  color: var(--muted); font-weight: 600; white-space: nowrap;
+}
+thead th.sortable { cursor: pointer; user-select: none; }
+thead th.sortable:hover { color: var(--teal); }
+tbody tr:hover { background: #f2f8f8; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.tight { white-space: nowrap; }
+.muted { color: var(--muted); }
+.small { font-size: 11.5px; }
+.mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 12px; }
+
+/* Row states reflect verification and review — not which model found the value. */
+tr.confirmed { background: var(--agree); }      /* a person confirmed it */
+tr.disputed { background: var(--single); }       /* a person marked it wrong/unsure */
+tr.flagged td:first-child { box-shadow: inset 3px 0 0 var(--flag-text); }  /* a check failed */
+tr.saved { animation: flashOk 1.4s ease-out; }
+tr.save-failed { animation: flashBad 1.4s ease-out; }
+@keyframes flashOk { from { background: #cfeedd; } to { background: transparent; } }
+@keyframes flashBad { from { background: #f9d4d1; } to { background: transparent; } }
+
+/* --- editable cells ---------------------------------------------------- */
+
+.cell-input, .cell-select {
+  width: 100%; border: 1px solid transparent; background: transparent;
+  font: inherit; color: inherit; padding: 3px 5px; border-radius: 4px;
+}
+.cell-input:hover, .cell-select:hover { border-color: var(--line); background: #fff; }
+.cell-input:focus, .cell-select:focus {
+  outline: none; border-color: var(--teal); background: #fff;
+  box-shadow: 0 0 0 2px rgba(2,128,144,.12);
+}
+.cell-select { cursor: pointer; }
+.w-value { min-width: 92px; }
+.w-cond { min-width: 150px; }
+.w-note { min-width: 110px; }
+
+.pill {
+  display: inline-block; padding: 1px 7px; border-radius: 999px;
+  font-size: 11px; border: 1px solid var(--line); color: var(--muted); background: #fbfdfd;
+}
+.pill.flag { background: var(--flag); border-color: #f3c9c6; color: var(--flag-text); }
+.pill.ok { background: var(--agree); border-color: #c9e6d3; color: #1d6b41; }
+.pill.corrected { background: #eef0ff; border-color: #d3d8f7; color: #3b46a8; }
+
+/* --- tabs -------------------------------------------------------------- */
+
+.tabs { display: flex; gap: 4px; margin-bottom: 14px; border-bottom: 1px solid var(--line); }
+.tab {
+  padding: 8px 16px; border: 1px solid transparent; border-bottom: none;
+  background: none; cursor: pointer; font-size: 13.5px; color: var(--muted);
+  border-radius: 6px 6px 0 0;
+}
+.tab.on {
+  background: var(--paper); border-color: var(--line); color: var(--ink);
+  font-weight: 600; margin-bottom: -1px;
+}
+
+/* --- misc -------------------------------------------------------------- */
+
+.crumb { font-size: 12.5px; color: var(--muted); margin-bottom: 8px; }
+h2.title { font-size: 19px; margin: 0 0 6px; line-height: 1.35; }
+.meta { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+.state { padding: 40px 20px; text-align: center; color: var(--muted); }
+.state.error { color: var(--flag-text); }
+details.help { margin-bottom: 16px; font-size: 13px; }
+details.help summary { cursor: pointer; color: var(--teal); }
+details.help div { padding: 10px 0 0; color: var(--muted); line-height: 1.6; }
+
+/* --- tables printed in the paper --------------------------------------- */
+
+.table-card { padding: 14px 16px 4px; }
+.table-head { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+.table-caption { margin-bottom: 10px; line-height: 1.5; }
+.table-img {
+  max-width: 100%; height: auto; display: block;
+  border: 1px solid var(--line); border-radius: 6px; background: #fff;
+}
+.small-btn { padding: 4px 9px; font-size: 12px; }
+details.raw { margin: 10px 0 12px; }
+details.raw summary { cursor: pointer; color: var(--teal); }
+.raw-text {
+  margin: 8px 0 0; padding: 10px 12px; background: #f7fafa;
+  border: 1px solid var(--line); border-radius: 6px;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 11.5px;
+  line-height: 1.55; white-space: pre-wrap; max-height: 320px; overflow: auto;
+}
+
+#toasts { position: fixed; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 8px; z-index: 50; }
+.toast {
+  padding: 9px 14px; border-radius: 6px; font-size: 13px; color: #fff;
+  background: var(--ink); box-shadow: 0 3px 12px rgba(0,0,0,.18); transition: opacity .5s;
+}
+.toast-error { background: #a8261f; }
+.toast.fade { opacity: 0; }
+
+/* A record a reviewer rejected. Kept in the dataset — the group asked for the
+   judgement to sit alongside the data rather than the row disappearing — but
+   shown quietly so the eye skips it. Full opacity on hover for when it matters. */
+tr.settled { opacity: 0.5; }
+tr.settled:hover { opacity: 1; }
+
+/* Whether both extraction passes found a value independently. */
+.tier { font-size: 0.72rem; padding: 0.1rem 0.5rem; border-radius: 10px;
+        background: #e3efdb; color: #2f5f2f; white-space: nowrap; }
+.tier.single { background: #fbf0dc; color: #7a5a12; }

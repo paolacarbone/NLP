@@ -1,0 +1,3 @@
+material,property,value,unit,condition,where_it_came_from,status,why_flagged
+polyethylene unit cell,free volume,> 0,dimensionless,not reported,"To understand the micro structure and its influence on the glass transition, free volume measurements have been carried out using atom volumes & surfaces tools in MS software.",needs checking,"the paper mentions 'polyethylene unit cell' 1 time(s), but never within 200 characters of 0"
+polyethylene unit cell,density,> 0,dimensionless,not reported,The simulation was carried out for several system initial configurations and it was observed that the average results were similar.,needs checking,"the paper mentions 'polyethylene unit cell' 1 time(s), but never within 200 characters of 0"

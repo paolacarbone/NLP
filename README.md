@@ -1,86 +1,350 @@
-# NLP
+# Polymer property extraction from recycled-HDPE papers
 
-The goal of this program is to train a BERT model to perfrom Named Entity Recognition (NER) on polymer literature. To that end, a variety of pre-trained models and training/evaluation labelled datasets (corpora) are included. A pre-trained model is fine-tuned for the downstream task of NER using one of the corpora's training data. The evaluation dataset is included to test the effectiveness of the fine-tuned model. Each model is fine-tuned on each corpus and evaluation is performed in order to compare the effectiveness of each model with the material contained in each corpus.
+Reads the tables in a scientific paper and produces a row of data for every
+measurement it prints — which material, which property, what value, and **which
+cell of which table it came from**.
 
-The user selects their desired model and corpus (options are listed below). The corpus is loaded and processed to prepare for NER. THis includes assigning consistent labels according to BIO scheme and truncating long texts. The selected model is loaded from the Huggingface repository except the "MatBERT" models which are loaded from Github. 
+Every record it accepts without human review has been checked against that cell.
+Not "the model was confident": the number in the record is the number printed in
+the paper.
 
-Afterwards, an NER head is initialised and trained on the training set of the selected corpus. After each training epoch evaluation is carried out using the validation/evaluation set of the corpus. This calculates the per-entity and micro precision, recall and F1 scores are calculated. The iteration which achieved the highest micro-F1 is saved. After training, the training loss, evaluation loss and F1 scores per epoch are plotted to analyse model performance per epoch.
+Built for Professor Paola Carbone's group, University of Manchester — an annotated
+corpus of property data for post-consumer recycled HDPE.
 
-After running, the program should have a BERT model with a trained NER head, evaluation values for the best performing model and a plot of losses and F1 scores per epoch.
+---
 
-Files included: python script to load models/corpora and perform evaluation and the training/evaluation/test sets of each corpus.
+## What it produces
 
-Arguments:
+Across the seven corpus papers that contain tables:
 
-"-m", "--model        Choice of BERT model.
+| | |
+|---|---:|
+| Measurements extracted | **482** |
+| Materials identified | **80** |
+| Distinct properties | **56** |
+| Accepted without review — each confirmed against its printed cell | **176** |
+| Flagged for a person, each with a stated reason | **306** |
 
-                      options:
-                      
-                      materialsbert: MaterialsBERT by Ramprasaad Group. A model trained on biomedical text and then fine-tuned on polymer literature [1]
+Measured against an independent transcript of what each paper's tables print, it
+recovers **84% of the printed values across six papers**. Of the records it
+reports, **207 of the 211 whose cited cell could be located match that cell (98%)**
+— the remaining 271 are prose records and unlocatable cells, every one flagged.
+Three further papers from outside this corpus have also been run, bringing the
+published dataset to **742 records across 10 papers**; it is in
+[`dataset/`](dataset/) as CSV and JSON, rebuilt with
+`python pipeline/export_dataset.py`.
 
-                      scibert_cased: SciBERT by AllenAI. Pre-trained on general scientific literature (mainly biomedicine and computer science) [2]
-                      
-                      scibert_uncased: SciBERT by AllenAI [2].
-                      
-                      matbert_cased: MatBERT by Ceder group. Pre-trained on material science literature [3].
-                      
-                      matbert_uncased: MatBERT by Ceder group [3].
-                      
-                      bert_uncased: BERT base uncased. Pre-trained on general English text [4].
-                      
-                      bert_cased: BERT base cased [4].
-                      
-                      matscibert: MatSciBERt by T. Gupta et al. Fine-tuning of SciBERT on material science literature [5].
+Note what the accept/flag split means: **every one of the 306 flagged records is
+readable and probably right.** They are flagged because this system will not call
+a value confirmed unless it has matched it against the printed cell, and a value
+quoted from running prose has no cell to match. That is the trade the project
+chose — a short list you can trust without checking, and a longer list you check.
 
--c", "--corpus"       Choice of corpus to use for training and testing
+The rule is deliberately one-sided: **a missing measurement is acceptable, a wrong
+one is not.** Anything that cannot be confirmed against the printed table is
+flagged rather than trusted, even when it is probably right — which is why the
+flagged pile is large.
 
-                      options:
-                      
-                      polyie: PolymerIE dataset. Polymer fuel cell full articles [6].
-                      
-                      polymerabstracts. General polymer abstracts [1].
-                      
-                      matscholar: MatScholar dataset. Abstracts on material science literature from 1900-2016. Numerical values are unlabelled [7].
-                      
-                      pcmsp: PC-MSP dataset. Full papers of polycrystalline synthesis [8].
+---
 
-"-o", "--output"      Output directory to save the evaluation results
+## Requirements
 
-"-s", "--model_save"  Output directory to save the model
+| | |
+|---|---|
+| **Python** | 3.11 or newer |
+| **Ollama** | for the local language model — [ollama.com/download](https://ollama.com/download) |
+| **Disk** | about 6 GB for the model |
+| **Papers** | your own PDFs (see [The papers](#the-papers)) |
 
-Example input:
+No API key, no account, no cost. Everything runs on your own machine.
 
-python bert_eval_main.py -m matbert_cased -o matbert_cased_polymerabstracts_eval.json -s matbert_cased_pa -c polymerabstracts
+---
 
-Evaluation results:
+## Install
 
-<img src="https://github.com/user-attachments/assets/1704077b-4b60-414a-aa0e-98dd5cc46a84" alt="eval_table" width="500">
+### macOS / Linux
 
-Each model is evaluated using each corpus and the score is calculated as the F1 score in order to account for both the correctness and coverage of the extracted information.
+```bash
+git clone https://github.com/<your-username>/NLP_Based_Information_extraction.git
+cd NLP_Based_Information_extraction
 
-F1 is calculated thusly:
+python3 -m venv app/.venv
+source app/.venv/bin/activate
+pip install -r app/requirements.txt
+```
 
-![F1 score](https://latex.codecogs.com/png.image?\dpi{120}&space;F1=\frac{2\cdot(Precision\cdot&space;Recall)}{Precision+Recall})
+### Windows (PowerShell)
 
-![Precision](https://latex.codecogs.com/png.image?\dpi{120}&space;Precision=\frac{\text{True%20Positives}}{\text{True%20Positives}%20+%20\text{False%20Positives}})
+```powershell
+git clone https://github.com/<your-username>/NLP_Based_Information_extraction.git
+cd NLP_Based_Information_extraction
 
-![Recall](https://latex.codecogs.com/png.image?\dpi{120}&space;Recall=\frac{\text{True%20Positives}}{\text{True%20Positives}%20+%20\text{False%20Negatives}})
+python -m venv app\.venv
+app\.venv\Scripts\Activate.ps1
+pip install -r app\requirements.txt
+```
 
+If PowerShell refuses to run the activate script:
+`Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`
 
-References:
+---
 
-[1] Shetty, P., Rajan, A.C., Kuenneth, C. et al. A general-purpose material property data extraction pipeline from large polymer corpora using natural language processing. npj Comput Mater 9, 52 (2023). https://doi.org/10.1038/s41524-023-01003-w
+## Set up the model
 
-[2]Iz Beltagy, Kyle Lo, and Arman Cohan. 2019. SciBERT: A Pretrained Language Model for Scientific Text. In Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP), pages 3615–3620, Hong Kong, China. Association for Computational Linguistics.
+**Do not skip the second step.** Ollama's default context window is 4,096 tokens,
+and it does not raise an error when a request exceeds it — it silently discards the
+start of the prompt, which is where the instructions are, and keeps generating. The
+answers come back well-formed and wrong. One run lost 69 of 73 records that way,
+and the only symptom was a low record count that looked like a difficult paper.
 
-[3] Trewartha, A. et al. (2022) ‘Quantifying the advantage of domain-specific pre-training on named entity recognition tasks in materials science’, Patterns, 3(4), p. 100488. doi:10.1016/j.patter.2022.100488. 
+```bash
+ollama pull llama3.1:8b
+```
 
-[4] Jacob Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. 2019. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. In Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers), pages 4171–4186, Minneapolis, Minnesota. Association for Computational Linguistics.
+**macOS / Linux**
 
-[5] Gupta, T., Zaki, M., Krishnan, N.M.A. et al. MatSciBERT: A materials domain language model for text mining and information extraction. npj Comput Mater 8, 102 (2022). https://doi.org/10.1038/s41524-022-00784-w
+```bash
+printf 'FROM llama3.1:8b\nPARAMETER num_ctx 16384\n' > /tmp/Modelfile
+ollama create llama3.1:8b-ctx -f /tmp/Modelfile
+```
 
-[6] Jerry Cheung, Yuchen Zhuang, Yinghao Li, Pranav Shetty, Wantian Zhao, Sanjeev Grampurohit, Rampi Ramprasad, and Chao Zhang. 2024. POLYIE: A Dataset of Information Extraction from Polymer Material Scientific Literature. In Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers), pages 2370–2385, Mexico City, Mexico. Association for Computational Linguistics.
+**Windows (PowerShell)**
 
-[7] Weston, L. et al. (2019) ‘Named entity recognition and normalization applied to large-scale information extraction from the materials science literature’, Journal of Chemical Information and Modeling, 59(9), pp. 3692–3702. doi:10.1021/acs.jcim.9b00470. 
+```powershell
+"FROM llama3.1:8b`nPARAMETER num_ctx 16384" | Out-File -Encoding ascii $env:TEMP\Modelfile
+ollama create llama3.1:8b-ctx -f $env:TEMP\Modelfile
+```
 
-[8] Xianjun Yang, Ya Zhuo, Julia Zuo, Xinlu Zhang, Stephen Wilson, and Linda Petzold. 2022. PcMSP: A Dataset for Scientific Action Graphs Extraction from Polycrystalline Materials Synthesis Procedure Text. In Findings of the Association for Computational Linguistics: EMNLP 2022, pages 6033–6046, Abu Dhabi, United Arab Emirates. Association for Computational Linguistics.
+Check it took:
+
+```bash
+ollama run llama3.1:8b-ctx "hi"
+ollama ps          # CONTEXT must read 16384, not 4096
+```
+
+Setting `OLLAMA_CONTEXT_LENGTH` instead **does not work** — Ollama sizes the window
+from available VRAM and overrides it. A window baked in with a Modelfile cannot be
+overridden. The pipeline checks this before every run and refuses to start if the
+window is too small.
+
+---
+
+## Configure
+
+Create `app/.env`:
+
+```ini
+DB_PATH=data/dataset.db
+PDF_DIR=../corpus/test_pdfs
+PIPELINE_OUTPUT_DIR=../experiments
+
+LLM_BASE_URL=http://localhost:11434/v1
+LLM_API_KEY=local
+MODEL_TEXT=llama3.1:8b-ctx
+MODEL_VERIFY=llama3.1:8b-ctx
+MODEL_TABLES=
+
+CORS_ORIGINS=http://localhost:8000,http://127.0.0.1:8000
+EDITOR_NAME=your name
+```
+
+`EDITOR_NAME` is recorded against any correction you make in the review app.
+Nothing else needs setting up — the database and its tables are created on first
+use.
+
+---
+
+## The papers
+
+**The corpus PDFs are not in this repository.** Most are from Elsevier, Springer
+and ACS and are not open access, so they cannot be redistributed. The extracted
+records are here; the papers are not.
+
+To run it on your own papers:
+
+1. Put the PDFs in `corpus/test_pdfs/`
+2. Add each one to `corpus/dois.json`, keyed by filename without `.pdf`:
+
+```json
+{
+  "Root causes of post-consumer high-density polyethylene failing in new bottles":
+    "10.1016/j.resconrec.2024.107776"
+}
+```
+
+A paper with no DOI still runs — it is filed under its filename, and the title,
+authors and journal cannot be filled in from Crossref.
+
+---
+
+## Check it first
+
+```bash
+python pipeline/doctor.py
+```
+
+A few seconds, no model calls. It checks that every module imports, the model is
+running with a large enough context window, the PDFs are readable, the database
+is writable — and it pushes a made-up record through the merge, the trust rules,
+both verification routes and validation.
+
+That last one matters: those stages run only at the *end* of a long job, so a
+fault there costs an hour before it appears. This finds it in seconds. It exists
+because a missing import once crashed a real run at that exact point, on someone
+else's machine, after twenty minutes of model work.
+
+Every failure it reports says what to do about it.
+
+---
+
+## Run it
+
+```bash
+python pipeline/run_tables.py                  # show the plan, change nothing
+python pipeline/run_tables.py --go --load      # extract and load into the database
+python pipeline/report.py                      # what came out
+```
+
+**About 45 minutes for ten papers** on a laptop. Options:
+
+| | |
+|---|---|
+| `--only "Root causes" "Pipe"` | just these papers — matches part of the filename |
+| `--skip "..."` | everything except these |
+| `--force` | redo papers already extracted |
+| `--load` on its own | re-validate and re-load what is already extracted, without calling the model |
+
+Everything is saved as it finishes, in `experiments/<doi>/`. Changing a rule and
+re-running `--load` costs seconds rather than another extraction.
+
+---
+
+## Look at the results
+
+```bash
+cd app
+uvicorn backend.main:app --reload
+```
+
+Open <http://localhost:8000>.
+
+- **Review queue** — only the records that need a decision, each with the reason,
+  the value, and the part of the paper it came from
+- **Any cell can be corrected** by typing in it; the original is kept alongside and
+  every change is logged
+- **Export** as CSV or JSON from the buttons, or at `/api/export.csv`
+
+---
+
+## Check the results
+
+```bash
+python pipeline/report.py           # every paper, and the corpus figure
+python pipeline/check_tables.py     # every value against the cell it claims to come from
+python pipeline/check_dois.py       # is each DOI really that paper?
+```
+
+`report.py` is the only place results should be quoted from. It lists every paper
+and **refuses to print a corpus-wide figure until enough of the corpus has been
+measured** — a number from two papers describes those two papers.
+
+`check_tables.py` needs no answer key: every record cites a cell, so the value can
+be compared with what is in that cell. It works on any paper, including ones nobody
+has transcribed.
+
+---
+
+## How it works
+
+```
+PDF
+ │
+ ├─ 1. Find each table by its caption, and rebuild its real rows and
+ │     columns from where the words sit on the page
+ │
+ ├─ 2. Decide what kind of table it is, from the caption:
+ │        results  ·  recipe  ·  materials key  ·  reference / supplier data
+ │     Only one of those holds this paper's own measurements
+ │
+ ├─ 3. Take the list of materials from the table that prints it —
+ │     a recipe or a materials key — rather than from the prose
+ │
+ ├─ 4. Ask the model to read the grid, told which kind of table it is
+ │
+ ├─ 5. Check every record:
+ │        is the material named anywhere in the paper?
+ │        does the value match the cell the record cites?
+ │        is this a measurement, or a composition, or somebody else's data?
+ │
+ └─ dataset.db  →  review app  →  CSV / JSON
+```
+
+**Step 1 matters more than it looks.** Given a flat list of text the model has to
+guess which column a number sits in, and on one paper it read the natural draw
+ratio column and reported it as the strain hardening modulus for eleven of twelve
+samples — the sample, the property and the number were all real, only the pairing
+was wrong, so every check passed.
+
+**Step 5 is what makes the guarantee possible.** A record says "Table 3, row
+HDPE 1, column ⟨Gp⟩ 80 °C" — and the reconstructed grid *is* that table, so the
+claim is looked up rather than assumed.
+
+---
+
+## What it does not do
+
+- **Prose is not read.** Measurements stated only in the running text are not
+  collected. That code exists, and on a model small enough to run on a laptop it
+  invents material names and repeats itself — a limit of the model, not of the
+  approach.
+- **Figures are not read.** Several papers publish results only as charts.
+- **Supplementary files are not fetched.** Three of the ten corpus papers keep
+  their data there; one is a spreadsheet of mean mechanical properties for 23
+  materials. Retrieving those needs no AI at all and is the largest single
+  improvement available.
+
+These are reported honestly: a paper with no tables shows `—` in the report, not a
+score of zero. "We found nothing" and "there is nothing here to find" are different
+results.
+
+---
+
+## Tests
+
+```bash
+python -m pytest tests app/tests -q
+```
+
+**565 tests.** Most name the real failure they guard against — they were written
+after a bug, not before. The extraction tests run against the actual corpus PDFs
+and skip cleanly when those are absent, so they pass on a fresh clone.
+
+---
+
+## Documentation
+
+| | |
+|---|---|
+| [`docs/HOW_TO_RUN_IT.md`](docs/HOW_TO_RUN_IT.md) | fuller operating guide, troubleshooting, what each folder holds |
+| [`docs/Results_Summary.md`](docs/Results_Summary.md) | the results in plain language, for a non-technical reader |
+| [`docs/Paper_Observations.md`](docs/Paper_Observations.md) | paper-by-paper survey of all ten, and the design that came out of it |
+| [`docs/COST_ANALYSIS.md`](docs/COST_ANALYSIS.md) | what running this costs, locally and hosted |
+| [`docs/TEST_PLAN.md`](docs/TEST_PLAN.md) | what is tested and why |
+
+---
+
+## A note on the accuracy figures
+
+An earlier version of this system reported **100% precision**. That figure came
+from one paper, and the rule behind it required a measurement to appear both in a
+table and in the surrounding prose. Exactly one of the ten papers writes that way.
+On the next paper the same rule kept 4 records out of 294, and on the one after,
+none out of 419.
+
+Every figure in this README is measured across six papers, with answer keys
+generated independently of the extractor, and the reporting tool refuses to produce
+a corpus number until enough of the corpus has been measured.
+
+The system has also been run on a paper held out of the design entirely. It found
+all seven of that paper's tables and identified its three materials correctly — and
+exposed two bugs, which is what a held-out test is for.

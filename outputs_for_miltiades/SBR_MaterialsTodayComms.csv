@@ -1,0 +1,115 @@
+material,property,value,unit,condition,where_it_came_from,status,why_flagged
+SBR-1,number average molecular weight,2.86 × 10^5,g/mol,not_reported,"Table 1, row SBR-1, column Mn (g/mol)",confirmed,
+SBR-1,weight average molecular weight,8.61 × 10^5,g/mol,not_reported,"Table 1, row SBR-1, column Mw (g/mol)",confirmed,
+SBR-1,molecular weight distribution,3.02,,not_reported,"Table 1, row SBR-1, column MWD",confirmed,
+SBR-1,Sta,13.8,mol%,not_reported,"Table 1, row SBR-1, column Sta (mol%)",confirmed,
+SBR-1,Bvb,22.5,mol%,not_reported,"Table 1, row SBR-1, column Bvb (mol%)",confirmed,
+SBR-1,Cis,10.0,mol%,"-1,4c","Table 1, row SBR-1, column Cis-1,4c (mol%)",confirmed,
+SBR-2,number average molecular weight,1.93 × 10^5,g/mol,not_reported,"Table 1, row SBR-2, column Mn (g/mol)",confirmed,
+SBR-2,weight average molecular weight,5.73 × 10^5,g/mol,not_reported,"Table 1, row SBR-2, column Mw (g/mol)",confirmed,
+SBR-2,molecular weight distribution,2.97,,not_reported,"Table 1, row SBR-2, column MWD",confirmed,
+SBR-2,Sta,19.5,mol%,not_reported,"Table 1, row SBR-2, column Sta (mol%)",confirmed,
+SBR-2,Bvb,21.6,mol%,not_reported,"Table 1, row SBR-2, column Bvb (mol%)",confirmed,
+SBR-2,Cis,13.1,mol%,"-1,4c","Table 1, row SBR-2, column Cis-1,4c (mol%)",confirmed,
+SBR-3,number average molecular weight,3.02 × 10^5,g/mol,not_reported,"Table 1, row SBR-3, column Mn (g/mol)",confirmed,
+SBR-3,weight average molecular weight,6.45 × 10^5,g/mol,not_reported,"Table 1, row SBR-3, column Mw (g/mol)",confirmed,
+SBR-3,molecular weight distribution,2.13,,not_reported,"Table 1, row SBR-3, column MWD",confirmed,
+SBR-3,Sta,25.8,mol%,not_reported,"Table 1, row SBR-3, column Sta (mol%)",confirmed,
+SBR-3,Bvb,15.5,mol%,not_reported,"Table 1, row SBR-3, column Bvb (mol%)",confirmed,
+SBR-3,Cis,19.6,mol%,"-1,4c","Table 1, row SBR-3, column Cis-1,4c (mol%)",confirmed,
+SBR-1,simb c,2170,g/cm³,not_reported,"Table 2, row Natoma, column Details of the simulation models.",needs checking,"the paper prints '0.932' in that cell, not '2170'"
+SBR-1,simb c,0.932,g/cm³,not_reported,"Table 2, row SBR-1, column simb c (g/cm3)",confirmed,
+SBR-1,Cell lengthd,27.93,Å,not_reported,"Table 2, row SBR-1, column Cell lengthd(Å)",confirmed,
+SBR-2,simb c,2230,g/cm³,not_reported,"Table 2, row SBR-2, column Details of the simulation models.",needs checking,"the paper prints '0.938' in that cell, not '2230'"
+SBR-2,simb c,0.938,g/cm³,not_reported,"Table 2, row SBR-2, column simb c (g/cm3)",confirmed,
+SBR-2,Cell lengthd,28.24,Å,not_reported,"Table 2, row SBR-2, column Cell lengthd(Å)",confirmed,
+SBR-3,simb c,2314,g/cm³,not_reported,"Table 2, row SBR-3, column Details of the simulation models.",needs checking,"the paper prints '0.942' in that cell, not '2314'"
+SBR-3,simb c,0.942,g/cm³,not_reported,"Table 2, row SBR-3, column simb c (g/cm3)",confirmed,
+SBR-3,Cell lengthd,28.70,Å,not_reported,"Table 2, row SBR-3, column Cell lengthd(Å)",confirmed,
+SBR-1,"Data of o-Ps lifetime, measured at room temperature.","2,689 ± 0,012",,not_reported,"Table 3, row SBR-1, column Data of o-Ps lifetime, measured at room temperature.",needs checking,"not checked against the table — could not find 'SBR-1' / 'Data of o-Ps lifetime, measured at room temperature.' in Table 3"
+SBR-1,"relative intensity,",15.42 ± 0.30,%,not_reported,"Table 3, row SBR-1, column relative intensity, ",needs checking,"the paper prints '2.689 ± 0.012' in that cell, not '15.42 ± 0.30'"
+SBR-1,and free volume radius,3.415 ± 0.009,Å,not_reported,"Table 3, row SBR-1, column and free volume radius ",needs checking,"the paper prints '15.42 ± 0.30' in that cell, not '3.415 ± 0.009'"
+SBR-2,"Data of o-Ps lifetime, measured at room temperature.",2.654 ± 0.014,,not_reported,"Table 3, row SBR-2, column Data of o-Ps lifetime, measured at room temperature.",needs checking,"not checked against the table — could not find 'SBR-2' / 'Data of o-Ps lifetime, measured at room temperature.' in Table 3"
+SBR-2,"relative intensity,",13.86 ± 0.21,%,not_reported,"Table 3, row SBR-2, column relative intensity, ",needs checking,"the paper prints '2.654 ± 0.014' in that cell, not '13.86 ± 0.21'"
+SBR-2,and free volume radius,3.389 ± 0.010,Å,not_reported,"Table 3, row SBR-2, column and free volume radius ",needs checking,"the paper prints '13.86 ± 0.21' in that cell, not '3.389 ± 0.010'"
+SBR-3,"Data of o-Ps lifetime, measured at room temperature.",2.579 ± 0.013,,not_reported,"Table 3, row SBR-3, column Data of o-Ps lifetime, measured at room temperature.",needs checking,"not checked against the table — could not find 'SBR-3' / 'Data of o-Ps lifetime, measured at room temperature.' in Table 3"
+SBR-3,"relative intensity,",14.07 ± 0.21,%,not_reported,"Table 3, row SBR-3, column relative intensity, ",needs checking,"not checked against the table — the cell for SBR-3 / relative intensity, holds no number"
+SBR-3,and free volume radius,3.333 ± 0.010,Å,not_reported,"Table 3, row SBR-3, column and free volume radius ",needs checking,not checked against the table — the cell for SBR-3 / and free volume radius holds no number
+SBR-1,3,2.689 ± 0.012,,not_reported,"Table 3, row SBR-1, column 3 (ns)",needs checking,not checked against the table — the cell for SBR-1 / 3 (ns) holds no number
+SBR-2,3,2.654 ± 0.014,,not_reported,"Table 3, row SBR-2, column 3 (ns)",needs checking,not checked against the table — the cell for SBR-2 / 3 (ns) holds no number
+SBR-3,3,2.579 ± 0.013,,not_reported,"Table 3, row SBR-3, column 3 (ns)",needs checking,not checked against the table — the cell for SBR-3 / 3 (ns) holds no number
+SBR-1,I3,15.42 ± 0.30,%,not_reported,"Table 3, row SBR-1, column I3 (%)",needs checking,not checked against the table — could not find 'SBR-1' / 'I3 (%)' in Table 3
+SBR-2,I3,13.86 ± 0.21,%,not_reported,"Table 3, row SBR-2, column I3 (%)",needs checking,not checked against the table — could not find 'SBR-2' / 'I3 (%)' in Table 3
+SBR-3,I3,14.07 ± 0.21,%,not_reported,"Table 3, row SBR-3, column I3 (%)",needs checking,not checked against the table — could not find 'SBR-3' / 'I3 (%)' in Table 3
+SBR-1,R,3.415 ± 0.009,Å,not_reported,"Table 3, row SBR-1, column R (Å)",needs checking,not checked against the table — could not find 'SBR-1' / 'R (Å)' in Table 3
+SBR-2,R,3.389 ± 0.010,Å,not_reported,"Table 3, row SBR-2, column R (Å)",needs checking,not checked against the table — could not find 'SBR-2' / 'R (Å)' in Table 3
+SBR-3,R,3.333 ± 0.010,Å,not_reported,"Table 3, row SBR-3, column R (Å)",needs checking,not checked against the table — could not find 'SBR-3' / 'R (Å)' in Table 3
+SBR-1,CED,236.87,MPa,not_reported,"Table 4, row SBR-1, column CED (MPa)",needs checking,not checked against the table — could not find 'SBR-1' / 'CED (MPa)' in Table 4
+SBR-1,RSD,1.22,%,not_reported,"Table 4, row SBR-1, column RSD (%)",needs checking,not checked against the table — could not find 'SBR-1' / 'RSD (%)' in Table 4
+SBR-1,CED,233.92,MPa,not_reported,"Table 4, row SBR-1, column CED (MPa)",needs checking,not checked against the table — could not find 'SBR-1' / 'CED (MPa)' in Table 4
+SBR-1,RSD,1.44,%,not_reported,"Table 4, row SBR-1, column RSD (%)",needs checking,not checked against the table — could not find 'SBR-1' / 'RSD (%)' in Table 4
+SBR-1,CED,226.33,MPa,not_reported,"Table 4, row SBR-1, column CED (MPa)",needs checking,not checked against the table — could not find 'SBR-1' / 'CED (MPa)' in Table 4
+SBR-1,RSD,1.19,%,not_reported,"Table 4, row SBR-1, column RSD (%)",needs checking,not checked against the table — could not find 'SBR-1' / 'RSD (%)' in Table 4
+SBR-2,CED,243.87,MPa,not_reported,"Table 4, row SBR-2, column CED (MPa)",needs checking,not checked against the table — could not find 'SBR-2' / 'CED (MPa)' in Table 4
+SBR-2,RSD,1.26,%,not_reported,"Table 4, row SBR-2, column RSD (%)",needs checking,not checked against the table — could not find 'SBR-2' / 'RSD (%)' in Table 4
+SBR-2,CED,236.53,MPa,not_reported,"Table 4, row SBR-2, column CED (MPa)",needs checking,not checked against the table — could not find 'SBR-2' / 'CED (MPa)' in Table 4
+SBR-2,RSD,1.22,%,not_reported,"Table 4, row SBR-2, column RSD (%)",needs checking,not checked against the table — could not find 'SBR-2' / 'RSD (%)' in Table 4
+SBR-2,CED,231.92,MPa,not_reported,"Table 4, row SBR-2, column CED (MPa)",needs checking,not checked against the table — could not find 'SBR-2' / 'CED (MPa)' in Table 4
+SBR-2,RSD,1.49,%,not_reported,"Table 4, row SBR-2, column RSD (%)",needs checking,not checked against the table — could not find 'SBR-2' / 'RSD (%)' in Table 4
+SBR-3,CED,222.55,MPa,not_reported,"Table 4, row SBR-3, column CED (MPa)",needs checking,not checked against the table — could not find 'SBR-3' / 'CED (MPa)' in Table 4
+SBR-3,RSD,1.36,%,not_reported,"Table 4, row SBR-3, column RSD (%)",needs checking,not checked against the table — could not find 'SBR-3' / 'RSD (%)' in Table 4
+SBR-3,CED,217.17,MPa,not_reported,"Table 4, row SBR-3, column CED (MPa)",needs checking,not checked against the table — could not find 'SBR-3' / 'CED (MPa)' in Table 4
+SBR-3,RSD,1.28,%,not_reported,"Table 4, row SBR-3, column RSD (%)",needs checking,not checked against the table — could not find 'SBR-3' / 'RSD (%)' in Table 4
+SBR-3,CED,211.04,MPa,not_reported,"Table 4, row SBR-3, column CED (MPa)",needs checking,not checked against the table — could not find 'SBR-3' / 'CED (MPa)' in Table 4
+SBR-3,RSD,1.34,%,not_reported,"Table 4, row SBR-3, column RSD (%)",needs checking,not checked against the table — could not find 'SBR-3' / 'RSD (%)' in Table 4
+SBR-1,Ds (10−8 cm2/s) (calculated at T =,1.07,10−8 cm2/s,T = 273 K,"Table 5, row SBR-1, column Ds (10−8 cm2/s) (calculated at T = 273 K)",confirmed,
+SBR-1,Ds (10−8 cm2/s) (calculated at T =,2.62,10−8 cm2/s,T = 333 K,"Table 5, row SBR-1, column Ds (10−8 cm2/s) (calculated at T = 333 K)",confirmed,
+SBR-2,Ds (10−8 cm2/s) (calculated at T =,0.70,10−8 cm2/s,T = 273 K,"Table 5, row SBR-2, column Ds (10−8 cm2/s) (calculated at T = 273 K)",confirmed,
+SBR-2,Ds (10−8 cm2/s) (calculated at T =,1.57,10−8 cm2/s,T = 333 K,"Table 5, row SBR-2, column Ds (10−8 cm2/s) (calculated at T = 333 K)",confirmed,
+SBR-3,Ds (10−8 cm2/s) (calculated at T =,0.36,10−8 cm2/s,T = 273 K,"Table 5, row SBR-3, column Ds (10−8 cm2/s) (calculated at T = 273 K)",needs checking,not checked against the table — could not find 'SBR-3' / 'Ds (10−8 cm2/s) (calculated at T = 273 K)' in Table 5
+SBR-3,Ds (10−8 cm2/s) (calculated at T =,1.26,10−8 cm2/s,T = 333 K,"Table 5, row SBR-3, column Ds (10−8 cm2/s) (calculated at T = 333 K)",needs checking,not checked against the table — could not find 'SBR-3' / 'Ds (10−8 cm2/s) (calculated at T = 333 K)' in Table 5
+SBR-1,Tgsim,246,K,not_reported,"Table 6, row SBR-1, column Tgsim (K)",confirmed,
+SBR-1,TgDMTAa,244.0,K,not_reported,"Table 6, row SBR-1, column TgDMTAa (K)",confirmed,
+SBR-1,Relative deviationb,2.0,%,not_reported,"Table 6, row SBR-1, column Relative deviationb (%)",confirmed,
+SBR-2,Tgsim,252,K,not_reported,"Table 6, row SBR-2, column Tgsim (K)",confirmed,
+SBR-2,TgDMTAa,250.6,K,not_reported,"Table 6, row SBR-2, column TgDMTAa (K)",confirmed,
+SBR-2,Relative deviationb,1.4,%,not_reported,"Table 6, row SBR-2, column Relative deviationb (%)",confirmed,
+SBR-3,Tgsim,259,K,not_reported,"Table 6, row SBR-3, column Tgsim (K)",confirmed,
+SBR-3,TgDMTAa,263.6,K,not_reported,"Table 6, row SBR-3, column TgDMTAa (K)",confirmed,
+SBR-3,Relative deviationb,4.6,%,not_reported,"Table 6, row SBR-3, column Relative deviationb (%)",confirmed,
+SBR-1,tan (0 ◦C),0.23,,,"Table 7, row SBR-1, column tan (0 ◦C)",confirmed,
+SBR-2,tan (0 ◦C),0.31,,,"Table 7, row SBR-2, column tan (0 ◦C)",confirmed,
+SBR-3,tan (0 ◦C),0.53,,,"Table 7, row SBR-3, column tan (0 ◦C)",confirmed,
+SBR-1,tan (60 ◦C),0.14,,,"Table 7, row SBR-1, column tan (60 ◦C)",confirmed,
+SBR-2,tan (60 ◦C),0.15,,,"Table 7, row SBR-2, column tan (60 ◦C)",confirmed,
+SBR-3,tan (60 ◦C),0.17,,,"Table 7, row SBR-3, column tan (60 ◦C)",confirmed,
+SBR-1,"Modulus at 100% elongation, M100",1.3,MPa,,"Table 8, row SBR-1, column Modulus at 100% elongation, M100 (MPa)",needs checking,"not checked against the table — the cell for SBR-1 / Modulus at 100% elongation, M100 (MPa) holds no number"
+SBR-2,"Modulus at 100% elongation, M100",1.2,MPa,,"Table 8, row SBR-2, column Modulus at 100% elongation, M100 (MPa)",confirmed,
+SBR-3,"Modulus at 100% elongation, M100",1.3,MPa,,"Table 8, row SBR-3, column Modulus at 100% elongation, M100 (MPa)",confirmed,
+SBR-1,"Modulus at 300% elongation, M300",6.1,MPa,,"Table 8, row SBR-1, column Modulus at 300% elongation, M300 (MPa)",confirmed,
+SBR-2,"Modulus at 300% elongation, M300",4.9,MPa,,"Table 8, row SBR-2, column Modulus at 300% elongation, M300 (MPa)",confirmed,
+SBR-3,"Modulus at 300% elongation, M300",5.2,MPa,,"Table 8, row SBR-3, column Modulus at 300% elongation, M300 (MPa)",confirmed,
+SBR-1,tensile strength,20.8,MPa,,"Table 8, row SBR-1, column Tensile strength (MPa)",confirmed,
+SBR-2,tensile strength,21.1,MPa,,"Table 8, row SBR-2, column Tensile strength (MPa)",confirmed,
+SBR-3,tensile strength,19.6,MPa,,"Table 8, row SBR-3, column Tensile strength (MPa)",confirmed,
+SBR-1,elongation at break,710,%,,"Table 8, row SBR-1, column Elongation at break (%)",confirmed,
+SBR-2,elongation at break,809,%,,"Table 8, row SBR-2, column Elongation at break (%)",confirmed,
+SBR-3,elongation at break,715,%,,"Table 8, row SBR-3, column Elongation at break (%)",confirmed,
+SBR-1,Tear strength,41.0,kN/m,,"Table 8, row SBR-1, column Tear strength (kN/m)",confirmed,
+SBR-2,Tear strength,49.4,kN/m,,"Table 8, row SBR-2, column Tear strength (kN/m)",confirmed,
+SBR-3,Tear strength,44.0,kN/m,,"Table 8, row SBR-3, column Tear strength (kN/m)",confirmed,
+SBR-1,Hardness,52.2,shore A,,"Table 8, row SBR-1, column Hardness (shore A)",confirmed,
+SBR-2,Hardness,53.3,shore A,,"Table 8, row SBR-2, column Hardness (shore A)",confirmed,
+SBR-3,Hardness,54.2,shore A,,"Table 8, row SBR-3, column Hardness (shore A)",confirmed,
+SBR-1,<Gp> Longitudinal,31.4,°C,,"Table 8, row SBR-1, column <Gp> in MPa",needs checking,not checked against the table — could not find 'SBR-1' / '<Gp> in MPa' in Table 8
+SBR-2,<Gp> Circumferential,32.6,°C,,"Table 8, row SBR-2, column <Gp> in MPa",needs checking,not checked against the table — could not find 'SBR-2' / '<Gp> in MPa' in Table 8
+SBR-3,<Gp> Longitudinal,33.7,°C,,"Table 8, row SBR-3, column <Gp> in MPa",needs checking,not checked against the table — could not find 'SBR-3' / '<Gp> in MPa' in Table 8
+SBR-1,Compression set,7.95,%,,"Table 8, row SBR-1, column Compression set (%)",confirmed,
+SBR-2,Compression set,11.20,%,,"Table 8, row SBR-2, column Compression set (%)",confirmed,
+SBR-3,Compression set,10.84,%,,"Table 8, row SBR-3, column Compression set (%)",confirmed,
+SBR-1,density,1.127,g/cm³,,"Table 8, row SBR-1, column Density (g/cm3)",confirmed,
+SBR-2,density,1.139,g/cm³,,"Table 8, row SBR-2, column Density (g/cm3)",confirmed,
+SBR-3,density,1.153,g/cm³,,"Table 8, row SBR-3, column Density (g/cm3)",confirmed,
+SBR-1,Wear resistance,0.1490,cm3,,"Table 8, row SBR-1, column Wear resistance (cm3)",confirmed,
+SBR-2,Wear resistance,0.1277,cm3,,"Table 8, row SBR-2, column Wear resistance (cm3)",confirmed,
+SBR-3,Wear resistance,0.0958,cm3,,"Table 8, row SBR-3, column Wear resistance (cm3)",confirmed,

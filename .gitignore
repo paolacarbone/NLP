@@ -1,0 +1,89 @@
+# --- Papers: never commit these -------------------------------------------
+#
+# The corpus contains papers from Elsevier, Springer, ACS and Wiley. They are
+# not open access, and redistributing them — or their extracted full text, which
+# is the same content in another form — is a copyright problem regardless of the
+# licence on this code.
+#
+# The pipeline is happy without them: put your own PDFs in corpus/test_pdfs/,
+# add their DOIs to corpus/dois.json, and run it.
+corpus/test_pdfs/*.pdf
+corpus/pdfs/*.pdf
+corpus/**/*.docx
+experiments/**/paper.txt
+experiments/**/partial/
+experiments/**/*.log
+
+# The same content in other forms. corpus/text/ holds the complete extracted text
+# of every paper — that is the paper, not a derivative of it. corpus/test_set/
+# holds quoted passages and screenshots of printed tables.
+corpus/text/
+corpus/test_set/
+
+# Extraction output quotes the paper. Every text-pass record carries an `evidence`
+# field holding the sentence the value was read from, and across five papers that
+# came to 160,000 characters of verbatim Springer and Elsevier prose sitting in
+# tracked files — the same content the rule above excludes, arriving in a file type
+# the rule did not anticipate. These are intermediate output and are rebuilt by
+# running the pipeline; dataset/ carries the results without the full quotations.
+experiments/**/text_records.json
+experiments/**/merged.json
+experiments/**/validated.json
+corpus/archive/
+**/*paper*.txt
+
+# --- Secrets ---------------------------------------------------------------
+app/.env
+.env
+*.key
+
+# --- Private: correspondence and personal details --------------------------
+#
+# These are internal to the project and name real people. The correspondence log
+# reproduces private email threads; the overview carries pay rates and staff
+# admin contacts; the draft email is unsent. None of it belongs in a public repo.
+docs/Correspondence_Log.docx
+docs/Email_to_*.md
+docs/Project_Story_And_Next_Steps.docx
+Project Overview.docx
+HDPE_NLP_Project_Plan.docx
+docs/archive/
+
+# --- Local data ------------------------------------------------------------
+# The database is rebuilt by running the pipeline. Backups are snapshots of it.
+data/*.db
+app/data/*.db
+app/data/backup-*
+data/backup-*
+*.sqlite3
+
+# --- Python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# --- Node (only used to build the slide deck) ------------------------------
+node_modules/
+package-lock.json
+
+# --- OS / editor -----------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# --- Build and scratch output ----------------------------------------------
+*.pdf.tmp
+slide-*.jpg
+*.pdf.converted
+outputs/
+
+# LibreOffice lock files, left behind when a conversion is interrupted
+.~lock.*#
+~$*

@@ -1,0 +1,270 @@
+{
+  "paper": {"doi": "10.1007/s10965-020-02332-w", "first_author": "Gobetti", "year": 2020},
+  "samples": [
+    {
+      "sample_id": "R-HDPE 1",
+      "sample_name": "R-HDPE 1",
+      "polymer_type": "HDPE",
+      "source": "recycled HDPE compound (secondary raw material blend)",
+      "composition": "0% injection moulding secondary raw material, 51% extrusion secondary raw material, 48% blow moulding secondary raw material; 0.5% black masterbatch, 0.25% anti-moisture masterbatch, 0.25% anti-oxidant masterbatch",
+      "prior_use": "not_reported",
+      "processing_history": "compounded via co-rotating bi-screw extruder (ICMA San Giorgio, at Valsir recycling); not_reported number of cycles",
+      "forming_method": "injection moulded (Plastic Metal S.p.a. press, model Unyka 65)"
+    },
+    {
+      "sample_id": "R-HDPE 2",
+      "sample_name": "R-HDPE 2",
+      "polymer_type": "HDPE",
+      "source": "recycled HDPE compound (secondary raw material blend)",
+      "composition": "10% injection moulding secondary raw material, 39% extrusion secondary raw material, 50% blow moulding secondary raw material; 0.5% black masterbatch, 0.25% anti-moisture masterbatch, 0.25% anti-oxidant masterbatch",
+      "prior_use": "not_reported",
+      "processing_history": "compounded via co-rotating bi-screw extruder (ICMA San Giorgio, at Valsir recycling); not_reported number of cycles",
+      "forming_method": "injection moulded (Plastic Metal S.p.a. press, model Unyka 65)"
+    },
+    {
+      "sample_id": "R-HDPE 3",
+      "sample_name": "R-HDPE 3",
+      "polymer_type": "HDPE",
+      "source": "recycled HDPE compound (secondary raw material blend)",
+      "composition": "not_reported exact %; text states R-HDPE 3 is from the same production batch/recipe as R-HDPE 2 but a different silo/melt-index; 0.25% anti-moisture masterbatch, 0.25% anti-oxidant masterbatch reported",
+      "prior_use": "not_reported",
+      "processing_history": "compounded via co-rotating bi-screw extruder (ICMA San Giorgio, at Valsir recycling); not_reported number of cycles",
+      "forming_method": "injection moulded (Plastic Metal S.p.a. press, model Unyka 65)"
+    },
+    {
+      "sample_id": "R-HDPE 4",
+      "sample_name": "R-HDPE 4",
+      "polymer_type": "HDPE",
+      "source": "recycled HDPE compound (secondary raw material blend)",
+      "composition": "25% injection moulding secondary raw material, 28.5% extrusion secondary raw material, 45% blow moulding secondary raw material; 1% black masterbatch, 0.25% anti-moisture masterbatch, 0.25% anti-oxidant masterbatch",
+      "prior_use": "not_reported",
+      "processing_history": "compounded via co-rotating bi-screw extruder (ICMA San Giorgio, at Valsir recycling); not_reported number of cycles",
+      "forming_method": "injection moulded (Plastic Metal S.p.a. press, model Unyka 65)"
+    },
+    {
+      "sample_id": "R-HDPE 5",
+      "sample_name": "R-HDPE 5",
+      "polymer_type": "HDPE",
+      "source": "recycled HDPE compound (secondary raw material blend)",
+      "composition": "not_reported exact %; text states R-HDPE 5 is from the same production batch/recipe as R-HDPE 4 but a different silo/melt-index; 0.25% anti-moisture masterbatch, 0.25% anti-oxidant masterbatch reported",
+      "prior_use": "not_reported",
+      "processing_history": "compounded via co-rotating bi-screw extruder (ICMA San Giorgio, at Valsir recycling); not_reported number of cycles",
+      "forming_method": "injection moulded (Plastic Metal S.p.a. press, model Unyka 65)"
+    },
+    {
+      "sample_id": "R-HDPE 6",
+      "sample_name": "R-HDPE 6",
+      "polymer_type": "HDPE",
+      "source": "recycled HDPE compound (secondary raw material blend)",
+      "composition": "10% injection moulding secondary raw material, 48.5% extrusion secondary raw material, 40% blow moulding secondary raw material; 1% black masterbatch, 0.25% anti-moisture masterbatch, 0.25% anti-oxidant masterbatch",
+      "prior_use": "not_reported",
+      "processing_history": "compounded via co-rotating bi-screw extruder (ICMA San Giorgio, at Valsir recycling); not_reported number of cycles",
+      "forming_method": "injection moulded (Plastic Metal S.p.a. press, model Unyka 65)"
+    },
+    {
+      "sample_id": "R-HDPE 7",
+      "sample_name": "R-HDPE 7",
+      "polymer_type": "HDPE",
+      "source": "recycled HDPE compound (secondary raw material blend)",
+      "composition": "50% injection moulding secondary raw material, 40% extrusion secondary raw material, 9% blow moulding secondary raw material; 0.5% black masterbatch, 0.25% anti-moisture masterbatch, 0.25% anti-oxidant masterbatch",
+      "prior_use": "not_reported",
+      "processing_history": "compounded via co-rotating bi-screw extruder (ICMA San Giorgio, at Valsir recycling); not_reported number of cycles",
+      "forming_method": "injection moulded (Plastic Metal S.p.a. press, model Unyka 65)"
+    },
+    {
+      "sample_id": "R-HDPE 8",
+      "sample_name": "R-HDPE 8",
+      "polymer_type": "HDPE",
+      "source": "recycled HDPE compound (secondary raw material blend) with LDPE addition",
+      "composition": "15% injection moulding secondary raw material, 60% extrusion secondary raw material, 21% blow moulding secondary raw material; 0.5% black masterbatch, 0.25% anti-moisture masterbatch, 0.25% anti-oxidant masterbatch, 3%wt LDPE",
+      "prior_use": "not_reported",
+      "processing_history": "compounded via co-rotating bi-screw extruder (ICMA San Giorgio, at Valsir recycling); not_reported number of cycles",
+      "forming_method": "injection moulded (Plastic Metal S.p.a. press, model Unyka 65)"
+    },
+    {
+      "sample_id": "R-HDPE IM",
+      "sample_name": "R-HDPE IM",
+      "polymer_type": "HDPE",
+      "source": "recycled HDPE, single secondary-raw-material stream from injection moulding",
+      "composition": "100% injection moulding secondary raw material, 0% extrusion, 0% blow moulding; recipe otherwise not_reported (\"unknown\", fully characterized in retrospect per UNI 10667)",
+      "prior_use": "components originally produced by injection moulding (high melt flow index components)",
+      "processing_history": "not_reported (recipe/history unknown; individually tested as reference material)",
+      "forming_method": "injection moulded (Plastic Metal S.p.a. press, model Unyka 65)"
+    },
+    {
+      "sample_id": "PE 100",
+      "sample_name": "PE 100",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "composition": "not_reported (virgin reference resin)",
+      "prior_use": "not_reported",
+      "processing_history": "not_reported",
+      "forming_method": "injection moulded (Plastic Metal S.p.a. press, model Unyka 65)"
+    },
+    {
+      "sample_id": "PE100 + 5% R-LDPE",
+      "sample_name": "PE100 + 5% R-LDPE",
+      "polymer_type": "HDPE",
+      "source": "blend",
+      "composition": "PE100 (virgin HDPE) + 5%wt recycled LDPE (R-LDPE)",
+      "prior_use": "not_reported",
+      "processing_history": "not_reported",
+      "forming_method": "injection moulded (Plastic Metal S.p.a. press, model Unyka 65)"
+    }
+  ],
+  "records": [
+    {"sample_id": "R-HDPE 1", "property": "density", "value": "0,96 ± 0,01", "unit": "g/cm3", "condition": "not_reported", "method": "Archimedes principle (Radwag AS 220/C/2 density scale, Ethanol 96%V/V)", "evidence": "Table 1, row R-HDPE 1"},
+    {"sample_id": "R-HDPE 1", "property": "melt volume rate (MVR)", "value": "0,84 ± 0,03", "unit": "cm3/10 min", "condition": "190 °C, 5 kg", "method": "ISO1133 (Zwick Roell BMF-001 melt indexer)", "evidence": "Table 1, row R-HDPE 1"},
+    {"sample_id": "R-HDPE 2", "property": "density", "value": "0,96 ± 0,01", "unit": "g/cm3", "condition": "not_reported", "method": "Archimedes principle (Radwag AS 220/C/2 density scale, Ethanol 96%V/V)", "evidence": "Table 1, row R-HDPE 2"},
+    {"sample_id": "R-HDPE 2", "property": "melt volume rate (MVR)", "value": "0,77 ± 0,02", "unit": "cm3/10 min", "condition": "190 °C, 5 kg", "method": "ISO1133 (Zwick Roell BMF-001 melt indexer)", "evidence": "Table 1, row R-HDPE 2"},
+    {"sample_id": "R-HDPE 3", "property": "density", "value": "0,96 ± 0,01", "unit": "g/cm3", "condition": "not_reported", "method": "Archimedes principle (Radwag AS 220/C/2 density scale, Ethanol 96%V/V)", "evidence": "Table 1, row R-HDPE 3"},
+    {"sample_id": "R-HDPE 3", "property": "melt volume rate (MVR)", "value": "0,96 ± 0,03", "unit": "cm3/10 min", "condition": "190 °C, 5 kg", "method": "ISO1133 (Zwick Roell BMF-001 melt indexer)", "evidence": "Table 1, row R-HDPE 3"},
+    {"sample_id": "R-HDPE 4", "property": "density", "value": "0,96 ± 0,01", "unit": "g/cm3", "condition": "not_reported", "method": "Archimedes principle (Radwag AS 220/C/2 density scale, Ethanol 96%V/V)", "evidence": "Table 1, row R-HDPE 4"},
+    {"sample_id": "R-HDPE 4", "property": "melt volume rate (MVR)", "value": "0,77 ± 0,01", "unit": "cm3/10 min", "condition": "190 °C, 5 kg", "method": "ISO1133 (Zwick Roell BMF-001 melt indexer)", "evidence": "Table 1, row R-HDPE 4"},
+    {"sample_id": "R-HDPE 5", "property": "density", "value": "0,96 ± 0,01", "unit": "g/cm3", "condition": "not_reported", "method": "Archimedes principle (Radwag AS 220/C/2 density scale, Ethanol 96%V/V)", "evidence": "Table 1, row R-HDPE 5"},
+    {"sample_id": "R-HDPE 5", "property": "melt volume rate (MVR)", "value": "0,84 ± 0,01", "unit": "cm3/10 min", "condition": "190 °C, 5 kg", "method": "ISO1133 (Zwick Roell BMF-001 melt indexer)", "evidence": "Table 1, row R-HDPE 5"},
+    {"sample_id": "R-HDPE 6", "property": "density", "value": "0,96 ± 0,01", "unit": "g/cm3", "condition": "not_reported", "method": "Archimedes principle (Radwag AS 220/C/2 density scale, Ethanol 96%V/V)", "evidence": "Table 1, row R-HDPE 6"},
+    {"sample_id": "R-HDPE 6", "property": "melt volume rate (MVR)", "value": "0,78 ± 0,01", "unit": "cm3/10 min", "condition": "190 °C, 5 kg", "method": "ISO1133 (Zwick Roell BMF-001 melt indexer)", "evidence": "Table 1, row R-HDPE 6"},
+    {"sample_id": "R-HDPE 7", "property": "density", "value": "0,95 ± 0,01", "unit": "g/cm3", "condition": "not_reported", "method": "Archimedes principle (Radwag AS 220/C/2 density scale, Ethanol 96%V/V)", "evidence": "Table 1, row R-HDPE 7"},
+    {"sample_id": "R-HDPE 7", "property": "melt volume rate (MVR)", "value": "1,97 ± 0,03", "unit": "cm3/10 min", "condition": "190 °C, 5 kg", "method": "ISO1133 (Zwick Roell BMF-001 melt indexer)", "evidence": "Table 1, row R-HDPE 7"},
+    {"sample_id": "R-HDPE 8", "property": "density", "value": "0,95 ± 0,01", "unit": "g/cm3", "condition": "not_reported", "method": "Archimedes principle (Radwag AS 220/C/2 density scale, Ethanol 96%V/V)", "evidence": "Table 1, row R-HDPE 8"},
+    {"sample_id": "R-HDPE 8", "property": "melt volume rate (MVR)", "value": "0,75 ± 0,02", "unit": "cm3/10 min", "condition": "190 °C, 5 kg", "method": "ISO1133 (Zwick Roell BMF-001 melt indexer)", "evidence": "Table 1, row R-HDPE 8"},
+    {"sample_id": "R-HDPE IM", "property": "density", "value": "0,95 ± 0,01", "unit": "g/cm3", "condition": "not_reported", "method": "Archimedes principle (Radwag AS 220/C/2 density scale, Ethanol 96%V/V)", "evidence": "Table 1, row R-HDPE IM"},
+    {"sample_id": "R-HDPE IM", "property": "melt volume rate (MVR)", "value": "4,16 ± 0,01", "unit": "cm3/10 min", "condition": "190 °C, 5 kg", "method": "ISO1133 (Zwick Roell BMF-001 melt indexer)", "evidence": "Table 1, row R-HDPE IM"},
+    {"sample_id": "PE 100", "property": "density", "value": "0,95 ± 0,01", "unit": "g/cm3", "condition": "not_reported", "method": "Archimedes principle (Radwag AS 220/C/2 density scale, Ethanol 96%V/V)", "evidence": "Table 1, row PE 100"},
+    {"sample_id": "PE 100", "property": "melt volume rate (MVR)", "value": "0,43 ± 0,02", "unit": "cm3/10 min", "condition": "190 °C, 5 kg", "method": "ISO1133 (Zwick Roell BMF-001 melt indexer)", "evidence": "Table 1, row PE 100"},
+    {"sample_id": "PE100 + 5% R-LDPE", "property": "density", "value": "0,96 ± 0,01", "unit": "g/cm3", "condition": "not_reported", "method": "Archimedes principle (Radwag AS 220/C/2 density scale, Ethanol 96%V/V)", "evidence": "Table 1, row PE100 + 5% R-LDPE"},
+    {"sample_id": "PE100 + 5% R-LDPE", "property": "melt volume rate (MVR)", "value": "0,42 ± 0,01", "unit": "cm3/10 min", "condition": "190 °C, 5 kg", "method": "ISO1133 (Zwick Roell BMF-001 melt indexer)", "evidence": "Table 1, row PE100 + 5% R-LDPE"},
+
+    {"sample_id": "R-HDPE 1", "property": "low temperature melting peak", "value": "124,5 ± 1,1", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 1"},
+    {"sample_id": "R-HDPE 1", "property": "high temperature melting peak", "value": "139,2 ± 1,3", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 1"},
+    {"sample_id": "R-HDPE 1", "property": "crystallinity", "value": "56,3 ± 1,7", "unit": "%", "condition": "not_reported", "method": "DSC, calculated per Eq. 1", "evidence": "Table 2, row R-HDPE 1"},
+    {"sample_id": "R-HDPE 1", "property": "SIS ratio", "value": "27,8 ± 2,3", "unit": "%", "condition": "not_reported", "method": "DSC, stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 1"},
+
+    {"sample_id": "R-HDPE 2", "property": "low temperature melting peak", "value": "124,3 ± 1,3", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 2"},
+    {"sample_id": "R-HDPE 2", "property": "high temperature melting peak", "value": "139,0 ± 0,5", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 2"},
+    {"sample_id": "R-HDPE 2", "property": "crystallinity", "value": "65,8 ± 2,7", "unit": "%", "condition": "not_reported", "method": "DSC, calculated per Eq. 1", "evidence": "Table 2, row R-HDPE 2"},
+    {"sample_id": "R-HDPE 2", "property": "SIS ratio", "value": "30,0 ± 0,2", "unit": "%", "condition": "not_reported", "method": "DSC, stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 2"},
+
+    {"sample_id": "R-HDPE 3", "property": "low temperature melting peak", "value": "124,8 ± 1,1", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 3"},
+    {"sample_id": "R-HDPE 3", "property": "high temperature melting peak", "value": "139,0 ± 0,2", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 3"},
+    {"sample_id": "R-HDPE 3", "property": "crystallinity", "value": "58,6 ± 2,8", "unit": "%", "condition": "not_reported", "method": "DSC, calculated per Eq. 1", "evidence": "Table 2, row R-HDPE 3"},
+    {"sample_id": "R-HDPE 3", "property": "SIS ratio", "value": "30,3 ± 0,4", "unit": "%", "condition": "not_reported", "method": "DSC, stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 3"},
+
+    {"sample_id": "R-HDPE 4", "property": "low temperature melting peak", "value": "123,5 ± 0,1", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 4"},
+    {"sample_id": "R-HDPE 4", "property": "high temperature melting peak", "value": "137,7 ± 0,6", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 4"},
+    {"sample_id": "R-HDPE 4", "property": "crystallinity", "value": "62,9 ± 2,9", "unit": "%", "condition": "not_reported", "method": "DSC, calculated per Eq. 1", "evidence": "Table 2, row R-HDPE 4"},
+    {"sample_id": "R-HDPE 4", "property": "SIS ratio", "value": "29,9 ± 2,1", "unit": "%", "condition": "not_reported", "method": "DSC, stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 4"},
+
+    {"sample_id": "R-HDPE 5", "property": "low temperature melting peak", "value": "124,4 ± 0,7", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 5"},
+    {"sample_id": "R-HDPE 5", "property": "high temperature melting peak", "value": "139,8 ± 0,7", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 5"},
+    {"sample_id": "R-HDPE 5", "property": "crystallinity", "value": "63,5 ± 0,1", "unit": "%", "condition": "not_reported", "method": "DSC, calculated per Eq. 1", "evidence": "Table 2, row R-HDPE 5"},
+    {"sample_id": "R-HDPE 5", "property": "SIS ratio", "value": "33,8 ± 0,6", "unit": "%", "condition": "not_reported", "method": "DSC, stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 5"},
+
+    {"sample_id": "R-HDPE 6", "property": "low temperature melting peak", "value": "125,6 ± 1,1", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 6"},
+    {"sample_id": "R-HDPE 6", "property": "high temperature melting peak", "value": "140,2 ± 2,9", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 6"},
+    {"sample_id": "R-HDPE 6", "property": "crystallinity", "value": "61,9 ± 0,2", "unit": "%", "condition": "not_reported", "method": "DSC, calculated per Eq. 1", "evidence": "Table 2, row R-HDPE 6"},
+    {"sample_id": "R-HDPE 6", "property": "SIS ratio", "value": "30,1 ± 2,1", "unit": "%", "condition": "not_reported", "method": "DSC, stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 6"},
+
+    {"sample_id": "R-HDPE 7", "property": "low temperature melting peak", "value": "123,4 ± 0,7", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 7"},
+    {"sample_id": "R-HDPE 7", "property": "high temperature melting peak", "value": "137,8 ± 0,7", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 7"},
+    {"sample_id": "R-HDPE 7", "property": "crystallinity", "value": "59,8 ± 3,0", "unit": "%", "condition": "not_reported", "method": "DSC, calculated per Eq. 1", "evidence": "Table 2, row R-HDPE 7"},
+    {"sample_id": "R-HDPE 7", "property": "SIS ratio", "value": "34,9 ± 3,1", "unit": "%", "condition": "not_reported", "method": "DSC, stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 7"},
+
+    {"sample_id": "R-HDPE 8", "property": "low temperature melting peak", "value": "123,9 ± 0,6", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 8"},
+    {"sample_id": "R-HDPE 8", "property": "high temperature melting peak", "value": "136,1 ± 0,6", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 8"},
+    {"sample_id": "R-HDPE 8", "property": "crystallinity", "value": "52,5 ± 3,2", "unit": "%", "condition": "not_reported", "method": "DSC, calculated per Eq. 1", "evidence": "Table 2, row R-HDPE 8"},
+    {"sample_id": "R-HDPE 8", "property": "SIS ratio", "value": "51,7 ± 2,3", "unit": "%", "condition": "not_reported", "method": "DSC, stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE 8"},
+
+    {"sample_id": "R-HDPE IM", "property": "low temperature melting peak", "value": "123,6 ± 0,2", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE IM"},
+    {"sample_id": "R-HDPE IM", "property": "high temperature melting peak", "value": "139,4 ± 0,1", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE IM"},
+    {"sample_id": "R-HDPE IM", "property": "crystallinity", "value": "56,0 ± 1,8", "unit": "%", "condition": "not_reported", "method": "DSC, calculated per Eq. 1", "evidence": "Table 2, row R-HDPE IM"},
+    {"sample_id": "R-HDPE IM", "property": "SIS ratio", "value": "23,8 ± 2,2", "unit": "%", "condition": "not_reported", "method": "DSC, stepwise isothermal segregation (SIS)", "evidence": "Table 2, row R-HDPE IM"},
+
+    {"sample_id": "PE 100", "property": "low temperature melting peak", "value": "127,1 ± 1,1", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row PE 100"},
+    {"sample_id": "PE 100", "property": "high temperature melting peak", "value": "140,6 ± 0,1", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row PE 100"},
+    {"sample_id": "PE 100", "property": "crystallinity", "value": "59,3 ± 1,1", "unit": "%", "condition": "not_reported", "method": "DSC, calculated per Eq. 1", "evidence": "Table 2, row PE 100"},
+    {"sample_id": "PE 100", "property": "SIS ratio", "value": "36,0 ± 2,3", "unit": "%", "condition": "not_reported", "method": "DSC, stepwise isothermal segregation (SIS)", "evidence": "Table 2, row PE 100"},
+
+    {"sample_id": "PE100 + 5% R-LDPE", "property": "low temperature melting peak", "value": "125,9 ± 1,3", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row PE100 + R-LDPE"},
+    {"sample_id": "PE100 + 5% R-LDPE", "property": "high temperature melting peak", "value": "139,0 ± 1,7", "unit": "°C", "condition": "not_reported", "method": "DSC (Netzsch DSC 200 F3 Maia), stepwise isothermal segregation (SIS)", "evidence": "Table 2, row PE100 + R-LDPE"},
+    {"sample_id": "PE100 + 5% R-LDPE", "property": "crystallinity", "value": "60,7 ± 2,4", "unit": "%", "condition": "not_reported", "method": "DSC, calculated per Eq. 1", "evidence": "Table 2, row PE100 + R-LDPE"},
+    {"sample_id": "PE100 + 5% R-LDPE", "property": "SIS ratio", "value": "40,7 ± 0,8", "unit": "%", "condition": "not_reported", "method": "DSC, stepwise isothermal segregation (SIS)", "evidence": "Table 2, row PE100 + R-LDPE"},
+
+    {"sample_id": "R-HDPE 1", "property": "natural draw ratio (NDR)", "value": "6,9 ± 0,1", "unit": "dimensionless", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801)", "evidence": "Table 3, row HDPE 1"},
+    {"sample_id": "R-HDPE 1", "property": "strain hardening modulus <Gp>", "value": "12,4 ± 0,8", "unit": "MPa", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801), Neo-Hookean model", "evidence": "Table 3, row HDPE 1"},
+    {"sample_id": "R-HDPE 1", "property": "natural draw ratio (NDR)", "value": "4,4 ± 0,1", "unit": "dimensionless", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), ISO 527-2 specimen type 1BA", "evidence": "Table 3, row HDPE 1"},
+    {"sample_id": "R-HDPE 1", "property": "strain hardening modulus <Gp>", "value": "55,9 ± 1,6", "unit": "MPa", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), Neo-Hookean model", "evidence": "Table 3, row HDPE 1"},
+
+    {"sample_id": "R-HDPE 2", "property": "natural draw ratio (NDR)", "value": "6,4 ± 0,3", "unit": "dimensionless", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801)", "evidence": "Table 3, row HDPE 2"},
+    {"sample_id": "R-HDPE 2", "property": "strain hardening modulus <Gp>", "value": "15,0 ± 0,3", "unit": "MPa", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801), Neo-Hookean model", "evidence": "Table 3, row HDPE 2"},
+    {"sample_id": "R-HDPE 2", "property": "natural draw ratio (NDR)", "value": "4,2 ± 0,1", "unit": "dimensionless", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), ISO 527-2 specimen type 1BA", "evidence": "Table 3, row HDPE 2"},
+    {"sample_id": "R-HDPE 2", "property": "strain hardening modulus <Gp>", "value": "64,1 ± 1,0", "unit": "MPa", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), Neo-Hookean model", "evidence": "Table 3, row HDPE 2"},
+
+    {"sample_id": "R-HDPE 3", "property": "natural draw ratio (NDR)", "value": "6,8 ± 0,1", "unit": "dimensionless", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801)", "evidence": "Table 3, row HDPE 3"},
+    {"sample_id": "R-HDPE 3", "property": "strain hardening modulus <Gp>", "value": "14,7 ± 0,1", "unit": "MPa", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801), Neo-Hookean model", "evidence": "Table 3, row HDPE 3"},
+    {"sample_id": "R-HDPE 3", "property": "natural draw ratio (NDR)", "value": "4,2 ± 0,2", "unit": "dimensionless", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), ISO 527-2 specimen type 1BA", "evidence": "Table 3, row HDPE 3"},
+    {"sample_id": "R-HDPE 3", "property": "strain hardening modulus <Gp>", "value": "64,4 ± 1,4", "unit": "MPa", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), Neo-Hookean model", "evidence": "Table 3, row HDPE 3"},
+
+    {"sample_id": "R-HDPE 4", "property": "natural draw ratio (NDR)", "value": "6,5 ± 0,2", "unit": "dimensionless", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801)", "evidence": "Table 3, row HDPE 4"},
+    {"sample_id": "R-HDPE 4", "property": "strain hardening modulus <Gp>", "value": "16,6 ± 0,4", "unit": "MPa", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801), Neo-Hookean model", "evidence": "Table 3, row HDPE 4"},
+    {"sample_id": "R-HDPE 4", "property": "natural draw ratio (NDR)", "value": "4,1 ± 0,2", "unit": "dimensionless", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), ISO 527-2 specimen type 1BA", "evidence": "Table 3, row HDPE 4"},
+    {"sample_id": "R-HDPE 4", "property": "strain hardening modulus <Gp>", "value": "69,8 ± 1,8", "unit": "MPa", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), Neo-Hookean model", "evidence": "Table 3, row HDPE 4"},
+
+    {"sample_id": "R-HDPE 5", "property": "natural draw ratio (NDR)", "value": "6,7 ± 0,1", "unit": "dimensionless", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801)", "evidence": "Table 3, row HDPE 5"},
+    {"sample_id": "R-HDPE 5", "property": "strain hardening modulus <Gp>", "value": "14,4 ± 0,1", "unit": "MPa", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801), Neo-Hookean model", "evidence": "Table 3, row HDPE 5"},
+    {"sample_id": "R-HDPE 5", "property": "natural draw ratio (NDR)", "value": "4,1 ± 0,1", "unit": "dimensionless", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), ISO 527-2 specimen type 1BA", "evidence": "Table 3, row HDPE 5"},
+    {"sample_id": "R-HDPE 5", "property": "strain hardening modulus <Gp>", "value": "62,3 ± 1,3", "unit": "MPa", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), Neo-Hookean model", "evidence": "Table 3, row HDPE 5"},
+
+    {"sample_id": "R-HDPE 6", "property": "natural draw ratio (NDR)", "value": "6,7 ± 0,1", "unit": "dimensionless", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801)", "evidence": "Table 3, row HDPE 6"},
+    {"sample_id": "R-HDPE 6", "property": "strain hardening modulus <Gp>", "value": "15,5 ± 0,4", "unit": "MPa", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801), Neo-Hookean model", "evidence": "Table 3, row HDPE 6"},
+    {"sample_id": "R-HDPE 6", "property": "natural draw ratio (NDR)", "value": "4,2 ± 0,1", "unit": "dimensionless", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), ISO 527-2 specimen type 1BA", "evidence": "Table 3, row HDPE 6"},
+    {"sample_id": "R-HDPE 6", "property": "strain hardening modulus <Gp>", "value": "66,6 ± 0,9", "unit": "MPa", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), Neo-Hookean model", "evidence": "Table 3, row HDPE 6"},
+
+    {"sample_id": "R-HDPE 7", "property": "natural draw ratio (NDR)", "value": "6,6 ± 0,2", "unit": "dimensionless", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801)", "evidence": "Table 3, row HDPE 7"},
+    {"sample_id": "R-HDPE 7", "property": "strain hardening modulus <Gp>", "value": "13,2 ± 0,2", "unit": "MPa", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801), Neo-Hookean model", "evidence": "Table 3, row HDPE 7"},
+    {"sample_id": "R-HDPE 7", "property": "natural draw ratio (NDR)", "value": "4,1 ± 0,2", "unit": "dimensionless", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), ISO 527-2 specimen type 1BA", "evidence": "Table 3, row HDPE 7"},
+    {"sample_id": "R-HDPE 7", "property": "strain hardening modulus <Gp>", "value": "59,5 ± 1,4", "unit": "MPa", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), Neo-Hookean model", "evidence": "Table 3, row HDPE 7"},
+
+    {"sample_id": "R-HDPE 8", "property": "natural draw ratio (NDR)", "value": "5,5 ± 0,1", "unit": "dimensionless", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801)", "evidence": "Table 3, row HDPE 8"},
+    {"sample_id": "R-HDPE 8", "property": "strain hardening modulus <Gp>", "value": "16,9 ± 0,4", "unit": "MPa", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801), Neo-Hookean model", "evidence": "Table 3, row HDPE 8"},
+    {"sample_id": "R-HDPE 8", "property": "natural draw ratio (NDR)", "value": "3,6 ± 0,1", "unit": "dimensionless", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), ISO 527-2 specimen type 1BA", "evidence": "Table 3, row HDPE 8"},
+    {"sample_id": "R-HDPE 8", "property": "strain hardening modulus <Gp>", "value": "70,9 ± 0,2", "unit": "MPa", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), Neo-Hookean model", "evidence": "Table 3, row HDPE 8"},
+
+    {"sample_id": "R-HDPE IM", "property": "natural draw ratio (NDR)", "value": "7,2 ± 0,1", "unit": "dimensionless", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801)", "evidence": "Table 3, row HDPE IM"},
+    {"sample_id": "R-HDPE IM", "property": "strain hardening modulus <Gp>", "value": "11,0 ± 0,3", "unit": "MPa", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801), Neo-Hookean model", "evidence": "Table 3, row HDPE IM"},
+    {"sample_id": "R-HDPE IM", "property": "natural draw ratio (NDR)", "value": "4,8 ± 0,1", "unit": "dimensionless", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), ISO 527-2 specimen type 1BA", "evidence": "Table 3, row HDPE IM"},
+    {"sample_id": "R-HDPE IM", "property": "strain hardening modulus <Gp>", "value": "48,0 ± 1,4", "unit": "MPa", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), Neo-Hookean model", "evidence": "Table 3, row HDPE IM"},
+
+    {"sample_id": "PE 100", "property": "natural draw ratio (NDR)", "value": "6,2 ± 0,1", "unit": "dimensionless", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801)", "evidence": "Table 3, row PE 100"},
+    {"sample_id": "PE 100", "property": "strain hardening modulus <Gp>", "value": "16,4 ± 0,8", "unit": "MPa", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801), Neo-Hookean model", "evidence": "Table 3, row PE 100"},
+    {"sample_id": "PE 100", "property": "natural draw ratio (NDR)", "value": "3,8 ± 0,1", "unit": "dimensionless", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), ISO 527-2 specimen type 1BA", "evidence": "Table 3, row PE 100"},
+    {"sample_id": "PE 100", "property": "strain hardening modulus <Gp>", "value": "69,6 ± 2,1", "unit": "MPa", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), Neo-Hookean model", "evidence": "Table 3, row PE 100"},
+
+    {"sample_id": "PE100 + 5% R-LDPE", "property": "natural draw ratio (NDR)", "value": "6,3 ± 0,2", "unit": "dimensionless", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801)", "evidence": "Table 3, row PE100 + R-LDPE"},
+    {"sample_id": "PE100 + 5% R-LDPE", "property": "strain hardening modulus <Gp>", "value": "16,0 ± 0,2", "unit": "MPa", "condition": "80 °C, 20 mm/min", "method": "ISO 18488:2015 tensile test (Instron 8801), Neo-Hookean model", "evidence": "Table 3, row PE100 + R-LDPE"},
+    {"sample_id": "PE100 + 5% R-LDPE", "property": "natural draw ratio (NDR)", "value": "3,9 ± 0,2", "unit": "dimensionless", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), ISO 527-2 specimen type 1BA", "evidence": "Table 3, row PE100 + R-LDPE"},
+    {"sample_id": "PE100 + 5% R-LDPE", "property": "strain hardening modulus <Gp>", "value": "65,1 ± 2,8", "unit": "MPa", "condition": "23 °C (room temperature), 0.5 mm/min", "method": "tensile test (Zwick Roell Z005), Neo-Hookean model", "evidence": "Table 3, row PE100 + R-LDPE"},
+
+    {"sample_id": "R-HDPE IM", "property": "environmental stress cracking resistance (ESCR)", "value": "73", "unit": "h", "condition": "Condition C (100% Igepal, 100 °C)", "method": "ASTM D1693 Bell Telephone test", "evidence": "The environmental stress cracking resistance of HDPE IM is 73 h for test condition C and 330 h for test condition B while all the other materials have passed the 1000 h test."},
+    {"sample_id": "R-HDPE IM", "property": "environmental stress cracking resistance (ESCR)", "value": "330", "unit": "h", "condition": "Condition B (10% Igepal-90% distilled water, 50 °C)", "method": "ASTM D1693 Bell Telephone test", "evidence": "The environmental stress cracking resistance of HDPE IM is 73 h for test condition C and 330 h for test condition B while all the other materials have passed the 1000 h test."},
+    {"sample_id": "R-HDPE 1", "property": "environmental stress cracking resistance (ESCR)", "value": "> 1000", "unit": "h", "condition": "not_reported", "method": "ASTM D1693 Bell Telephone test", "evidence": "while all the other materials have passed the 1000 h test"},
+    {"sample_id": "R-HDPE 2", "property": "environmental stress cracking resistance (ESCR)", "value": "> 1000", "unit": "h", "condition": "not_reported", "method": "ASTM D1693 Bell Telephone test", "evidence": "while all the other materials have passed the 1000 h test"},
+    {"sample_id": "R-HDPE 3", "property": "environmental stress cracking resistance (ESCR)", "value": "> 1000", "unit": "h", "condition": "not_reported", "method": "ASTM D1693 Bell Telephone test", "evidence": "while all the other materials have passed the 1000 h test"},
+    {"sample_id": "R-HDPE 4", "property": "environmental stress cracking resistance (ESCR)", "value": "> 1000", "unit": "h", "condition": "not_reported", "method": "ASTM D1693 Bell Telephone test", "evidence": "while all the other materials have passed the 1000 h test"},
+    {"sample_id": "R-HDPE 5", "property": "environmental stress cracking resistance (ESCR)", "value": "> 1000", "unit": "h", "condition": "not_reported", "method": "ASTM D1693 Bell Telephone test", "evidence": "while all the other materials have passed the 1000 h test"},
+    {"sample_id": "R-HDPE 6", "property": "environmental stress cracking resistance (ESCR)", "value": "> 1000", "unit": "h", "condition": "not_reported", "method": "ASTM D1693 Bell Telephone test", "evidence": "while all the other materials have passed the 1000 h test"},
+    {"sample_id": "R-HDPE 7", "property": "environmental stress cracking resistance (ESCR)", "value": "> 1000", "unit": "h", "condition": "not_reported", "method": "ASTM D1693 Bell Telephone test", "evidence": "while all the other materials have passed the 1000 h test"},
+    {"sample_id": "R-HDPE 8", "property": "environmental stress cracking resistance (ESCR)", "value": "> 1000", "unit": "h", "condition": "not_reported", "method": "ASTM D1693 Bell Telephone test", "evidence": "while all the other materials have passed the 1000 h test"},
+    {"sample_id": "PE 100", "property": "environmental stress cracking resistance (ESCR)", "value": "> 1000", "unit": "h", "condition": "not_reported", "method": "ASTM D1693 Bell Telephone test", "evidence": "while all the other materials have passed the 1000 h test"},
+    {"sample_id": "PE100 + 5% R-LDPE", "property": "environmental stress cracking resistance (ESCR)", "value": "> 1000", "unit": "h", "condition": "not_reported", "method": "ASTM D1693 Bell Telephone test", "evidence": "while all the other materials have passed the 1000 h test"}
+  ],
+  "extraction_notes": [
+    "Table 1 in the source text is OCR-garbled: sample row labels, the injection/extrusion/blow-moulding %wt columns, and the density/MVR columns appear in separate blocks rather than aligned per row. Density and MVR values were matched to R-HDPE 1–8 by positional order (8 labelled rows, then 8 numeric density/MVR pairs in the same sequence), which is the most defensible non-inferential mapping given the layout.",
+    "R-HDPE 3 and R-HDPE 5 have no explicit injection/extrusion/blow-moulding percentages printed in Table 1 (only masterbatch info appears for their rows). The Introduction states samples 2–3 and 4–5 come from 'the same production batch' but with 'different melt flow index value for different silos' — this is reported context, not an inferred number, so it is included in composition as text, but the specific %wt figures for R-HDPE 3 and R-HDPE 5 are left not_reported per the hard rule against guessing.",
+    "Table 2 and Table 3 sample-row headers are also OCR-concatenated (all sample names printed together before the data rows). Data rows were matched to samples by positional order matching the same 11-sample sequence used in Table 1 (R-HDPE 1–8, R-HDPE IM, PE 100, PE100+R-LDPE), which is internally consistent across both tables.",
+    "Table 1's title mentions 'Melt Flow Rate MFR' but no MFR values are printed in the extracted table text — only MVR values are present, so no MFR records were created.",
+    "The ESCR result for 'all the other materials' passing 1000 h does not specify which test condition (B, C, or both) it applies to, so condition is recorded as not_reported for those records.",
+    "Density measurement method section names only the instrument (Radwag AS 220/C/2, Archimedes principle) and does not cite a specific ISO/ASTM standard, so no standard code is given for that method field."
+  ]
+}

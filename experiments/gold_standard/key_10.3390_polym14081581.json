@@ -1,0 +1,117 @@
+{
+  "paper": {
+    "doi": "10.3390/polym14081581"
+  },
+  "made_by": "generated from the reconstructed table grid (pipeline/make_answer_key.py)",
+  "notes": [
+    "Table 1 is recipe — composition columns skipped, measured columns kept",
+    "Built from where the words sit on the page, so it is independent of the extractor, the prompt and the model — but not of the grid code itself.",
+    "Covers results tables only. Values stated in prose or figures are not here, so recall against this key is recall against the tables, not the paper."
+  ],
+  "samples": [
+    "A25",
+    "A50",
+    "A75",
+    "B25",
+    "B50",
+    "B75"
+  ],
+  "records": [
+    {
+      "sample_name": "A25",
+      "property": "PE100-RC",
+      "property_as_written": "PE100-RC",
+      "value": "75",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "A25",
+      "property": "rPE-A",
+      "property_as_written": "rPE-A",
+      "value": "25",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "A50",
+      "property": "PE100-RC",
+      "property_as_written": "PE100-RC",
+      "value": "50",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "A50",
+      "property": "rPE-A",
+      "property_as_written": "rPE-A",
+      "value": "50",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "A75",
+      "property": "PE100-RC",
+      "property_as_written": "PE100-RC",
+      "value": "25",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "A75",
+      "property": "rPE-A",
+      "property_as_written": "rPE-A",
+      "value": "75",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "B25",
+      "property": "PE100-RC",
+      "property_as_written": "PE100-RC",
+      "value": "75",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "B25",
+      "property": "rPE-B",
+      "property_as_written": "rPE-B",
+      "value": "25",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "B50",
+      "property": "PE100-RC",
+      "property_as_written": "PE100-RC",
+      "value": "50",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "B50",
+      "property": "rPE-B",
+      "property_as_written": "rPE-B",
+      "value": "50",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "B75",
+      "property": "PE100-RC",
+      "property_as_written": "PE100-RC",
+      "value": "25",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "B75",
+      "property": "rPE-B",
+      "property_as_written": "rPE-B",
+      "value": "75",
+      "unit": "",
+      "location": "Table 1"
+    }
+  ]
+}

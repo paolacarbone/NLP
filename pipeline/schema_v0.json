@@ -1,0 +1,55 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Polymer property extraction record — schema v0 (Week 1)",
+  "description": "One extraction output per paper/passage. Sample-centric: the entity that has properties is a specific sample with its source and processing history, not 'HDPE' in general.",
+  "type": "object",
+  "required": ["paper", "samples", "records"],
+  "properties": {
+    "paper": {
+      "type": "object",
+      "properties": {
+        "doi": { "type": "string" },
+        "first_author": { "type": "string" },
+        "year": { "type": ["integer", "null"] }
+      }
+    },
+    "samples": {
+      "description": "Roster of every distinct material sample mentioned. Records below must reference these IDs.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sample_id", "polymer_type"],
+        "properties": {
+          "sample_id": { "type": "string", "description": "Verbatim name used in the paper, e.g. 'rPE-E2', 'BL3', 'PCR 4'. For class-level statements use e.g. 'virgin blow-molding PE-HD grades (class)'." },
+          "polymer_type": { "type": "string", "description": "e.g. HDPE, rPE-HD, PP" },
+          "source": { "type": "string", "description": "e.g. post-consumer recyclate / virgin / supplier; 'not_reported' if absent" },
+          "processing_history": { "type": "string", "description": "e.g. injection molded per ISO 17855-2; re-extruded; 'not_reported' if absent" }
+        }
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sample_id", "property", "value", "condition", "evidence_quote"],
+        "properties": {
+          "sample_id": { "type": "string", "description": "Must match an entry in samples[]" },
+          "property": { "type": "string", "description": "As named in the text, e.g. 'melt flow rate (MFR)', 'density', 'Charpy notched impact strength'" },
+          "value": { "type": "string", "description": "Exactly as reported, including ranges ('0.25–0.80') and uncertainty ('0.94 ± 0.01'). Qualitative findings allowed, e.g. 'higher than virgin'." },
+          "unit": { "type": "string", "description": "'g/10 min', 'MPa', ... ; 'dimensionless' or 'not_reported' as needed" },
+          "condition": { "type": "string", "description": "Measurement conditions, e.g. '190 °C, 2.16 kg'. Use 'not_reported' if genuinely absent — never guess." },
+          "method": { "type": "string", "description": "Instrument/standard, e.g. 'ISO 1133', 'GPC'; 'not_reported' if absent" },
+          "value_type": { "type": "string", "enum": ["single", "range", "aggregate", "qualitative"], "description": "'aggregate' for averages over several samples" },
+          "evidence_quote": { "type": "string", "description": "VERBATIM sentence/cell fragment from the source supporting ALL fields of this record. Mandatory. No paraphrase." },
+          "location_hint": { "type": "string", "description": "e.g. 'Results, density paragraph', 'Table 3, row BL3'" },
+          "complete": { "type": "boolean", "description": "false if condition or sample identity had to be marked not_reported" }
+        }
+      }
+    },
+    "extraction_notes": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Ambiguities, contradictions in the source, or judgement calls the extractor had to make. Empty array if none."
+    }
+  }
+}

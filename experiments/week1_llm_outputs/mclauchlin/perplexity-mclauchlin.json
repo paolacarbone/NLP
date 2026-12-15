@@ -1,0 +1,647 @@
+{
+  "paper": {
+    "doi": "",
+    "first_author": "McLauchlin",
+    "year": 2023
+  },
+  "samples": [
+    {
+      "sample_id": "PCR-Q",
+      "polymer_type": "rHDPE",
+      "source": "post-consumer recyclate",
+      "processing_history": "bottle grade post-consumer resin; extruded into pellets for phase 1 and phase 2 trials; phase 1 control and blended formulations; phase 2 selected for extrusion blow moulding trial"
+    },
+    {
+      "sample_id": "PCR-V",
+      "polymer_type": "rHDPE",
+      "source": "post-consumer recyclate",
+      "processing_history": "bottle grade post-consumer resin; extruded into pellets for phase 1 and phase 2 trials; phase 1 control and blended formulations; phase 2 selected for extrusion blow moulding trial"
+    },
+    {
+      "sample_id": "Virgin 5502",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "used as virgin resin control in phase 2 extrusion blow moulding trial"
+    },
+    {
+      "sample_id": "NAV101",
+      "polymer_type": "rLDPE",
+      "source": "supplier",
+      "processing_history": "used as additive in phase 1 and phase 2 extrusion trials"
+    },
+    {
+      "sample_id": "1001AV",
+      "polymer_type": "LLDPE",
+      "source": "supplier",
+      "processing_history": "used as additive in phase 1 extrusion trials"
+    },
+    {
+      "sample_id": "HIFOR LF1020",
+      "polymer_type": "LLDPE",
+      "source": "supplier",
+      "processing_history": "used as additive in phase 2 extrusion trials"
+    },
+    {
+      "sample_id": "Borsafe HE3490-LS-H",
+      "polymer_type": "bimodal PE",
+      "source": "supplier",
+      "processing_history": "used as additive in phase 1 extrusion trials"
+    },
+    {
+      "sample_id": "Hostalen CRP100",
+      "polymer_type": "HMWPE",
+      "source": "supplier",
+      "processing_history": "used as additive in phase 1 extrusion trials"
+    },
+    {
+      "sample_id": "PE HD10530-LB",
+      "polymer_type": "HMWPE",
+      "source": "supplier",
+      "processing_history": "used as additive in phase 2 extrusion trials"
+    },
+    {
+      "sample_id": "Ken-React CAPS KPR 12LV",
+      "polymer_type": "titanate",
+      "source": "supplier",
+      "processing_history": "used as compatibilising additive in phase 1 extrusion trials"
+    },
+    {
+      "sample_id": "Nexamite M48",
+      "polymer_type": "chain extender",
+      "source": "supplier",
+      "processing_history": "used as additive in phase 1 extrusion trials"
+    },
+    {
+      "sample_id": "Dellite 72T",
+      "polymer_type": "nanoclay",
+      "source": "supplier",
+      "processing_history": "used as additive in phase 1 extrusion trials"
+    },
+    {
+      "sample_id": "CW9",
+      "polymer_type": "nanoclay",
+      "source": "supplier",
+      "processing_history": "used as additive in phase 1 extrusion trials"
+    }
+  ],
+  "records": [
+    {
+      "sample_id": "PCR-Q",
+      "property": "density",
+      "value": "958",
+      "unit": "kgm3",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "PCR-Q Lyondell Basell rHDPE Hostalen QCP 5603 958 0.40 1200 Not given",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "PCR-Q",
+      "property": "melt flow index",
+      "value": "0.40",
+      "unit": "g10min",
+      "condition": "190 C2.16 kg",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "PCR-Q Lyondell Basell rHDPE Hostalen QCP 5603 958 0.40 1200 Not given",
+      "location_hint": "Table 1",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-Q",
+      "property": "youngs modulus",
+      "value": "1200",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "PCR-Q Lyondell Basell rHDPE Hostalen QCP 5603 958 0.40 1200 Not given",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "PCR-V",
+      "property": "density",
+      "value": "950",
+      "unit": "kgm3",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "PCR-V Viridor rHDPE rHDPE-VPR 020 950 0.65 1000-1500a Not given",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "PCR-V",
+      "property": "melt flow index",
+      "value": "0.65",
+      "unit": "g10min",
+      "condition": "190 C2.16 kg",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "PCR-V Viridor rHDPE rHDPE-VPR 020 950 0.65 1000-1500a Not given",
+      "location_hint": "Table 1",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-V",
+      "property": "youngs modulus",
+      "value": "1000-1500a",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "range",
+      "evidence_quote": "PCR-V Viridor rHDPE rHDPE-VPR 020 950 0.65 1000-1500a Not given",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "NAV101",
+      "property": "density",
+      "value": "0.925",
+      "unit": "gcm3",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "Borealis rLDPE NAV101 0.925 0.75 215 230",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "NAV101",
+      "property": "melt flow index",
+      "value": "0.75",
+      "unit": "g10min",
+      "condition": "190 C2.16 kg",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "Borealis rLDPE NAV101 0.925 0.75 215 230",
+      "location_hint": "Table 2",
+      "complete": true
+    },
+    {
+      "sample_id": "NAV101",
+      "property": "youngs modulus",
+      "value": "215",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "Borealis rLDPE NAV101 0.925 0.75 215 230",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "NAV101",
+      "property": "elongation at break",
+      "value": "230",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "Borealis rLDPE NAV101 0.925 0.75 215 230",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "1001AV",
+      "property": "density",
+      "value": "0.918",
+      "unit": "gcm3",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "ExxonMobil LLDPE 1001AV 0.918 1.0 45 550a",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "1001AV",
+      "property": "melt flow index",
+      "value": "1.0",
+      "unit": "g10min",
+      "condition": "190 C2.16 kg",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "ExxonMobil LLDPE 1001AV 0.918 1.0 45 550a",
+      "location_hint": "Table 2",
+      "complete": true
+    },
+    {
+      "sample_id": "1001AV",
+      "property": "youngs modulus",
+      "value": "45",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "ExxonMobil LLDPE 1001AV 0.918 1.0 45 550a",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "1001AV",
+      "property": "elongation at break",
+      "value": "550a",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "ExxonMobil LLDPE 1001AV 0.918 1.0 45 550a",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "Borsafe HE3490-LS-H",
+      "property": "density",
+      "value": "0.980",
+      "unit": "gcm3",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "Borealis Bimodal PE Borsafe HE3490-LS-H 0.980 0.25b 1100 600",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "Borsafe HE3490-LS-H",
+      "property": "melt flow index",
+      "value": "0.25b",
+      "unit": "g10min",
+      "condition": "190 C5.5 kg",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "Borealis Bimodal PE Borsafe HE3490-LS-H 0.980 0.25b 1100 600",
+      "location_hint": "Table 2",
+      "complete": true
+    },
+    {
+      "sample_id": "Borsafe HE3490-LS-H",
+      "property": "youngs modulus",
+      "value": "1100",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "Borealis Bimodal PE Borsafe HE3490-LS-H 0.980 0.25b 1100 600",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "Borsafe HE3490-LS-H",
+      "property": "elongation at break",
+      "value": "600",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "Borealis Bimodal PE Borsafe HE3490-LS-H 0.980 0.25b 1100 600",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "Hostalen CRP100",
+      "property": "density",
+      "value": "0.959",
+      "unit": "gcm3",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "Lyondell Basell HMWPE Hostalen CRP100 0.959 0.05 1100 650",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "Hostalen CRP100",
+      "property": "melt flow index",
+      "value": "0.05",
+      "unit": "g10min",
+      "condition": "190 C2.16 kg",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "Lyondell Basell HMWPE Hostalen CRP100 0.959 0.05 1100 650",
+      "location_hint": "Table 2",
+      "complete": true
+    },
+    {
+      "sample_id": "Hostalen CRP100",
+      "property": "youngs modulus",
+      "value": "1100",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "Lyondell Basell HMWPE Hostalen CRP100 0.959 0.05 1100 650",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "Hostalen CRP100",
+      "property": "elongation at break",
+      "value": "650",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "Lyondell Basell HMWPE Hostalen CRP100 0.959 0.05 1100 650",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "HIFOR LF1020",
+      "property": "density",
+      "value": "0.919",
+      "unit": "gcm3",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "West Lake LLDPE HIFOR LF1020 0.919 1.1 186a 500a",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "HIFOR LF1020",
+      "property": "melt flow index",
+      "value": "1.1",
+      "unit": "g10min",
+      "condition": "190 C2.16 kg",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "West Lake LLDPE HIFOR LF1020 0.919 1.1 186a 500a",
+      "location_hint": "Table 2",
+      "complete": true
+    },
+    {
+      "sample_id": "HIFOR LF1020",
+      "property": "youngs modulus",
+      "value": "186a",
+      "unit": "MPa",
+      "condition": "machine direction",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "West Lake LLDPE HIFOR LF1020 0.919 1.1 186a 500a",
+      "location_hint": "Table 2",
+      "complete": true
+    },
+    {
+      "sample_id": "HIFOR LF1020",
+      "property": "elongation at break",
+      "value": "500a",
+      "unit": "",
+      "condition": "machine direction",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "West Lake LLDPE HIFOR LF1020 0.919 1.1 186a 500a",
+      "location_hint": "Table 2",
+      "complete": true
+    },
+    {
+      "sample_id": "PE HD10530-LB",
+      "property": "density",
+      "value": "0.953",
+      "unit": "gcm3",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "SIBUR HMWPE PE HD10530-LB 0.953 10c Not given 400",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "PE HD10530-LB",
+      "property": "melt flow index",
+      "value": "10c",
+      "unit": "g10min",
+      "condition": "190 C21.6 kg",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "SIBUR HMWPE PE HD10530-LB 0.953 10c Not given 400",
+      "location_hint": "Table 2",
+      "complete": true
+    },
+    {
+      "sample_id": "PE HD10530-LB",
+      "property": "elongation at break",
+      "value": "400",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "product data sheet",
+      "value_type": "single",
+      "evidence_quote": "SIBUR HMWPE PE HD10530-LB 0.953 10c Not given 400",
+      "location_hint": "Table 2",
+      "complete": false
+    },
+    {
+      "sample_id": "PCR-Q",
+      "property": "molecular weight",
+      "value": "higher",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "rheology",
+      "value_type": "qualitative",
+      "evidence_quote": "The rheological properties of the two PCRs were similar although PCR-V demonstrated a higher complex viscosity at low frequency, indicating a higher molecular weight than PCR-Q figure 2a.",
+      "location_hint": "Results and Discussion",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-V",
+      "property": "molecular weight",
+      "value": "higher",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "rheology",
+      "value_type": "qualitative",
+      "evidence_quote": "The rheological properties of the two PCRs were similar although PCR-V demonstrated a higher complex viscosity at low frequency, indicating a higher molecular weight than PCR-Q figure 2a.",
+      "location_hint": "Results and Discussion",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-Q",
+      "property": "melt onset",
+      "value": "122",
+      "unit": "C",
+      "condition": "not_reported",
+      "method": "DSC",
+      "value_type": "single",
+      "evidence_quote": "Thermal analysis of the two PCRs showed typically melting behaviour for HDPE with a melt onset at 122 C and melt peak at 131 C see figures S2, S3, supplementary information Figure 3.",
+      "location_hint": "Results and Discussion",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-V",
+      "property": "melt onset",
+      "value": "122",
+      "unit": "C",
+      "condition": "not_reported",
+      "method": "DSC",
+      "value_type": "single",
+      "evidence_quote": "Thermal analysis of the two PCRs showed typically melting behaviour for HDPE with a melt onset at 122 C and melt peak at 131 C see figures S2, S3, supplementary information Figure 3.",
+      "location_hint": "Results and Discussion",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-Q",
+      "property": "melt peak",
+      "value": "131",
+      "unit": "C",
+      "condition": "not_reported",
+      "method": "DSC",
+      "value_type": "single",
+      "evidence_quote": "Thermal analysis of the two PCRs showed typically melting behaviour for HDPE with a melt onset at 122 C and melt peak at 131 C see figures S2, S3, supplementary information Figure 3.",
+      "location_hint": "Results and Discussion",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-V",
+      "property": "melt peak",
+      "value": "131",
+      "unit": "C",
+      "condition": "not_reported",
+      "method": "DSC",
+      "value_type": "single",
+      "evidence_quote": "Thermal analysis of the two PCRs showed typically melting behaviour for HDPE with a melt onset at 122 C and melt peak at 131 C see figures S2, S3, supplementary information Figure 3.",
+      "location_hint": "Results and Discussion",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-Q",
+      "property": "polypropylene content",
+      "value": "5",
+      "unit": "%",
+      "condition": "not_reported",
+      "method": "DSC",
+      "value_type": "single",
+      "evidence_quote": "This calculated mass of HDPE, expressed as a percentage of the original specimen mass gave 95 HDPE, therefore the PP content was 5.",
+      "location_hint": "Results and Discussion",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-V",
+      "property": "polypropylene content",
+      "value": "zero",
+      "unit": "%",
+      "condition": "not_reported",
+      "method": "DSC",
+      "value_type": "single",
+      "evidence_quote": "The same calculation applied to PCR-V gave a zero value so the PP content was taken to be zero.",
+      "location_hint": "Results and Discussion",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-Q",
+      "property": "youngs modulus",
+      "value": "825 214",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "method": "tensile testing",
+      "value_type": "aggregate",
+      "evidence_quote": "The Youngs Moduli of PCR-Q and PCR-V were 825 214 MPa and 973 277 MPa respectively but not significantly different according to Students t-test figure 4a and 4b.",
+      "location_hint": "Results and Discussion",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-V",
+      "property": "youngs modulus",
+      "value": "973 277",
+      "unit": "MPa",
+      "condition": "not_reported",
+      "method": "tensile testing",
+      "value_type": "aggregate",
+      "evidence_quote": "The Youngs Moduli of PCR-Q and PCR-V were 825 214 MPa and 973 277 MPa respectively but not significantly different according to Students t-test figure 4a and 4b.",
+      "location_hint": "Results and Discussion",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-Q",
+      "property": "elongation to break",
+      "value": "71",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "tensile testing",
+      "value_type": "single",
+      "evidence_quote": "However, the elongation to break of PCR-V 206 was three times that of PCR-Q 71 figures 4c and 4d, this difference is likely due to the PP content in PCR-Q increasing the brittleness of the plastic.",
+      "location_hint": "Results and Discussion",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-V",
+      "property": "elongation to break",
+      "value": "206",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "tensile testing",
+      "value_type": "single",
+      "evidence_quote": "However, the elongation to break of PCR-V 206 was three times that of PCR-Q 71 figures 4c and 4d, this difference is likely due to the PP content in PCR-Q increasing the brittleness of the plastic.",
+      "location_hint": "Results and Discussion",
+      "complete": true
+    },
+    {
+      "sample_id": "Virgin 5502",
+      "property": "time to failure in ESCR test",
+      "value": "43",
+      "unit": "hours",
+      "condition": "not_reported",
+      "method": "ASTM 2561-17 procedure A",
+      "value_type": "single",
+      "evidence_quote": "Thus, all five bottles made from virgin HDPE survived 28 hours without failure and all five bottles failed in the following 15 hours, giving a total score of 43 hours.",
+      "location_hint": "Phase 2 ESCR testing",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-V",
+      "property": "time to failure in ESCR test",
+      "value": "16",
+      "unit": "hours",
+      "condition": "not_reported",
+      "method": "ASTM 2561-17 procedure A",
+      "value_type": "single",
+      "evidence_quote": "Except for 20 HMWPE and 20 LLDPE both monolayer, all other treatments survived 4 hours without a single failure, with all failing within the following 12 hours giving an ESCR score of 16 hours.",
+      "location_hint": "Phase 2 ESCR testing",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-V",
+      "property": "time to failure in ESCR test",
+      "value": "27",
+      "unit": "hours",
+      "condition": "20 HMWPE and 20 LLDPE both monolayer",
+      "method": "ASTM 2561-17 procedure A",
+      "value_type": "single",
+      "evidence_quote": "The remaining 20 HMWPE and 20 LLDPE formulations gave a 100 survival of 24 hours and subsequent failure within 3 hours, a total score of 27 hours.",
+      "location_hint": "Phase 2 ESCR testing",
+      "complete": true
+    },
+    {
+      "sample_id": "Virgin 5502",
+      "property": "top load strength",
+      "value": "higher than PCR-V",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "Instron tensile tester in compression mode",
+      "value_type": "qualitative",
+      "evidence_quote": "Bottles blown from 100 PCR-V had a higher top load strength than those from virgin HDPE.",
+      "location_hint": "Phase 2 top-load testing",
+      "complete": true
+    },
+    {
+      "sample_id": "PCR-V",
+      "property": "top load strength",
+      "value": "higher than virgin HDPE",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "Instron tensile tester in compression mode",
+      "value_type": "qualitative",
+      "evidence_quote": "Bottles blown from 100 PCR-V had a higher top load strength than those from virgin HDPE.",
+      "location_hint": "Phase 2 top-load testing",
+      "complete": true
+    }
+  ],
+  "extraction_notes": [
+    "Table 1 and Table 2 were transcribed from the provided text fragment; several units were concatenated in the source text and were left exactly as written.",
+    "Some table entries include superscript markers such as a, b, and c; these were preserved in the value field when attached to the numeric string.",
+    "The source text repeatedly reports shared conditions for paired samples; records were linked to both samples only when the sentence explicitly covered both.",
+    "The phase 2 bottle ESCR result is reported for bottle formulations rather than bare polymer samples; records were attached to PCR-V or Virgin 5502 where the sentence clearly identified the formulation."
+  ]
+}

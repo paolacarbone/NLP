@@ -1,0 +1,190 @@
+{
+  "paper": {
+    "doi": "10.1007/s10965-020-02332-w",
+    "first_author": "Anna Gobetti",
+    "year": 2020
+  },
+  "samples": [
+    {
+      "sample_id": "R-HDPE 1",
+      "sample_name": "R-HDPE 1",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "composition": "0% injection moulding, 51% extrusion, 48% blow moulding, 0.5% black masterbatch",
+      "prior_use": "not_reported",
+      "processing_history": "compounded using co-rotating bi-screw extruder at Valsir recycling",
+      "forming_method": "injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE 2",
+      "sample_name": "R-HDPE 2",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "composition": "10% injection moulding, 39% extrusion, 50% blow moulding, 0.5% black masterbatch",
+      "prior_use": "not_reported",
+      "processing_history": "compounded using co-rotating bi-screw extruder at Valsir recycling",
+      "forming_method": "injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE 3",
+      "sample_name": "R-HDPE 3",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "composition": "0.25% anti-moisture masterbatch",
+      "prior_use": "not_reported",
+      "processing_history": "compounded using co-rotating bi-screw extruder at Valsir recycling",
+      "forming_method": "injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE 4",
+      "sample_name": "R-HDPE 4",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "composition": "25% injection moulding, 28.5% extrusion, 45% blow moulding, 1% black masterbatch",
+      "prior_use": "not_reported",
+      "processing_history": "compounded using co-rotating bi-screw extruder at Valsir recycling",
+      "forming_method": "injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE 5",
+      "sample_name": "R-HDPE 5",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "composition": "0.25% anti-moisture masterbatch",
+      "prior_use": "not_reported",
+      "processing_history": "compounded using co-rotating bi-screw extruder at Valsir recycling",
+      "forming_method": "injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE 6",
+      "sample_name": "R-HDPE 6",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "composition": "10% injection moulding, 48.5% extrusion, 40% blow moulding, 1% black masterbatch",
+      "prior_use": "not_reported",
+      "processing_history": "compounded using co-rotating bi-screw extruder at Valsir recycling",
+      "forming_method": "injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE 7",
+      "sample_name": "R-HDPE 7",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "composition": "50% injection moulding, 40% extrusion, 9% blow moulding, 0.5% black masterbatch",
+      "prior_use": "not_reported",
+      "processing_history": "compounded using co-rotating bi-screw extruder at Valsir recycling",
+      "forming_method": "injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE 8",
+      "sample_name": "R-HDPE 8",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "composition": "15% injection moulding, 60% extrusion, 21% blow moulding, 0.5% black masterbatch, 3%wt LDPE",
+      "prior_use": "not_reported",
+      "processing_history": "compounded using co-rotating bi-screw extruder at Valsir recycling",
+      "forming_method": "injection moulded"
+    },
+    {
+      "sample_id": "R-HDPE IM",
+      "sample_name": "R-HDPE IM",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "composition": "100% injection moulding",
+      "prior_use": "not_reported",
+      "processing_history": "compounded using co-rotating bi-screw extruder at Valsir recycling",
+      "forming_method": "injection moulded"
+    },
+    {
+      "sample_id": "PE100",
+      "sample_name": "PE100",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "composition": "not_reported",
+      "prior_use": "not_reported",
+      "processing_history": "not_reported",
+      "forming_method": "injection moulded"
+    },
+    {
+      "sample_id": "PE100 + R-LDPE",
+      "sample_name": "PE100 + 5% R-LDPE",
+      "polymer_type": "HDPE blend",
+      "source": "blend",
+      "composition": "PE100 + 5%wt R-LDPE",
+      "prior_use": "not_reported",
+      "processing_history": "compounded",
+      "forming_method": "injection moulded"
+    }
+  ],
+  "records": [
+    {
+      "sample_id": "R-HDPE 1",
+      "property": "Low temperature melting peak",
+      "value": "124.5 ± 1.1",
+      "unit": "°C",
+      "condition": "heating at 10 °C/min",
+      "method": "DSC",
+      "evidence": "Table 2, row R-HDPE 1"
+    },
+    {
+      "sample_id": "R-HDPE 1",
+      "property": "High temperature melting peak",
+      "value": "139.2 ± 1.3",
+      "unit": "°C",
+      "condition": "heating at 10 °C/min",
+      "method": "DSC",
+      "evidence": "Table 2, row R-HDPE 1"
+    },
+    {
+      "sample_id": "R-HDPE 1",
+      "property": "Crystallinity",
+      "value": "56.3 ± 1.7",
+      "unit": "%",
+      "condition": "heating at 10 °C/min",
+      "method": "DSC",
+      "evidence": "Table 2, row R-HDPE 1"
+    },
+    {
+      "sample_id": "R-HDPE 1",
+      "property": "SIS ratio",
+      "value": "27.8 ± 2.3",
+      "unit": "%",
+      "condition": "heating at 10 °C/min",
+      "method": "DSC",
+      "evidence": "Table 2, row R-HDPE 1"
+    },
+    {
+      "sample_id": "R-HDPE 1",
+      "property": "Density",
+      "value": "not_reported",
+      "unit": "g/cm3",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "evidence": "Table 1, row R-HDPE 1"
+    },
+    {
+      "sample_id": "R-HDPE 1",
+      "property": "Melt Volume Rate (MVR)",
+      "value": "not_reported",
+      "unit": "cm3/10 min",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "evidence": "Table 1, row R-HDPE 1"
+    },
+    {
+      "sample_id": "R-HDPE 1",
+      "property": "Natural draw ratio (NDR) at 80 °C",
+      "value": "6.9 ± 0.1",
+      "unit": "dimensionless",
+      "condition": "80 °C, displacement rate 20 mm/min, specimen thickness 2 mm, annealed at 120 °C for 1 h",
+      "method": "ISO 18488:2015, Instron 8801 dynamometer",
+      "evidence": "Table 3, row HDPE 1"
+    },
+    {
+      "sample_id": "R-HDPE 1",
+      "property": "Strain hardening modulus (<Gp>) at 80 °C",
+      "value": "12.4 ± 0.8",
+      "unit": "MPa",
+      "condition": "80 °C, displacement rate 20 mm/min, specimen thickness 2 mm, annealed at 120 °C for 1 h",
+      "method": "ISO 18488:2015, Instron 8801 dynamometer",
+      "evidence": "Table 3, row HDPE 1"

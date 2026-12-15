@@ -1,0 +1,299 @@
+{
+  "paper": {
+    "doi": "10.1016/j.resconrec.2024.107776",
+    "first_author": "Khaki",
+    "year": 2024
+  },
+  "samples": [
+    {
+      "sample_id": "rPE-A",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "processing_history": "commercially available PCR grade"
+    },
+    {
+      "sample_id": "rPE-B",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "processing_history": "commercially available PCR grade"
+    },
+    {
+      "sample_id": "BPE",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "bimodal HDPE copolymer with butene-1 comonomer; detergent bottle representative"
+    },
+    {
+      "sample_id": "UPE",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "unimodal HDPE homopolymer; milk bottle representative"
+    },
+    {
+      "sample_id": "PP",
+      "polymer_type": "Polypropylene",
+      "source": "virgin",
+      "processing_history": "injection molding homopolymer; bottle-cap representative"
+    },
+    {
+      "sample_id": "U0",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "100 wt% BPE"
+    },
+    {
+      "sample_id": "U25",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "75 wt% BPE + 25 wt% UPE"
+    },
+    {
+      "sample_id": "U40",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "60 wt% BPE + 40 wt% UPE"
+    },
+    {
+      "sample_id": "U70",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "30 wt% BPE + 70 wt% UPE"
+    },
+    {
+      "sample_id": "U100",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "100 wt% UPE"
+    },
+    {
+      "sample_id": "U10P05",
+      "polymer_type": "HDPE/PP blend",
+      "source": "virgin",
+      "processing_history": "89.5 wt% BPE + 10 wt% UPE + 0.5 wt% PP"
+    },
+    {
+      "sample_id": "U10P75",
+      "polymer_type": "HDPE/PP blend",
+      "source": "virgin",
+      "processing_history": "82.5 wt% BPE + 10 wt% UPE + 7.5 wt% PP"
+    },
+    {
+      "sample_id": "U45P4",
+      "polymer_type": "HDPE/PP blend",
+      "source": "virgin",
+      "processing_history": "51 wt% BPE + 45 wt% UPE + 4 wt% PP"
+    },
+    {
+      "sample_id": "U80P05",
+      "polymer_type": "HDPE/PP blend",
+      "source": "virgin",
+      "processing_history": "19.5 wt% BPE + 80 wt% UPE + 0.5 wt% PP"
+    },
+    {
+      "sample_id": "U80P75",
+      "polymer_type": "HDPE/PP blend",
+      "source": "virgin",
+      "processing_history": "12.5 wt% BPE + 80 wt% UPE + 7.5 wt% PP"
+    },
+    {
+      "sample_id": "U0X0",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "100 wt% BPE; 0 twin-screw extrusion passes"
+    },
+    {
+      "sample_id": "U0X1",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "100 wt% BPE; 1 twin-screw extrusion pass"
+    },
+    {
+      "sample_id": "U0X3",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "100 wt% BPE; 3 twin-screw extrusion passes"
+    },
+    {
+      "sample_id": "U0X7",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "100 wt% BPE; 7 twin-screw extrusion passes"
+    }
+  ],
+  "records": [
+    {
+      "sample_id": "rPE-A",
+      "property": "melt flow rate (MFR)",
+      "value": "1.8",
+      "unit": "g/10 min",
+      "condition": "190 °C, 5 kg",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "Two different grades of commercially available post-consumer HDPE were characterized in this study, referred to in the text as rPE-A and rPE-B (MFR of 1.8 g/10 min and 2.3 g/10 min, 190 ◦C, 5 kg, respectively).",
+      "location_hint": "Section 2.1 Materials",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-B",
+      "property": "melt flow rate (MFR)",
+      "value": "2.3",
+      "unit": "g/10 min",
+      "condition": "190 °C, 5 kg",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "Two different grades of commercially available post-consumer HDPE were characterized in this study, referred to in the text as rPE-A and rPE-B (MFR of 1.8 g/10 min and 2.3 g/10 min, 190 ◦C, 5 kg, respectively).",
+      "location_hint": "Section 2.1 Materials",
+      "complete": true
+    },
+    {
+      "sample_id": "BPE",
+      "property": "melt flow rate (MFR)",
+      "value": "1.4",
+      "unit": "g/10 min",
+      "condition": "190 °C, 5 kg",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "A bimodal HDPE (BPE) copolymer with butene-1 as the comonomer (MFR of 1.4 g/10 min, 190 ◦C, 5 kg)",
+      "location_hint": "Section 2.1 Materials",
+      "complete": true
+    },
+    {
+      "sample_id": "UPE",
+      "property": "melt flow rate (MFR)",
+      "value": "3.1",
+      "unit": "g/10 min",
+      "condition": "190 °C, 5 kg",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "a unimodal HDPE (UPE) homopolymer (MFR of 3.1 g/10 min, 190 ◦C, 5 kg)",
+      "location_hint": "Section 2.1 Materials",
+      "complete": true
+    },
+    {
+      "sample_id": "PP",
+      "property": "melt flow rate (MFR)",
+      "value": "27",
+      "unit": "g/10 min",
+      "condition": "230 °C, 2.16 kg",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "An injection-molding grade polypropylene homopolymer (MFR of 27 g/10 min, 230 ◦C, 2.16 kg)",
+      "location_hint": "Section 2.1 Materials",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-B",
+      "property": "polypropylene contamination",
+      "value": "approximately 1",
+      "unit": "wt%",
+      "condition": "not_reported",
+      "method": "machine-learned PLS regression model based on DSC",
+      "value_type": "single",
+      "evidence_quote": "The estimated PP content was found to be less than 5 wt% for the PCR grades, approximately 1 wt% for rPE-B, and 5 wt% for rPE-A.",
+      "location_hint": "Section 4.1",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-A",
+      "property": "polypropylene contamination",
+      "value": "5",
+      "unit": "wt%",
+      "condition": "not_reported",
+      "method": "machine-learned PLS regression model based on DSC",
+      "value_type": "single",
+      "evidence_quote": "The estimated PP content was found to be less than 5 wt% for the PCR grades, approximately 1 wt% for rPE-B, and 5 wt% for rPE-A.",
+      "location_hint": "Section 4.1",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-A",
+      "property": "polypropylene contamination",
+      "value": "higher than rPE-B",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "FTIR",
+      "value_type": "qualitative",
+      "evidence_quote": "Based on this comparison, it was observed that rPE-A exhibited higher PP content compared to rPE-B.",
+      "location_hint": "Section 4.1",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-B",
+      "property": "polypropylene contamination",
+      "value": "lower than rPE-A",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "FTIR",
+      "value_type": "qualitative",
+      "evidence_quote": "Based on this comparison, it was observed that rPE-A exhibited higher PP content compared to rPE-B.",
+      "location_hint": "Section 4.1",
+      "complete": true
+    },
+    {
+      "sample_id": "U0",
+      "property": "environmental stress cracking resistance (ESCR)",
+      "value": "900 % higher than U100",
+      "unit": "%",
+      "condition": "normalized ESCR",
+      "method": "ASTM D5397",
+      "value_type": "qualitative",
+      "evidence_quote": "The effect of Mw and MWD is evident when comparing U0 and U100, where the bimodal virgin resin had an ESCR value 900 % higher than that of unimodal HDPE.",
+      "location_hint": "Section 4.1",
+      "complete": true
+    },
+    {
+      "sample_id": "U100",
+      "property": "environmental stress cracking resistance (ESCR)",
+      "value": "reference comparison",
+      "unit": "",
+      "condition": "normalized ESCR",
+      "method": "ASTM D5397",
+      "value_type": "qualitative",
+      "evidence_quote": "The effect of Mw and MWD is evident when comparing U0 and U100, where the bimodal virgin resin had an ESCR value 900 % higher than that of unimodal HDPE.",
+      "location_hint": "Section 4.1",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-B",
+      "property": "environmental stress cracking resistance (ESCR)",
+      "value": "approximately one-fifth that of rPE-A",
+      "unit": "",
+      "condition": "normalized ESCR",
+      "method": "ASTM D5397",
+      "value_type": "qualitative",
+      "evidence_quote": "rPE-B demonstrated an ESCR approximately one-fifth that of rPE-A",
+      "location_hint": "Section 4.1",
+      "complete": true
+    },
+    {
+      "sample_id": "U0X3",
+      "property": "ESCR reduction after reprocessing",
+      "value": "approximately 60 %",
+      "unit": "%",
+      "condition": "three extrusion cycles",
+      "method": "ASTM D5397",
+      "value_type": "single",
+      "evidence_quote": "ESCR decreased by approximately 60 % and 90 % after three and seven extrusion cycles, respectively.",
+      "location_hint": "Section 4.2",
+      "complete": true
+    },
+    {
+      "sample_id": "U0X7",
+      "property": "ESCR reduction after reprocessing",
+      "value": "approximately 90 %",
+      "unit": "%",
+      "condition": "seven extrusion cycles",
+      "method": "ASTM D5397",
+      "value_type": "single",
+      "evidence_quote": "ESCR decreased by approximately 60 % and 90 % after three and seven extrusion cycles, respectively.",
+      "location_hint": "Section 4.2",
+      "complete": true
+    }
+  ],
+  "extraction_notes": [
+    "Only values explicitly written in the article text were extracted.",
+    "Most numerical measurements shown only in figures (Fig. 2-6) cannot be extracted exactly because the paper does not provide underlying numeric tables.",
+    "Supplementary Tables S1-S7 referenced throughout the paper are not present in the uploaded PDF, preventing complete extraction.",
+    "Many tensile, DSC, GPC and ESCR values are graphical only and therefore cannot be quoted verbatim without digitization, which would violate the extraction rules."
+  ]
+}

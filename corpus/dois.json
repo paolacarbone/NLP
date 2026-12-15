@@ -1,0 +1,46 @@
+{
+  "_note": [
+    "Which DOI belongs to which PDF. Used by pipeline/run_all.py so a batch run",
+    "records proper identifiers rather than filenames.",
+    "",
+    "A paper with no entry here still runs — it is filed under its filename, and",
+    "Crossref cannot fill in the title, authors, year or journal. Filling one in",
+    "later means re-running the loader for that paper only, not re-extracting it.",
+    "",
+    "CHECK THESE against the DOI list Tom supplied. Four came from the publisher",
+    "links in test_pdfs/DOWNLOAD_THESE.md; six were looked up by title. A wrong",
+    "DOI is worse than a missing one — it attributes the data to another paper,",
+    "and nothing downstream would notice.",
+    "",
+    "To verify one: open https://doi.org/<the DOI> and check the title matches.",
+    "Three simulation papers added 31 Aug 2026 at Miltiades' request, to see what the system makes of molecular-dynamics work rather than experimental papers. DOIs taken from his email, not looked up."
+  ],
+  "_sources": {
+    "from DOWNLOAD_THESE.md": [
+      "Characterization of Composition…",
+      "Assessment of Commercially Available…",
+      "Defining quality by quantifying degradation…"
+    ],
+    "looked up by title, August 2026": [
+      "A data-driven analysis… (Resources, Conservation and Recycling, 2024)",
+      "One step closer to circularity… (J. Material Cycles and Waste Mgmt, 2025)",
+      "Root causes of post-consumer… (Resources, Conservation and Recycling, 2024)",
+      "Short- and Long-Term Performance… (Polymers, 2022)",
+      "The effect of PP contamination… (Waste Management vol. 119, 2021)",
+      "anchoring-ties… (ACS Applied Polymer Materials, 2024)"
+    ]
+  },
+  "Application of short-term methods to estimate the environmental stress cracking resistance of recycled HDPE": "10.1007/s10965-020-02332-w",
+  "Characterization of Composition and Structure–Property Relationships of Commercial Post-Consumer Polyethylene and Polypropylene Recyclates": "10.3390/polym13101574",
+  "Assessment of Commercially Available Polyethylene Recyclates for Blow Molding Applications by a Novel Environmental Stress Cracking Method": "10.3390/polym15010046",
+  "Defining quality by quantifying degradation in the mechanical recycling of polyethylene": "10.1038/s41467-024-52856-8",
+  "A data-driven analysis of HDPE post-consumer recyclate for sustainable bottle packaging ": "10.1016/j.resconrec.2024.107538",
+  "One step closer to circularity recycling post-consumer PE-HD into shampoo bottles": "10.1007/s10163-025-02464-5",
+  "Root causes of post-consumer high-density polyethylene failing in new bottles": "10.1016/j.resconrec.2024.107776",
+  "Short- and Long-Term Performance of Pipe Compounds Containing Polyethylene Post-Consumer Recyclates from Packaging Waste": "10.3390/polym14081581",
+  "The effect of PP contamination in recycled high-density polyethylene (rPE-HD) from post-consumer bottle waste and their compatibilization with olefin block copolymer (OBC)": "10.1016/j.wasman.2020.10.011",
+  "anchoring-ties-improving-environmental-stress-crack-resistance-in-hdpe-with-styrenic-triblock-copolymer": "10.1021/acsapm.4c02936",
+  "1-s2.0-S2352492815000343-main": "10.1016/j.mtcomm.2015.04.007",
+  "c5ra21115h": "10.1039/c5ra21115h",
+  "ma1c02597": "10.1021/acs.macromol.1c02597"
+}

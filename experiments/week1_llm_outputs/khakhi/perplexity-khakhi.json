@@ -1,0 +1,515 @@
+{
+  "paper": {
+    "doi": "10.1016/j.resconrec.2024.107776",
+    "first_author": "Khaki",
+    "year": 2024
+  },
+  "samples": [
+    {
+      "sample_id": "rPE-A",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "processing_history": "commercially available post-consumer HDPE; mechanically recycled PCR grade"
+    },
+    {
+      "sample_id": "rPE-B",
+      "polymer_type": "HDPE",
+      "source": "post-consumer recyclate",
+      "processing_history": "commercially available post-consumer HDPE; mechanically recycled PCR grade"
+    },
+    {
+      "sample_id": "U0",
+      "polymer_type": "HDPE",
+      "source": "supplier",
+      "processing_history": "bimodal HDPE, one extrusion pass"
+    },
+    {
+      "sample_id": "U25",
+      "polymer_type": "HDPE",
+      "source": "supplier",
+      "processing_history": "blend of BPE and UPE, one extrusion pass"
+    },
+    {
+      "sample_id": "U40",
+      "polymer_type": "HDPE",
+      "source": "supplier",
+      "processing_history": "blend of BPE and UPE, one extrusion pass"
+    },
+    {
+      "sample_id": "U70",
+      "polymer_type": "HDPE",
+      "source": "supplier",
+      "processing_history": "blend of BPE and UPE, one extrusion pass"
+    },
+    {
+      "sample_id": "U100",
+      "polymer_type": "HDPE",
+      "source": "supplier",
+      "processing_history": "unimodal HDPE, one extrusion pass"
+    },
+    {
+      "sample_id": "U10P05",
+      "polymer_type": "HDPE",
+      "source": "supplier",
+      "processing_history": "blend of BPE, UPE, and PP, one extrusion pass"
+    },
+    {
+      "sample_id": "U10P75",
+      "polymer_type": "HDPE",
+      "source": "supplier",
+      "processing_history": "blend of BPE, UPE, and PP, one extrusion pass"
+    },
+    {
+      "sample_id": "U45P4",
+      "polymer_type": "HDPE",
+      "source": "supplier",
+      "processing_history": "blend of BPE, UPE, and PP, one extrusion pass"
+    },
+    {
+      "sample_id": "U80P05",
+      "polymer_type": "HDPE",
+      "source": "supplier",
+      "processing_history": "blend of BPE, UPE, and PP, one extrusion pass"
+    },
+    {
+      "sample_id": "U80P75",
+      "polymer_type": "HDPE",
+      "source": "supplier",
+      "processing_history": "blend of BPE, UPE, and PP, one extrusion pass"
+    },
+    {
+      "sample_id": "U0X0",
+      "polymer_type": "HDPE",
+      "source": "supplier",
+      "processing_history": "BPE, 0 twin-screw extrusion passes"
+    },
+    {
+      "sample_id": "U0X1",
+      "polymer_type": "HDPE",
+      "source": "supplier",
+      "processing_history": "BPE, 1 twin-screw extrusion pass"
+    },
+    {
+      "sample_id": "U0X3",
+      "polymer_type": "HDPE",
+      "source": "supplier",
+      "processing_history": "BPE, 3 twin-screw extrusion passes"
+    },
+    {
+      "sample_id": "U0X7",
+      "polymer_type": "HDPE",
+      "source": "supplier",
+      "processing_history": "BPE, 7 twin-screw extrusion passes"
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "polymer_type": "HDPE",
+      "source": "class-level sample",
+      "processing_history": "virgin and post-consumer HDPE grades discussed at class level"
+    }
+  ],
+  "records": [
+    {
+      "sample_id": "rPE-A",
+      "property": "MFR",
+      "value": "1.8",
+      "unit": "g/10 min",
+      "condition": "190 ◦C, 5 kg",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "Two different grades of commercially available post-consumer HDPE were characterized in this study, referred to in the text as rPE-A and rPE-B (MFR of 1.8 g/10 min and 2.3 g/10 min, 190 ◦C, 5 kg, respectively).",
+      "location_hint": "2.1. Materials",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-B",
+      "property": "MFR",
+      "value": "2.3",
+      "unit": "g/10 min",
+      "condition": "190 ◦C, 5 kg",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "Two different grades of commercially available post-consumer HDPE were characterized in this study, referred to in the text as rPE-A and rPE-B (MFR of 1.8 g/10 min and 2.3 g/10 min, 190 ◦C, 5 kg, respectively).",
+      "location_hint": "2.1. Materials",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "1.4",
+      "unit": "g/10 min",
+      "condition": "190 ◦C, 5 kg",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "A bimodal HDPE (BPE) copolymer with butene-1 as the comonomer (MFR of 1.4 g/10 min, 190 ◦C, 5 kg), and a unimodal HDPE (UPE) homopolymer (MFR of 3.1 g/10 min, 190 ◦C, 5 kg) were used as industrial representatives of high-ESCR (detergent bottle) and low-ESCR (milk bottle) grades, respectively.",
+      "location_hint": "2.1. Materials",
+      "complete": true
+    },
+    {
+      "sample_id": "U100",
+      "property": "MFR",
+      "value": "3.1",
+      "unit": "g/10 min",
+      "condition": "190 ◦C, 5 kg",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "A bimodal HDPE (BPE) copolymer with butene-1 as the comonomer (MFR of 1.4 g/10 min, 190 ◦C, 5 kg), and a unimodal HDPE (UPE) homopolymer (MFR of 3.1 g/10 min, 190 ◦C, 5 kg) were used as industrial representatives of high-ESCR (detergent bottle) and low-ESCR (milk bottle) grades, respectively.",
+      "location_hint": "2.1. Materials",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "27",
+      "unit": "g/10 min",
+      "condition": "230 ◦C, 2.16 kg",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "An injection-molding grade polypropylene homopolymer (MFR of 27 g/10 min, 230 ◦C, 2.16 kg) was used to prepare BPE/UPE/PP blends.",
+      "location_hint": "2.1. Materials",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "100 %",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "In R1, the UPE content was considered the variable factor with levels 0, 25, 40, 70, and 100 wt% UPE.",
+      "location_hint": "2.2. Experimental design",
+      "complete": false
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "0",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "In R1, the UPE content was considered the variable factor with levels 0, 25, 40, 70, and 100 wt% UPE.",
+      "location_hint": "2.2. Experimental design",
+      "complete": false
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "25",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "In R1, the UPE content was considered the variable factor with levels 0, 25, 40, 70, and 100 wt% UPE.",
+      "location_hint": "2.2. Experimental design",
+      "complete": false
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "40",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "In R1, the UPE content was considered the variable factor with levels 0, 25, 40, 70, and 100 wt% UPE.",
+      "location_hint": "2.2. Experimental design",
+      "complete": false
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "70",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "In R1, the UPE content was considered the variable factor with levels 0, 25, 40, 70, and 100 wt% UPE.",
+      "location_hint": "2.2. Experimental design",
+      "complete": false
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "10",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "In R2, the variable factors were UPE and PP content, and the chosen levels ranged from 10 to 80 wt% for UPE and 0.5 to 7.5 wt% for PP.",
+      "location_hint": "2.2. Experimental design",
+      "complete": false
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "80",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "In R2, the variable factors were UPE and PP content, and the chosen levels ranged from 10 to 80 wt% for UPE and 0.5 to 7.5 wt% for PP.",
+      "location_hint": "2.2. Experimental design",
+      "complete": false
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "0.5",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "In R2, the variable factors were UPE and PP content, and the chosen levels ranged from 10 to 80 wt% for UPE and 0.5 to 7.5 wt% for PP.",
+      "location_hint": "2.2. Experimental design",
+      "complete": false
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "7.5",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "In R2, the variable factors were UPE and PP content, and the chosen levels ranged from 10 to 80 wt% for UPE and 0.5 to 7.5 wt% for PP.",
+      "location_hint": "2.2. Experimental design",
+      "complete": false
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "0",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "The number of extrusion cycles was selected as the variable factor for R3, and the levels were 0, 1, 3, and 7 extrusion passes.",
+      "location_hint": "2.2. Experimental design",
+      "complete": false
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "1",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "The number of extrusion cycles was selected as the variable factor for R3, and the levels were 0, 1, 3, and 7 extrusion passes.",
+      "location_hint": "2.2. Experimental design",
+      "complete": false
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "3",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "The number of extrusion cycles was selected as the variable factor for R3, and the levels were 0, 1, 3, and 7 extrusion passes.",
+      "location_hint": "2.2. Experimental design",
+      "complete": false
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR",
+      "value": "7",
+      "unit": "",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "The number of extrusion cycles was selected as the variable factor for R3, and the levels were 0, 1, 3, and 7 extrusion passes.",
+      "location_hint": "2.2. Experimental design",
+      "complete": false
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "sheet thickness",
+      "value": "750 ± 10",
+      "unit": "μm",
+      "condition": "not_reported",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "Sheets with a thickness of 750 ± 10 μm (similar to the wall thickness of commercial detergent bottles) were prepared using a Collin E20T single-screw extruder",
+      "location_hint": "2.3. Blend & sample preparation",
+      "complete": false
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "FTIR range",
+      "value": "3500 to 600",
+      "unit": "cm⁻¹",
+      "condition": "transmission mode, resolution of 2 cm⁻¹, average of 32 scans",
+      "method": "PerkinElmer Frontier FT-IR Spectrometer",
+      "value_type": "range",
+      "evidence_quote": "The spectra were taken in a range between 3500 cm⁻¹ and 600 cm⁻¹ with a resolution of 2 cm⁻¹ and an average of 32 scans.",
+      "location_hint": "2.4. Characterization",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "DSC heating/cooling rate",
+      "value": "5",
+      "unit": "°C/min",
+      "condition": "heated from 25 to 200 °C, held at 200 °C for 5 min, cooled to 25 °C, then heated to 200 °C again; nitrogen atmosphere; each sample about 7 mg",
+      "method": "R2000 DSC machine of TA Instruments",
+      "value_type": "single",
+      "evidence_quote": "All DSC measurements were performed under a nitrogen atmosphere, and each sample weighed about 7 mg. DSC curves were analyzed using the TA Instruments TRIOS software to determine the melting temperature (Tₘ), crystallization temperature (T꜀), enthalpy of melting (ΔHₘ), and enthalpy of crystallization (ΔH꜀).",
+      "location_hint": "2.4. Characterization",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "MFR method",
+      "value": "ISO 1133 method B",
+      "unit": "",
+      "condition": "plastic pellets preheated for 5 min at 190 °C; 5 kg load; standard die inner diameter of 2.095 mm; length of 8 mm",
+      "method": "Zwick/Roell BMF-001 Mflow extrusion plastometer",
+      "value_type": "qualitative",
+      "evidence_quote": "Melt flow rate (MFR) measurements were carried out using a Zwick/Roell BMF-001 Mflow extrusion plastometer according to ISO 1133 method B.",
+      "location_hint": "2.4. Characterization",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "GPC temperature",
+      "value": "160",
+      "unit": "°C",
+      "condition": "flow rate of 1 mL/min; 1,2,4-trichlorobenzene solvent stabilized with 300 ppm BHT",
+      "method": "ISO 16014–4 and ASTM D6474",
+      "value_type": "single",
+      "evidence_quote": "Gel permeation chromatography (GPC) tests were performed on two PCR grades and two virgin grades by Polymer Char (Spain) at a flow rate of 1 mL/min and a temperature of 160 °C with 1,2,4-trichlorobenzene (TCB) as the solvent stabilized with 300 ppm of butylated hydroxytoluene (BHT) to estimate the M𝓌, MWD, and SCB.",
+      "location_hint": "2.4. Characterization",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "tensile crosshead speed",
+      "value": "10",
+      "unit": "mm/min",
+      "condition": "room temperature; ASTM D638; 5 kN load cell",
+      "method": "Tinius Olsen tensile machine",
+      "value_type": "single",
+      "evidence_quote": "A Tinius Olsen (10ST, 5 kN load cell) tensile machine at room temperature with a crosshead speed of 10 mm/min according to ASTM D638 standard was used to investigate the tensile properties.",
+      "location_hint": "2.4. Characterization",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "SHM crosshead speed",
+      "value": "20",
+      "unit": "mm/min",
+      "condition": "80 °C; after 30 min of preheat on compression molded samples; ISO 18488",
+      "method": "tensile tests",
+      "value_type": "single",
+      "evidence_quote": "SHM was measured by tensile tests at 80 °C with a crosshead speed of 20 mm/min after 30 min of preheat on compression molded samples according to the ISO 18488 standard.",
+      "location_hint": "2.4. Characterization",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "ESCR load",
+      "value": "9",
+      "unit": "MPa",
+      "condition": "ASTM-D5397 constant load test method; immersed in 10 vol% Igepal CO-630 aqueous solution at 50 ± 1 °C after 15 min of preheat",
+      "method": "ASTM-D5397",
+      "value_type": "single",
+      "evidence_quote": "During the test, a notched ASTM-D638 Type V dog-bone-shaped sample was subjected to a 9 MPa constant load while immersed in 10 vol% Igepal CO-630 aqueous solution at 50 ± 1 °C after 15 min of preheat.",
+      "location_hint": "2.4. Characterization",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "PP content in PCR grades",
+      "value": "< 5",
+      "unit": "wt%",
+      "condition": "estimated by machine-learned PLS regression model",
+      "method": "Bashirgonbadi et al. (2024)",
+      "value_type": "single",
+      "evidence_quote": "The estimated PP content was found to be less than 5 wt% for the PCR grades, approximately 1 wt% for rPE-B, and 5 wt% for rPE-A.",
+      "location_hint": "4.1. Evaluation of PCR grades",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-B",
+      "property": "PP content",
+      "value": "approximately 1",
+      "unit": "wt%",
+      "condition": "estimated by machine-learned PLS regression model",
+      "method": "Bashirgonbadi et al. (2024)",
+      "value_type": "single",
+      "evidence_quote": "The estimated PP content was found to be less than 5 wt% for the PCR grades, approximately 1 wt% for rPE-B, and 5 wt% for rPE-A.",
+      "location_hint": "4.1. Evaluation of PCR grades",
+      "complete": true
+    },
+    {
+      "sample_id": "rPE-A",
+      "property": "PP content",
+      "value": "5",
+      "unit": "wt%",
+      "condition": "estimated by machine-learned PLS regression model",
+      "method": "Bashirgonbadi et al. (2024)",
+      "value_type": "single",
+      "evidence_quote": "The estimated PP content was found to be less than 5 wt% for the PCR grades, approximately 1 wt% for rPE-B, and 5 wt% for rPE-A.",
+      "location_hint": "4.1. Evaluation of PCR grades",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "normalized ESCR",
+      "value": "100",
+      "unit": "",
+      "condition": "bimodal virgin HDPE grade taken as reference",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "The results were normalized, taking the ESCR of bimodal virgin HDPE grade equal to 100.",
+      "location_hint": "4.1. Evaluation of PCR grades",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "normalized ESCR increase",
+      "value": "900 %",
+      "unit": "",
+      "condition": "comparing U0 and U100",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "the bimodal virgin resin had an ESCR value 900 % higher than that of unimodal HDPE.",
+      "location_hint": "4.1. Evaluation of PCR grades",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "ESCR decrease after extrusion",
+      "value": "60 %",
+      "unit": "",
+      "condition": "after three extrusion cycles",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "ESCR decreased by approximately 60 % and 90 % after three and seven extrusion cycles, respectively.",
+      "location_hint": "4.2. Investigation of root causes of low ESCR of PCR HDPE",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "ESCR decrease after extrusion",
+      "value": "90 %",
+      "unit": "",
+      "condition": "after seven extrusion cycles",
+      "method": "not_reported",
+      "value_type": "single",
+      "evidence_quote": "ESCR decreased by approximately 60 % and 90 % after three and seven extrusion cycles, respectively.",
+      "location_hint": "4.2. Investigation of root causes of low ESCR of PCR HDPE",
+      "complete": true
+    }
+  ],
+  "extraction_notes": [
+    "The paper names the PCR samples as rPE-A and rPE-B; BPE/UPE blend samples are listed in Table 1 as U0, U25, U40, U70, U100, U10P05, U10P75, U45P4, U80P05, U80P75, U0X0, U0X1, U0X3, and U0X7.",
+    "Several design levels and composition values were extracted as records even when they are not direct material-property measurements because they appear in the provided text and may be relevant to sample definition; these are marked incomplete where condition or method is not explicitly reported.",
+    "For values that clearly refer to class-level or comparative statements rather than a specific sample, sample_id was set to UNRESOLVED.",
+    "The source text does not always provide an explicit measurement method for some reported values (for example, MFR values in Materials and property comparisons in Results), so method is marked not_reported where not stated verbatim."
+  ]
+}

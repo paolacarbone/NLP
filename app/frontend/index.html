@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Polymer data review</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <header class="app">
+    <h1><a href="/">Polymer data review</a></h1>
+    <span class="spacer"></span>
+    <label class="who">
+      Reviewer
+      <input type="text" id="editor" placeholder="your name" autocomplete="off">
+    </label>
+  </header>
+
+  <main>
+    <div class="tiles" id="tiles"></div>
+
+    <details class="help">
+      <summary>What am I looking at?</summary>
+      <div>
+        Each row is one scientific paper that has been read automatically. The
+        counts show how many materials and measurements were found in it, and how
+        many entries the automatic checks were unsure about. Click a paper to see
+        its materials and measurements, and to correct anything that is wrong.
+        Nothing you change is ever lost — the original value extracted by the AI is
+        always kept alongside your correction.
+      </div>
+    </details>
+
+    <div class="toolbar">
+      <input type="search" id="search" placeholder="Search title, authors, DOI…">
+      <span class="grow"></span>
+      <a class="btn" id="export-all" href="/api/export.csv">Export all (CSV)</a>
+      <a class="btn solid" id="export-verified" href="/api/export.csv?verified_only=true">Export confirmed only</a>
+      <button class="btn" id="refresh" title="Reload from the database">Refresh</button>
+    </div>
+
+    <div class="card">
+      <table id="papers">
+        <thead>
+          <tr>
+            <th class="sortable" data-key="title">Paper</th>
+            <th class="sortable" data-key="authors">Authors</th>
+            <th class="sortable" data-key="year">Year</th>
+            <th class="sortable" data-key="journal">Journal</th>
+            <th class="sortable num" data-key="n_pages">Pages</th>
+            <th class="sortable num" data-key="n_samples">Materials</th>
+            <th class="sortable num" data-key="n_records">Measurements</th>
+            <th class="sortable num" data-key="n_flagged">Needs check</th>
+            <th class="sortable" data-key="review_status">Review</th>
+            <th class="sortable" data-key="date_processed">Processed</th>
+          </tr>
+        </thead>
+        <tbody><tr><td colspan="10" class="state">Loading…</td></tr></tbody>
+      </table>
+    </div>
+  </main>
+
+  <script type="module" src="/static/js/papers.js"></script>
+</body>
+</html>

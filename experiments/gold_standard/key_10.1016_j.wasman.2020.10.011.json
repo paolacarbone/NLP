@@ -1,0 +1,51 @@
+{
+  "paper": {
+    "doi": "10.1016/j.wasman.2020.10.011"
+  },
+  "made_by": "generated from the reconstructed table grid (pipeline/make_answer_key.py)",
+  "notes": [
+    "Table 1 is materials_key — composition columns skipped, measured columns kept",
+    "Built from where the words sit on the page, so it is independent of the extractor, the prompt and the model — but not of the grid code itself.",
+    "Covers results tables only. Values stated in prose or figures are not here, so recall against this key is recall against the tables, not the paper."
+  ],
+  "samples": [
+    "Oleﬁn Block Copolymer (OBC) as a",
+    "Recycled extrusion blow molded PE-HD from",
+    "Recycled injection molded PP from detergent",
+    "Virgin PE-HD (Blow Molding Grade)"
+  ],
+  "records": [
+    {
+      "sample_name": "Recycled extrusion blow molded PE-HD from",
+      "property": "MFI",
+      "property_as_written": "MFI (g/ 10 min 1)",
+      "value": "0.34a",
+      "unit": "g/ 10 min 1",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "Recycled injection molded PP from detergent",
+      "property": "MFI",
+      "property_as_written": "MFI (g/ 10 min 1)",
+      "value": ">20b",
+      "unit": "g/ 10 min 1",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "Oleﬁn Block Copolymer (OBC) as a",
+      "property": "MFI",
+      "property_as_written": "MFI (g/ 10 min 1)",
+      "value": "0.53b",
+      "unit": "g/ 10 min 1",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "Virgin PE-HD (Blow Molding Grade)",
+      "property": "MFI",
+      "property_as_written": "MFI (g/ 10 min 1)",
+      "value": "0.4a",
+      "unit": "g/ 10 min 1",
+      "location": "Table 1"
+    }
+  ]
+}

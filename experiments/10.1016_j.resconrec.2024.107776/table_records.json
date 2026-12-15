@@ -1,0 +1,250 @@
+{
+  "paper": {
+    "doi": "10.1016/j.resconrec.2024.107776"
+  },
+  "source": "tables",
+  "model": "llama3.1:8b-ctx",
+  "tables": 1,
+  "table_coverage": [
+    {
+      "number": "1",
+      "page": 3,
+      "values_in_table": 56,
+      "counted_by": "cells",
+      "values_extracted": 20,
+      "coverage": 0.36
+    }
+  ],
+  "values_printed_in_tables": 56,
+  "records": [
+    {
+      "sample_id": "R1",
+      "property": "BPE",
+      "value": "100",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row R1, column Sample",
+      "source_table": "1",
+      "evidence": "Table 1, row R1, column Sample",
+      "property_as_written": "BPE"
+    },
+    {
+      "sample_id": "R1",
+      "property": "BPE",
+      "value": "75",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row U25, column Sample",
+      "source_table": "1",
+      "evidence": "Table 1, row U25, column Sample",
+      "property_as_written": "BPE"
+    },
+    {
+      "sample_id": "R1",
+      "property": "BPE",
+      "value": "60",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row U40, column Sample",
+      "source_table": "1",
+      "evidence": "Table 1, row U40, column Sample",
+      "property_as_written": "BPE"
+    },
+    {
+      "sample_id": "R1",
+      "property": "BPE",
+      "value": "30",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row U70, column Sample",
+      "source_table": "1",
+      "evidence": "Table 1, row U70, column Sample",
+      "property_as_written": "BPE"
+    },
+    {
+      "sample_id": "R1",
+      "property": "BPE",
+      "value": "0",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row U100, column Sample",
+      "source_table": "1",
+      "evidence": "Table 1, row U100, column Sample",
+      "property_as_written": "BPE"
+    },
+    {
+      "sample_id": "R2",
+      "property": "BPE",
+      "value": "89.5",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row R2, column Sample",
+      "source_table": "1",
+      "evidence": "Table 1, row R2, column Sample",
+      "property_as_written": "BPE"
+    },
+    {
+      "sample_id": "R2",
+      "property": "BPE",
+      "value": "82.5",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row U10P75, column Sample",
+      "source_table": "1",
+      "evidence": "Table 1, row U10P75, column Sample",
+      "property_as_written": "BPE"
+    },
+    {
+      "sample_id": "R2",
+      "property": "BPE",
+      "value": "51",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row U45P4, column Sample",
+      "source_table": "1",
+      "evidence": "Table 1, row U45P4, column Sample",
+      "property_as_written": "BPE"
+    },
+    {
+      "sample_id": "R2",
+      "property": "BPE",
+      "value": "19.5",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row U80P05, column Sample",
+      "source_table": "1",
+      "evidence": "Table 1, row U80P05, column Sample",
+      "property_as_written": "BPE"
+    },
+    {
+      "sample_id": "R2",
+      "property": "BPE",
+      "value": "12.5",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row U80P75, column Sample",
+      "source_table": "1",
+      "evidence": "Table 1, row U80P75, column Sample",
+      "property_as_written": "BPE"
+    },
+    {
+      "sample_id": "R3",
+      "property": "BPE",
+      "value": "100",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row R3, column Sample",
+      "source_table": "1",
+      "evidence": "Table 1, row R3, column Sample",
+      "property_as_written": "BPE"
+    },
+    {
+      "sample_id": "R1",
+      "property": "UPE",
+      "value": "0",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row R1, column UPE",
+      "source_table": "1",
+      "evidence": "Table 1, row R1, column UPE",
+      "property_as_written": "UPE"
+    },
+    {
+      "sample_id": "R2",
+      "property": "UPE",
+      "value": "10",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row R2, column UPE",
+      "source_table": "1",
+      "evidence": "Table 1, row R2, column UPE",
+      "property_as_written": "UPE"
+    },
+    {
+      "sample_id": "R3",
+      "property": "UPE",
+      "value": "0",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row R3, column UPE",
+      "source_table": "1",
+      "evidence": "Table 1, row R3, column UPE",
+      "property_as_written": "UPE"
+    },
+    {
+      "sample_id": "R1",
+      "property": "PP content",
+      "value": "0",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row R1, column PP content (wt%)",
+      "source_table": "1",
+      "evidence": "Table 1, row R1, column PP content (wt%)",
+      "property_as_written": "PP content (wt%)"
+    },
+    {
+      "sample_id": "R2",
+      "property": "PP content",
+      "value": "0.5",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row R2, column PP content (wt%)",
+      "source_table": "1",
+      "evidence": "Table 1, row R2, column PP content (wt%)",
+      "property_as_written": "PP content (wt%)"
+    },
+    {
+      "sample_id": "R3",
+      "property": "PP content",
+      "value": "0",
+      "unit": "%",
+      "condition": "not_reported",
+      "location": "Table 1, row R3, column PP content (wt%)",
+      "source_table": "1",
+      "evidence": "Table 1, row R3, column PP content (wt%)",
+      "property_as_written": "PP content (wt%)"
+    },
+    {
+      "sample_id": "R1",
+      "property": "Twin-screw extrusion pass (es)",
+      "value": "1",
+      "unit": "#",
+      "condition": "not_reported",
+      "location": "Table 1, row R1, column Twin-screw extrusion pass (es) (#)",
+      "source_table": "1",
+      "evidence": "Table 1, row R1, column Twin-screw extrusion pass (es) (#)",
+      "property_as_written": "Twin-screw extrusion pass (es) (#)"
+    },
+    {
+      "sample_id": "R2",
+      "property": "Twin-screw extrusion pass (es)",
+      "value": "1",
+      "unit": "#",
+      "condition": "not_reported",
+      "location": "Table 1, row R2, column Twin-screw extrusion pass (es) (#)",
+      "source_table": "1",
+      "evidence": "Table 1, row R2, column Twin-screw extrusion pass (es) (#)",
+      "property_as_written": "Twin-screw extrusion pass (es) (#)"
+    },
+    {
+      "sample_id": "R3",
+      "property": "Twin-screw extrusion pass (es)",
+      "value": "0",
+      "unit": "#",
+      "condition": "not_reported",
+      "location": "Table 1, row R3, column Twin-screw extrusion pass (es) (#)",
+      "source_table": "1",
+      "evidence": "Table 1, row R3, column Twin-screw extrusion pass (es) (#)",
+      "property_as_written": "Twin-screw extrusion pass (es) (#)"
+    }
+  ],
+  "extraction_notes": [
+    "Table 1: dropped 3 repeated record(s)"
+  ],
+  "usage": {
+    "calls": 1,
+    "tokens": 2685,
+    "cost_usd": 0.0,
+    "seconds": 87.3
+  }
+}

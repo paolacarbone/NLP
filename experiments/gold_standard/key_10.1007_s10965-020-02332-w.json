@@ -1,0 +1,1092 @@
+{
+  "paper": {
+    "doi": "10.1007/s10965-020-02332-w"
+  },
+  "made_by": "generated from the reconstructed table grid (pipeline/make_answer_key.py)",
+  "notes": [
+    "Table 1 is recipe — composition columns skipped, measured columns kept",
+    "Built from where the words sit on the page, so it is independent of the extractor, the prompt and the model — but not of the grid code itself.",
+    "Covers results tables only. Values stated in prose or figures are not here, so recall against this key is recall against the tables, not the paper."
+  ],
+  "samples": [
+    "HDPE 1",
+    "HDPE 2",
+    "HDPE 3",
+    "HDPE 4",
+    "HDPE 5",
+    "HDPE 6",
+    "HDPE 7",
+    "HDPE 8",
+    "HDPE IM",
+    "PE 100",
+    "PE100 + 5% R-LDPE",
+    "PE100 + R-LDPE",
+    "R-HDPE 1",
+    "R-HDPE 2",
+    "R-HDPE 3",
+    "R-HDPE 4",
+    "R-HDPE 5",
+    "R-HDPE 6",
+    "R-HDPE 7",
+    "R-HDPE 8",
+    "R-HDPE IM"
+  ],
+  "records": [
+    {
+      "sample_name": "R-HDPE 1",
+      "property": "Secondary duction",
+      "property_as_written": "Secondary duction",
+      "value": "0",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 1",
+      "property": "raw materials process",
+      "property_as_written": "raw materials process",
+      "value": "51",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 1",
+      "property": "first pro-",
+      "property_as_written": "first pro-",
+      "value": "48",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 1",
+      "property": "Density",
+      "property_as_written": "Density [g/cm3]",
+      "value": "0,96 ± 0,01",
+      "unit": "g/cm3",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 1",
+      "property": "­",
+      "property_as_written": "­[cm3/10 min]",
+      "value": "0,84  ± 0,03",
+      "unit": "cm3/10 min",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 2",
+      "property": "Secondary duction",
+      "property_as_written": "Secondary duction",
+      "value": "10",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 2",
+      "property": "raw materials process",
+      "property_as_written": "raw materials process",
+      "value": "39",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 2",
+      "property": "first pro-",
+      "property_as_written": "first pro-",
+      "value": "50",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 2",
+      "property": "Density",
+      "property_as_written": "Density [g/cm3]",
+      "value": "0,96 ± 0,01",
+      "unit": "g/cm3",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 2",
+      "property": "­",
+      "property_as_written": "­[cm3/10 min]",
+      "value": "0,77  ± 0,02",
+      "unit": "cm3/10 min",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 3",
+      "property": "Density",
+      "property_as_written": "Density [g/cm3]",
+      "value": "0,96 ± 0,01",
+      "unit": "g/cm3",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 3",
+      "property": "­",
+      "property_as_written": "­[cm3/10 min]",
+      "value": "0,96  ± 0,03",
+      "unit": "cm3/10 min",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 4",
+      "property": "Secondary duction",
+      "property_as_written": "Secondary duction",
+      "value": "25",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 4",
+      "property": "raw materials process",
+      "property_as_written": "raw materials process",
+      "value": "28.5",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 4",
+      "property": "first pro-",
+      "property_as_written": "first pro-",
+      "value": "45",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 4",
+      "property": "Density",
+      "property_as_written": "Density [g/cm3]",
+      "value": "0,96 ± 0,01",
+      "unit": "g/cm3",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 4",
+      "property": "­",
+      "property_as_written": "­[cm3/10 min]",
+      "value": "0,77  ± 0,01",
+      "unit": "cm3/10 min",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 5",
+      "property": "Density",
+      "property_as_written": "Density [g/cm3]",
+      "value": "0,96 ± 0,01",
+      "unit": "g/cm3",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 5",
+      "property": "­",
+      "property_as_written": "­[cm3/10 min]",
+      "value": "0,84  ± 0,01",
+      "unit": "cm3/10 min",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 6",
+      "property": "Secondary duction",
+      "property_as_written": "Secondary duction",
+      "value": "10",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 6",
+      "property": "raw materials process",
+      "property_as_written": "raw materials process",
+      "value": "48.5",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 6",
+      "property": "first pro-",
+      "property_as_written": "first pro-",
+      "value": "40",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 6",
+      "property": "Density",
+      "property_as_written": "Density [g/cm3]",
+      "value": "0,96 ± 0,01",
+      "unit": "g/cm3",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 6",
+      "property": "­",
+      "property_as_written": "­[cm3/10 min]",
+      "value": "0,78  ± 0,01",
+      "unit": "cm3/10 min",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 7",
+      "property": "Secondary duction",
+      "property_as_written": "Secondary duction",
+      "value": "50",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 7",
+      "property": "raw materials process",
+      "property_as_written": "raw materials process",
+      "value": "40",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 7",
+      "property": "first pro-",
+      "property_as_written": "first pro-",
+      "value": "9",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 7",
+      "property": "Density",
+      "property_as_written": "Density [g/cm3]",
+      "value": "0,95 ± 0,01",
+      "unit": "g/cm3",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 7",
+      "property": "­",
+      "property_as_written": "­[cm3/10 min]",
+      "value": "1,97  ± 0,03",
+      "unit": "cm3/10 min",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 8",
+      "property": "Secondary duction",
+      "property_as_written": "Secondary duction",
+      "value": "15",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 8",
+      "property": "raw materials process",
+      "property_as_written": "raw materials process",
+      "value": "60",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 8",
+      "property": "first pro-",
+      "property_as_written": "first pro-",
+      "value": "21",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 8",
+      "property": "Density",
+      "property_as_written": "Density [g/cm3]",
+      "value": "0,95 ± 0,01",
+      "unit": "g/cm3",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 8",
+      "property": "­",
+      "property_as_written": "­[cm3/10 min]",
+      "value": "0,75  ± 0,02",
+      "unit": "cm3/10 min",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE IM",
+      "property": "Secondary duction",
+      "property_as_written": "Secondary duction",
+      "value": "100",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE IM",
+      "property": "raw materials process",
+      "property_as_written": "raw materials process",
+      "value": "0",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE IM",
+      "property": "first pro-",
+      "property_as_written": "first pro-",
+      "value": "0",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE IM",
+      "property": "Other",
+      "property_as_written": "Other",
+      "value": "0",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE IM",
+      "property": "Density",
+      "property_as_written": "Density [g/cm3]",
+      "value": "0,95 ± 0,01",
+      "unit": "g/cm3",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE IM",
+      "property": "­",
+      "property_as_written": "­[cm3/10 min]",
+      "value": "4,16  ± 0,01",
+      "unit": "cm3/10 min",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "PE 100",
+      "property": "Density",
+      "property_as_written": "Density [g/cm3]",
+      "value": "0,95 ± 0,01",
+      "unit": "g/cm3",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "PE 100",
+      "property": "­",
+      "property_as_written": "­[cm3/10 min]",
+      "value": "0,43  ± 0,02",
+      "unit": "cm3/10 min",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "PE100 + 5% R-LDPE",
+      "property": "Density",
+      "property_as_written": "Density [g/cm3]",
+      "value": "0,96 ± 0,01",
+      "unit": "g/cm3",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "PE100 + 5% R-LDPE",
+      "property": "­",
+      "property_as_written": "­[cm3/10 min]",
+      "value": "0,42  ± 0,01",
+      "unit": "cm3/10 min",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "R-HDPE 1",
+      "property": "Low temperature melting peak",
+      "property_as_written": "Low temperature melting peak [°C]",
+      "value": "124,5  ± 1,1",
+      "unit": "°C",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 1",
+      "property": "High temperature",
+      "property_as_written": "High temperature",
+      "value": "139,2  ± 1,3",
+      "unit": "",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 1",
+      "property": "Crystallinity",
+      "property_as_written": "Crystallinity [%]",
+      "value": "56,3  ± 1,7",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 1",
+      "property": "SIS ratio",
+      "property_as_written": "SIS ratio [%]",
+      "value": "27,8  ± 2,3",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 2",
+      "property": "Low temperature melting peak",
+      "property_as_written": "Low temperature melting peak [°C]",
+      "value": "124,3  ± 1,3",
+      "unit": "°C",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 2",
+      "property": "High temperature",
+      "property_as_written": "High temperature",
+      "value": "139,0  ± 0,5",
+      "unit": "",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 2",
+      "property": "Crystallinity",
+      "property_as_written": "Crystallinity [%]",
+      "value": "65,8  ± 2,7",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 2",
+      "property": "SIS ratio",
+      "property_as_written": "SIS ratio [%]",
+      "value": "30,0  ± 0,2",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 3",
+      "property": "Low temperature melting peak",
+      "property_as_written": "Low temperature melting peak [°C]",
+      "value": "124,8  ± 1,1",
+      "unit": "°C",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 3",
+      "property": "High temperature",
+      "property_as_written": "High temperature",
+      "value": "139,0  ± 0,2",
+      "unit": "",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 3",
+      "property": "Crystallinity",
+      "property_as_written": "Crystallinity [%]",
+      "value": "58,6  ± 2,8",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 3",
+      "property": "SIS ratio",
+      "property_as_written": "SIS ratio [%]",
+      "value": "30,3  ± 0,4",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 4",
+      "property": "Low temperature melting peak",
+      "property_as_written": "Low temperature melting peak [°C]",
+      "value": "123,5  ± 0,1",
+      "unit": "°C",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 4",
+      "property": "High temperature",
+      "property_as_written": "High temperature",
+      "value": "137,7  ± 0,6",
+      "unit": "",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 4",
+      "property": "Crystallinity",
+      "property_as_written": "Crystallinity [%]",
+      "value": "62,9  ± 2,9",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 4",
+      "property": "SIS ratio",
+      "property_as_written": "SIS ratio [%]",
+      "value": "29,9  ± 2,1",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 5",
+      "property": "Low temperature melting peak",
+      "property_as_written": "Low temperature melting peak [°C]",
+      "value": "124,4  ± 0,7",
+      "unit": "°C",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 5",
+      "property": "High temperature",
+      "property_as_written": "High temperature",
+      "value": "139,8  ± 0,7",
+      "unit": "",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 5",
+      "property": "Crystallinity",
+      "property_as_written": "Crystallinity [%]",
+      "value": "63,5  ± 0,1",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 5",
+      "property": "SIS ratio",
+      "property_as_written": "SIS ratio [%]",
+      "value": "33,8  ± 0,6",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 6",
+      "property": "Low temperature melting peak",
+      "property_as_written": "Low temperature melting peak [°C]",
+      "value": "125,6  ± 1,1",
+      "unit": "°C",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 6",
+      "property": "High temperature",
+      "property_as_written": "High temperature",
+      "value": "140,2  ± 2,9",
+      "unit": "",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 6",
+      "property": "Crystallinity",
+      "property_as_written": "Crystallinity [%]",
+      "value": "61,9  ± 0,2",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 6",
+      "property": "SIS ratio",
+      "property_as_written": "SIS ratio [%]",
+      "value": "30,1  ± 2,1",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 7",
+      "property": "Low temperature melting peak",
+      "property_as_written": "Low temperature melting peak [°C]",
+      "value": "123,4  ± 0,7",
+      "unit": "°C",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 7",
+      "property": "High temperature",
+      "property_as_written": "High temperature",
+      "value": "137,8  ± 0,7",
+      "unit": "",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 7",
+      "property": "Crystallinity",
+      "property_as_written": "Crystallinity [%]",
+      "value": "59,8  ± 3,0",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 7",
+      "property": "SIS ratio",
+      "property_as_written": "SIS ratio [%]",
+      "value": "34,9  ± 3,1",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 8",
+      "property": "Low temperature melting peak",
+      "property_as_written": "Low temperature melting peak [°C]",
+      "value": "123,9  ± 0,6",
+      "unit": "°C",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 8",
+      "property": "High temperature",
+      "property_as_written": "High temperature",
+      "value": "136,1  ± 0,6",
+      "unit": "",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 8",
+      "property": "Crystallinity",
+      "property_as_written": "Crystallinity [%]",
+      "value": "52,5  ± 3,2",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE 8",
+      "property": "SIS ratio",
+      "property_as_written": "SIS ratio [%]",
+      "value": "51,7  ± 2,3",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE IM",
+      "property": "Low temperature melting peak",
+      "property_as_written": "Low temperature melting peak [°C]",
+      "value": "123,6  ± 0,2",
+      "unit": "°C",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE IM",
+      "property": "High temperature",
+      "property_as_written": "High temperature",
+      "value": "139,4  ± 0,1",
+      "unit": "",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE IM",
+      "property": "Crystallinity",
+      "property_as_written": "Crystallinity [%]",
+      "value": "56,0  ± 1,8",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "R-HDPE IM",
+      "property": "SIS ratio",
+      "property_as_written": "SIS ratio [%]",
+      "value": "23,8  ± 2,2",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "PE 100",
+      "property": "Low temperature melting peak",
+      "property_as_written": "Low temperature melting peak [°C]",
+      "value": "127,1  ± 1,1",
+      "unit": "°C",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "PE 100",
+      "property": "High temperature",
+      "property_as_written": "High temperature",
+      "value": "140,6  ± 0,1",
+      "unit": "",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "PE 100",
+      "property": "Crystallinity",
+      "property_as_written": "Crystallinity [%]",
+      "value": "59,3  ± 1,1",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "PE 100",
+      "property": "SIS ratio",
+      "property_as_written": "SIS ratio [%]",
+      "value": "36,0  ± 2,3",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "PE100 + R-LDPE",
+      "property": "Low temperature melting peak",
+      "property_as_written": "Low temperature melting peak [°C]",
+      "value": "125,9  ± 1,3",
+      "unit": "°C",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "PE100 + R-LDPE",
+      "property": "High temperature",
+      "property_as_written": "High temperature",
+      "value": "139,0  ± 1,7",
+      "unit": "",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "PE100 + R-LDPE",
+      "property": "Crystallinity",
+      "property_as_written": "Crystallinity [%]",
+      "value": "60,7  ± 2,4",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "PE100 + R-LDPE",
+      "property": "SIS ratio",
+      "property_as_written": "SIS ratio [%]",
+      "value": "40,7  ± 0,8",
+      "unit": "%",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "HDPE 1",
+      "property": "NDR 80 °C",
+      "property_as_written": "NDR 80 °C [-]",
+      "value": "6,9 ± 0,1",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 1",
+      "property": "< Gp > 80 °C",
+      "property_as_written": "< Gp > 80 °C [MPa]",
+      "value": "12,4 ± 0,8",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 1",
+      "property": "NDR 23 °C",
+      "property_as_written": "NDR 23 °C [-]",
+      "value": "4,4 ± 0,1",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 1",
+      "property": "< Gp > 23 °C",
+      "property_as_written": "< Gp > 23 °C [MPa]",
+      "value": "55,9 ± 1,6",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 2",
+      "property": "NDR 80 °C",
+      "property_as_written": "NDR 80 °C [-]",
+      "value": "6,4 ± 0,3",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 2",
+      "property": "< Gp > 80 °C",
+      "property_as_written": "< Gp > 80 °C [MPa]",
+      "value": "15,0 ± 0,3",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 2",
+      "property": "NDR 23 °C",
+      "property_as_written": "NDR 23 °C [-]",
+      "value": "4,2 ± 0,1",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 2",
+      "property": "< Gp > 23 °C",
+      "property_as_written": "< Gp > 23 °C [MPa]",
+      "value": "64,1 ± 1,0",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 3",
+      "property": "NDR 80 °C",
+      "property_as_written": "NDR 80 °C [-]",
+      "value": "6,8 ± 0,1",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 3",
+      "property": "< Gp > 80 °C",
+      "property_as_written": "< Gp > 80 °C [MPa]",
+      "value": "14,7 ± 0,1",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 3",
+      "property": "NDR 23 °C",
+      "property_as_written": "NDR 23 °C [-]",
+      "value": "4,2 ± 0,2",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 3",
+      "property": "< Gp > 23 °C",
+      "property_as_written": "< Gp > 23 °C [MPa]",
+      "value": "64,4 ± 1,4",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 4",
+      "property": "NDR 80 °C",
+      "property_as_written": "NDR 80 °C [-]",
+      "value": "6,5 ± 0,2",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 4",
+      "property": "< Gp > 80 °C",
+      "property_as_written": "< Gp > 80 °C [MPa]",
+      "value": "16,6 ± 0,4",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 4",
+      "property": "NDR 23 °C",
+      "property_as_written": "NDR 23 °C [-]",
+      "value": "4,1 ± 0,2",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 4",
+      "property": "< Gp > 23 °C",
+      "property_as_written": "< Gp > 23 °C [MPa]",
+      "value": "69,8 ± 1,8",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 5",
+      "property": "NDR 80 °C",
+      "property_as_written": "NDR 80 °C [-]",
+      "value": "6,7 ± 0,1",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 5",
+      "property": "< Gp > 80 °C",
+      "property_as_written": "< Gp > 80 °C [MPa]",
+      "value": "14,4 ± 0,1",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 5",
+      "property": "NDR 23 °C",
+      "property_as_written": "NDR 23 °C [-]",
+      "value": "4,1 ± 0,1",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 5",
+      "property": "< Gp > 23 °C",
+      "property_as_written": "< Gp > 23 °C [MPa]",
+      "value": "62,3 ± 1,3",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 6",
+      "property": "NDR 80 °C",
+      "property_as_written": "NDR 80 °C [-]",
+      "value": "6,7 ± 0,1",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 6",
+      "property": "< Gp > 80 °C",
+      "property_as_written": "< Gp > 80 °C [MPa]",
+      "value": "15,5 ± 0,4",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 6",
+      "property": "NDR 23 °C",
+      "property_as_written": "NDR 23 °C [-]",
+      "value": "4,2 ± 0,1",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 6",
+      "property": "< Gp > 23 °C",
+      "property_as_written": "< Gp > 23 °C [MPa]",
+      "value": "66,6 ± 0,9",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 7",
+      "property": "NDR 80 °C",
+      "property_as_written": "NDR 80 °C [-]",
+      "value": "6,6 ± 0,2",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 7",
+      "property": "< Gp > 80 °C",
+      "property_as_written": "< Gp > 80 °C [MPa]",
+      "value": "13,2 ± 0,2",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 7",
+      "property": "NDR 23 °C",
+      "property_as_written": "NDR 23 °C [-]",
+      "value": "4,1 ± 0,2",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 7",
+      "property": "< Gp > 23 °C",
+      "property_as_written": "< Gp > 23 °C [MPa]",
+      "value": "59,5 ± 1,4",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 8",
+      "property": "NDR 80 °C",
+      "property_as_written": "NDR 80 °C [-]",
+      "value": "5,5 ± 0,1",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 8",
+      "property": "< Gp > 80 °C",
+      "property_as_written": "< Gp > 80 °C [MPa]",
+      "value": "16,9 ± 0,4",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 8",
+      "property": "NDR 23 °C",
+      "property_as_written": "NDR 23 °C [-]",
+      "value": "3,6 ± 0,1",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE 8",
+      "property": "< Gp > 23 °C",
+      "property_as_written": "< Gp > 23 °C [MPa]",
+      "value": "70,9 ± 0,2",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE IM",
+      "property": "NDR 80 °C",
+      "property_as_written": "NDR 80 °C [-]",
+      "value": "7,2 ± 0,1",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE IM",
+      "property": "< Gp > 80 °C",
+      "property_as_written": "< Gp > 80 °C [MPa]",
+      "value": "11,0 ± 0,3",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE IM",
+      "property": "NDR 23 °C",
+      "property_as_written": "NDR 23 °C [-]",
+      "value": "4,8 ± 0,1",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "HDPE IM",
+      "property": "< Gp > 23 °C",
+      "property_as_written": "< Gp > 23 °C [MPa]",
+      "value": "48,0 ± 1,4",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "PE 100",
+      "property": "NDR 80 °C",
+      "property_as_written": "NDR 80 °C [-]",
+      "value": "6,2 ± 0,1",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "PE 100",
+      "property": "< Gp > 80 °C",
+      "property_as_written": "< Gp > 80 °C [MPa]",
+      "value": "16,4 ± 0,8",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "PE 100",
+      "property": "NDR 23 °C",
+      "property_as_written": "NDR 23 °C [-]",
+      "value": "3,8 ± 0,1",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "PE 100",
+      "property": "< Gp > 23 °C",
+      "property_as_written": "< Gp > 23 °C [MPa]",
+      "value": "69,6 ± 2,1",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "PE100 + R-LDPE",
+      "property": "NDR 80 °C",
+      "property_as_written": "NDR 80 °C [-]",
+      "value": "6,3 ± 0,2",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "PE100 + R-LDPE",
+      "property": "< Gp > 80 °C",
+      "property_as_written": "< Gp > 80 °C [MPa]",
+      "value": "16,0 ± 0,2",
+      "unit": "MPa",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "PE100 + R-LDPE",
+      "property": "NDR 23 °C",
+      "property_as_written": "NDR 23 °C [-]",
+      "value": "3,9 ± 0,2",
+      "unit": "-",
+      "location": "Table 3"
+    },
+    {
+      "sample_name": "PE100 + R-LDPE",
+      "property": "< Gp > 23 °C",
+      "property_as_written": "< Gp > 23 °C [MPa]",
+      "value": "65,1 ± 2,8",
+      "unit": "MPa",
+      "location": "Table 3"
+    }
+  ]
+}

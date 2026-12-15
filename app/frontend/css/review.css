@@ -1,0 +1,138 @@
+/* The review queue.
+   Layout goal: the value and the table it came from must be visible at the same
+   time, without scrolling. Everything else is secondary. */
+
+.progress {
+  height: 6px;
+  background: #eceae4;
+  border-radius: 3px;
+  overflow: hidden;
+  margin: 0.5rem 0 1.25rem;
+}
+.progress > span {
+  display: block;
+  height: 100%;
+  background: #2c5f2d;
+  transition: width 160ms ease-out;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: minmax(300px, 1fr) minmax(320px, 1.15fr);
+  gap: 1rem;
+  align-items: start;
+}
+@media (max-width: 860px) {
+  .review-grid { grid-template-columns: 1fr; }
+}
+
+.value-big {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 1.7rem;
+  line-height: 1.2;
+  margin: 0.15rem 0 0;
+}
+.field-label {
+  font-size: 0.78rem;
+  color: #6b7566;
+  margin-top: 0.75rem;
+}
+.field-value { font-size: 1rem; }
+
+/* Why this record is in the queue. Red because it is the reason to stop and
+   look, not decoration. */
+.reason {
+  border: 1px solid #e3c9c3;
+  background: #fbf1ee;
+  border-radius: 6px;
+  padding: 0.5rem 0.7rem;
+  margin-bottom: 0.4rem;
+}
+.reason b { color: #a5442f; font-weight: 600; }
+.reason p { margin: 0.2rem 0 0; font-size: 0.85rem; color: #4a4a45; }
+
+.evidence-img {
+  width: 100%;
+  border: 1px solid #e2e0d8;
+  border-radius: 6px;
+  background: #fff;
+}
+.evidence-missing {
+  border: 1px dashed #d6d3ca;
+  border-radius: 6px;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  color: #8a887f;
+  font-size: 0.88rem;
+}
+
+/* Actions. The letter hint is deliberately quiet — useful once, invisible after. */
+.actions { display: flex; gap: 0.5rem; flex-wrap: wrap; align-items: center; margin-top: 1rem; }
+.actions .key {
+  opacity: 0.45;
+  margin-left: 0.35rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+.btn-yes { border-color: #9dbb8e; color: #2f5f2f; }
+.btn-no  { border-color: #ddb0a5; color: #a5442f; }
+
+/* A decision already made. Kept visible but quiet — the group asked for
+   rejected rows to stay in the dataset, shown less prominently rather than
+   deleted, so the record of the judgement survives. */
+.settled { opacity: 0.55; }
+.settled:hover { opacity: 1; }
+
+.verdict-pill {
+  display: inline-block;
+  font-size: 0.72rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 10px;
+  background: #eceae4;
+  color: #4a4a45;
+}
+.verdict-pill.good { background: #e3efdb; color: #2f5f2f; }
+.verdict-pill.bad  { background: #f7e6e1; color: #a5442f; }
+
+.done-card { text-align: center; padding: 2rem 1rem; }
+.done-card h2 { margin: 0 0 0.4rem; }
+
+.tier {
+  font-size: 0.72rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 10px;
+  background: #e3efdb;
+  color: #2f5f2f;
+}
+.tier.single { background: #fbf0dc; color: #7a5a12; }
+
+/* The values the two passes proposed. Presented as buttons because picking one
+   is the decision — retyping a number that is already on screen is pointless
+   work and a chance to mistype. */
+.candidates { display: flex; gap: 0.4rem; flex-wrap: wrap; margin: 0.3rem 0 0.2rem; }
+.candidate {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.95rem;
+}
+.candidate.chosen { border-color: #9dbb8e; background: #f2f7ee; }
+
+/* Table images are printed small and a reviewer has to read individual digits
+   off them, so they need to enlarge.
+
+   Width, not transform. The card around this has overflow:auto, which clips a
+   scaled transform and leaves the enlarged part unreachable. Growing the actual
+   width makes the card scroll instead, which is exactly the behaviour wanted. */
+.evidence-img { cursor: zoom-in; width: 100%; }
+.evidence-img.zoomed { cursor: zoom-out; width: 220%; max-width: none; }
+
+/* The keyboard help. A toast was too small and vanished while being read. */
+.keyhelp { margin-top: 1rem; padding: 0.75rem 1rem; }
+.keyhelp dl {
+  display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 0.75rem;
+  margin: 0.4rem 0 0; font-size: 0.86rem;
+}
+.keyhelp dt {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  background: #eceae4; border-radius: 4px; padding: 0 0.4rem; justify-self: start;
+}
+.keyhelp dd { margin: 0; color: #4a4a45; }

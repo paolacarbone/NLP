@@ -1,0 +1,137 @@
+material,property,value,unit,condition,where_it_came_from,status,why_flagged
+0.0,κ [ϵ],1.89,ε,not_reported,"Table 1, row Table, column κ [ϵ]",needs checking,"the paper prints '0.0' in that cell, not '1.89'"
+0.0,C∞,1.82,,not_reported,"Table 1, row Table, column C∞",needs checking,"the paper prints '1. Properties' in that cell, not '1.82'"
+0.0,KS,1.82,σ,not_reported,"Table 1, row Table, column KS [ σ ]",confirmed,
+0.0,p,0.67,σ,not_reported,"Table 1, row Table, column p [σ]",confirmed,
+0.0,<Gp> Longitudinal,2.22,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+0.0,<Gp> Circumferential,2.22,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+0.0,vK,2.22,σ3,not_reported,"Table 1, row Table, column vK [σ3]",confirmed,
+0.0,ρK,0.45,σ−3,not_reported,"Table 1, row Table, column ρK [σ−3]",confirmed,
+0.0,Λ,2.7,,not_reported,"Table 1, row Table, column Λ",confirmed,
+0.0,Zmax,19.7,,not_reported,"Table 1, row Table, column Zmax",confirmed,
+0.0,Ne topo,37.6,,not_reported,"Table 1, row Table, column Ne topo",confirmed,
+0.0,Ne rheo,80.5,,not_reported,"Table 1, row Table, column Ne rheo",confirmed,
+0.0,11.89,42.7,,not_reported,"Table 1, row Table, column 11.89",needs checking,"the paper prints '11.89' in that cell, not '42.7'"
+0.0,17.75,10.77,,not_reported,"Table 1, row Table, column 17.75",needs checking,"the paper prints '17.75' in that cell, not '10.77'"
+0.0,10.77,0.05,,not_reported,"Table 1, row Table, column 10.77",needs checking,not checked against the table — could not find 'Table' / '10.77' in Table 1
+0.5,κ [ϵ],2.12,ε,not_reported,"Table 1, row Table, column κ [ϵ]",needs checking,"the paper prints '0.5' in that cell, not '2.12'"
+0.5,C∞,2.04,,not_reported,"Table 1, row Table, column C∞",needs checking,"the paper prints '1. Properties' in that cell, not '2.04'"
+0.5,KS,2.04,σ,not_reported,"Table 1, row Table, column KS [ σ ]",confirmed,
+0.5,p,0.60,σ,not_reported,"Table 1, row Table, column p [σ]",confirmed,
+0.5,<Gp> Longitudinal,2.49,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+0.5,<Gp> Circumferential,2.49,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+0.5,vK,2.49,σ3,not_reported,"Table 1, row Table, column vK [σ3]",confirmed,
+0.5,ρK,0.40,σ−3,not_reported,"Table 1, row Table, column ρK [σ−3]",confirmed,
+0.5,Λ,3.4,,not_reported,"Table 1, row Table, column Λ",confirmed,
+0.5,Zmax,27.0,,not_reported,"Table 1, row Table, column Zmax",confirmed,
+0.5,Ne topo,28.4,,not_reported,"Table 1, row Table, column Ne topo",confirmed,
+0.5,Ne rheo,58.9,,not_reported,"Table 1, row Table, column Ne rheo",confirmed,
+0.5,10.77,42.7,,not_reported,"Table 1, row Table, column 10.77",needs checking,not checked against the table — could not find 'Table' / '10.77' in Table 1
+0.5,18.04,9.75,,not_reported,"Table 1, row Table, column 18.04",needs checking,"the paper prints '18.04' in that cell, not '9.75'"
+0.5,9.75,0.10,,not_reported,"Table 1, row Table, column 9.75",needs checking,"the paper prints '9.75' in that cell, not '0.10'"
+1.0,κ [ϵ],2.46,ε,not_reported,"Table 1, row Table, column κ [ϵ]",needs checking,"the paper prints '1.0' in that cell, not '2.46'"
+1.0,C∞,2.37,,not_reported,"Table 1, row Table, column C∞",needs checking,"the paper prints '1. Properties' in that cell, not '2.37'"
+1.0,KS,2.37,σ,not_reported,"Table 1, row Table, column KS [ σ ]",confirmed,
+1.0,p,0.51,σ,not_reported,"Table 1, row Table, column p [σ]",confirmed,
+1.0,<Gp> Longitudinal,2.90,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+1.0,<Gp> Circumferential,2.90,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+1.0,vK,2.90,σ3,not_reported,"Table 1, row Table, column vK [σ3]",confirmed,
+1.0,ρK,0.35,σ−3,not_reported,"Table 1, row Table, column ρK [σ−3]",confirmed,
+1.0,Λ,4.6,,not_reported,"Table 1, row Table, column Λ",confirmed,
+1.0,Zmax,39.6,,not_reported,"Table 1, row Table, column Zmax",confirmed,
+1.0,Ne topo,20.6,,not_reported,"Table 1, row Table, column Ne topo",confirmed,
+1.0,Ne rheo,41.1,,not_reported,"Table 1, row Table, column Ne rheo",confirmed,
+1.0,9.69,16.7,,not_reported,"Table 1, row Table, column 9.69",needs checking,not checked against the table — could not find 'Table' / '9.69' in Table 1
+1.0,18.85,8.77,,not_reported,"Table 1, row Table, column 18.85",needs checking,not checked against the table — could not find 'Table' / '18.85' in Table 1
+1.0,8.77,0.22,,not_reported,"Table 1, row Table, column 8.77",needs checking,not checked against the table — could not find 'Table' / '8.77' in Table 1
+1.5,κ [ϵ],2.98,ε,not_reported,"Table 1, row Table, column κ [ϵ]",needs checking,"the paper prints '1.5' in that cell, not '2.98'"
+1.5,C∞,2.88,,not_reported,"Table 1, row Table, column C∞",needs checking,"the paper prints '1. Properties' in that cell, not '2.88'"
+1.5,KS,2.88,σ,not_reported,"Table 1, row Table, column KS [ σ ]",confirmed,
+1.5,p,0.42,σ,not_reported,"Table 1, row Table, column p [σ]",confirmed,
+1.5,<Gp> Longitudinal,3.51,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+1.5,<Gp> Circumferential,3.51,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+1.5,vK,3.51,σ3,not_reported,"Table 1, row Table, column vK [σ3]",confirmed,
+1.5,ρK,0.28,σ−3,not_reported,"Table 1, row Table, column ρK [σ−3]",confirmed,
+1.5,Λ,6.8,,not_reported,"Table 1, row Table, column Λ",confirmed,
+1.5,Zmax,25.7,,not_reported,"Table 1, row Table, column Zmax",confirmed,
+1.5,Ne topo,14.8,,not_reported,"Table 1, row Table, column Ne topo",confirmed,
+1.5,Ne rheo,28.4,,not_reported,"Table 1, row Table, column Ne rheo",confirmed,
+1.5,8.88,9.5,,not_reported,"Table 1, row Table, column 8.88",needs checking,not checked against the table — could not find 'Table' / '8.88' in Table 1
+1.5,20.92,8.04,,not_reported,"Table 1, row Table, column 20.92",needs checking,not checked against the table — could not find 'Table' / '20.92' in Table 1
+1.5,8.04,0.57,,not_reported,"Table 1, row Table, column 8.04",needs checking,"the paper prints '20.92' in that cell, not '0.57'"
+2.0,κ [ϵ],3.59,ε,not_reported,"Table 1, row Table, column κ [ϵ]",needs checking,"the paper prints '2.0' in that cell, not '3.59'"
+2.0,C∞,3.46,,not_reported,"Table 1, row Table, column C∞",needs checking,"the paper prints '1. Properties' in that cell, not '3.46'"
+2.0,KS,3.46,σ,not_reported,"Table 1, row Table, column KS [ σ ]",confirmed,
+2.0,p,0.35,σ,not_reported,"Table 1, row Table, column p [σ]",confirmed,
+2.0,<Gp> Longitudinal,4.22,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+2.0,<Gp> Circumferential,4.22,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+2.0,vK,4.22,σ3,not_reported,"Table 1, row Table, column vK [σ3]",confirmed,
+2.0,ρK,0.24,σ−3,not_reported,"Table 1, row Table, column ρK [σ−3]",confirmed,
+2.0,Λ,9.8,,not_reported,"Table 1, row Table, column Λ",confirmed,
+2.0,Zmax,35.4,,not_reported,"Table 1, row Table, column Zmax",confirmed,
+2.0,Ne topo,10.9,,not_reported,"Table 1, row Table, column Ne topo",confirmed,
+2.0,Ne rheo,20.5,,not_reported,"Table 1, row Table, column Ne rheo",confirmed,
+2.0,5.7,3.6,,not_reported,"Table 1, row Table, column 5.7",needs checking,not checked against the table — could not find 'Table' / '5.7' in Table 1
+2.0,8.26,7.47,,not_reported,"Table 1, row Table, column 8.26",needs checking,not checked against the table — could not find 'Table' / '8.26' in Table 1
+2.0,23.38,7.23,,not_reported,"Table 1, row Table, column 23.38",needs checking,not checked against the table — could not find 'Table' / '23.38' in Table 1
+2.0,7.47,1.37,,not_reported,"Table 1, row Table, column 7.47",needs checking,not checked against the table — could not find 'Table' / '7.47' in Table 1
+2.5,κ [ϵ],4.34,ε,not_reported,"Table 1, row Table, column κ [ϵ]",needs checking,"the paper prints '2.5' in that cell, not '4.34'"
+2.5,C∞,4.18,,not_reported,"Table 1, row Table, column C∞",needs checking,"the paper prints '1. Properties' in that cell, not '4.18'"
+2.5,KS,4.18,σ,not_reported,"Table 1, row Table, column KS [ σ ]",confirmed,
+2.5,p,0.29,σ,not_reported,"Table 1, row Table, column p [σ]",confirmed,
+2.5,<Gp> Longitudinal,5.11,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+2.5,<Gp> Circumferential,5.11,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+2.5,vK,5.11,σ3,not_reported,"Table 1, row Table, column vK [σ3]",confirmed,
+2.5,ρK,0.20,σ−3,not_reported,"Table 1, row Table, column ρK [σ−3]",confirmed,
+2.5,Λ,14.3,,not_reported,"Table 1, row Table, column Λ",confirmed,
+2.5,Zmax,45.8,,not_reported,"Table 1, row Table, column Zmax",confirmed,
+2.5,Ne topo,8.54,,not_reported,"Table 1, row Table, column Ne topo",confirmed,
+2.5,Ne rheo,15.8,,not_reported,"Table 1, row Table, column Ne rheo",confirmed,
+2.5,3.6,3.6,,not_reported,"Table 1, row Table, column 3.6",needs checking,not checked against the table — could not find 'Table' / '3.6' in Table 1
+2.5,7.99,7.23,,not_reported,"Table 1, row Table, column 7.99",needs checking,not checked against the table — could not find 'Table' / '7.99' in Table 1
+2.5,27.37,7.23,,not_reported,"Table 1, row Table, column 27.37",needs checking,not checked against the table — could not find 'Table' / '27.37' in Table 1
+2.5,7.23,3.15,,not_reported,"Table 1, row Table, column 7.23",needs checking,not checked against the table — could not find 'Table' / '7.23' in Table 1
+3.0,κ [ϵ],5.22,ε,not_reported,"Table 1, row Table, column κ [ϵ]",needs checking,"the paper prints '3.0' in that cell, not '5.22'"
+3.0,C∞,5.03,,not_reported,"Table 1, row Table, column C∞",needs checking,"the paper prints '1. Properties' in that cell, not '5.03'"
+3.0,KS,5.03,σ,not_reported,"Table 1, row Table, column KS [ σ ]",confirmed,
+3.0,p,0.24,σ,not_reported,"Table 1, row Table, column p [σ]",confirmed,
+3.0,<Gp> Longitudinal,6.14,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+3.0,<Gp> Circumferential,6.14,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+3.0,vK,6.14,σ3,not_reported,"Table 1, row Table, column vK [σ3]",confirmed,
+3.0,ρK,0.16,σ−3,not_reported,"Table 1, row Table, column ρK [σ−3]",confirmed,
+3.0,Λ,20.7,,not_reported,"Table 1, row Table, column Λ",confirmed,
+3.0,Zmax,55.4,,not_reported,"Table 1, row Table, column Zmax",confirmed,
+3.0,Ne topo,7.11,,not_reported,"Table 1, row Table, column Ne topo",confirmed,
+3.0,Ne rheo,13.2,,not_reported,"Table 1, row Table, column Ne rheo",confirmed,
+3.0,8.0,2.5,,not_reported,"Table 1, row Table, column 8.0",needs checking,not checked against the table — could not find 'Table' / '8.0' in Table 1
+3.0,32.98,7.24,,not_reported,"Table 1, row Table, column 32.98",needs checking,not checked against the table — could not find 'Table' / '32.98' in Table 1
+3.0,7.24,6.56,,not_reported,"Table 1, row Table, column 7.24",needs checking,not checked against the table — could not find 'Table' / '7.24' in Table 1
+3.5,κ [ϵ],6.15,ε,not_reported,"Table 1, row Table, column κ [ϵ]",needs checking,"the paper prints '3.5' in that cell, not '6.15'"
+3.5,C∞,5.93,,not_reported,"Table 1, row Table, column C∞",needs checking,"the paper prints '1. Properties' in that cell, not '5.93'"
+3.5,KS,5.93,σ,not_reported,"Table 1, row Table, column KS [ σ ]",confirmed,
+3.5,p,0.21,σ,not_reported,"Table 1, row Table, column p [σ]",confirmed,
+3.5,<Gp> Longitudinal,7.24,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+3.5,<Gp> Circumferential,7.24,,not_reported,"Table 1, row Table, column <Gp> in MPa",needs checking,not checked against the table — could not find 'Table' / '<Gp> in MPa' in Table 1
+3.5,vK,7.24,σ3,not_reported,"Table 1, row Table, column vK [σ3]",confirmed,
+3.5,ρK,0.14,σ−3,not_reported,"Table 1, row Table, column ρK [σ−3]",confirmed,
+3.5,Λ,28.8,,not_reported,"Table 1, row Table, column Λ",confirmed,
+3.5,Zmax,63.0,,not_reported,"Table 1, row Table, column Zmax",confirmed,
+3.5,Ne topo,6.28,,not_reported,"Table 1, row Table, column Ne topo",confirmed,
+3.5,Ne rheo,11.8,,not_reported,"Table 1, row Table, column Ne rheo",confirmed,
+3.5,1.9,1.9,,not_reported,"Table 1, row Table, column 1.9",needs checking,not checked against the table — could not find 'Table' / '1.9' in Table 1
+3.5,8.2,7.42,,not_reported,"Table 1, row Table, column 8.2",needs checking,not checked against the table — could not find 'Table' / '8.2' in Table 1
+1,α,443 ± 6,,not_reported,"Table 2, row , column method",needs checking,"the paper prints '1' in that cell, not '443 ± 6'"
+1,c1,257 ± 3,,not_reported,"Table 2, row , column ",needs checking,not checked against the table — the record does not say which cell it came from
+1,c2,10.8 ± 0.8,,not_reported,"Table 2, row , column ",needs checking,not checked against the table — the record does not say which cell it came from
+1,c3,4.75 ± 0.08,,not_reported,"Table 2, row , column ",needs checking,not checked against the table — the record does not say which cell it came from
+2,α,512 ± 13,,not_reported,"Table 2, row , column method",needs checking,"the paper prints '2' in that cell, not '512 ± 13'"
+2,c1,297 ± 7,,not_reported,"Table 2, row , column ",needs checking,not checked against the table — the record does not say which cell it came from
+2,c2,0,,not_reported,"Table 2, row , column ",needs checking,not checked against the table — the record does not say which cell it came from
+2,c3,5.81 ± 0.12,,not_reported,"Table 2, row , column ",needs checking,not checked against the table — the record does not say which cell it came from
+RMS,-12.6,-12.6,%,not_reported,"Table 3, row Table, column Experiment",needs checking,not checked against the table — the cell for Table / Experiment holds no number
+RMS,27.2,27.2,%,not_reported,"Table 3, row Table, column for the Various Uniﬁed Expressions",needs checking,not checked against the table — could not find 'Table' / 'for the Various Uniﬁed Expressions' in Table 3
+RMS,-13.4,-13.4,%,not_reported,"Table 3, row Table, column for the Various Uniﬁed Expressions",needs checking,not checked against the table — could not find 'Table' / 'for the Various Uniﬁed Expressions' in Table 3
+RMS,21.0,21.0,%,not_reported,"Table 3, row Table, column for the Various Uniﬁed Expressions",needs checking,not checked against the table — could not find 'Table' / 'for the Various Uniﬁed Expressions' in Table 3
+RMS,-7.0,-7.0,%,not_reported,"Table 3, row Table, column for the Various Uniﬁed Expressions",needs checking,not checked against the table — could not find 'Table' / 'for the Various Uniﬁed Expressions' in Table 3
+RMS,22.5,22.5,%,not_reported,"Table 3, row Table, column for the Various Uniﬁed Expressions",needs checking,not checked against the table — could not find 'Table' / 'for the Various Uniﬁed Expressions' in Table 3
+RMS,25.3,25.3,%,not_reported,"Table 3, row Table, column for the Various Uniﬁed Expressions",needs checking,not checked against the table — could not find 'Table' / 'for the Various Uniﬁed Expressions' in Table 3

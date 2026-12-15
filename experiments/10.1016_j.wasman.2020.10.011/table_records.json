@@ -1,0 +1,74 @@
+{
+  "paper": {
+    "doi": "10.1016/j.wasman.2020.10.011"
+  },
+  "source": "tables",
+  "model": "llama3.1:8b-ctx",
+  "tables": 1,
+  "table_coverage": [
+    {
+      "number": "1",
+      "page": 3,
+      "values_in_table": 4,
+      "counted_by": "cells",
+      "values_extracted": 4,
+      "coverage": 1.0
+    }
+  ],
+  "values_printed_in_tables": 4,
+  "records": [
+    {
+      "sample_id": "Recycled extrusion blow molded PE-HD from detergent bottle bodies",
+      "property": "MFI (g/10 min 1)",
+      "value": "0.34a",
+      "unit": "(g/10 min 1)",
+      "condition": "not_reported",
+      "location": "Table 1, row Materials, column MFI (g/ |  | 10 min 1)",
+      "source_table": "1",
+      "evidence": "Table 1, row Materials, column MFI (g/ |  | 10 min 1)",
+      "property_as_written": "MFI (g/10 min 1)"
+    },
+    {
+      "sample_id": "Recycled injection molded PP from detergent",
+      "property": "MFI (g/10 min 1)",
+      "value": ">20b",
+      "unit": "(g/10 min 1)",
+      "condition": "not_reported",
+      "location": "Table 1, row Materials, column MFI (g/ |  | 10 min 1)",
+      "source_table": "1",
+      "evidence": "Table 1, row Materials, column MFI (g/ |  | 10 min 1)",
+      "property_as_written": "MFI (g/10 min 1)"
+    },
+    {
+      "sample_id": "Oleﬁn Block Copolymer (OBC) as a Compatibilizer",
+      "property": "MFI (g/10 min 1)",
+      "value": "0.53b",
+      "unit": "(g/10 min 1)",
+      "condition": "not_reported",
+      "location": "Table 1, row Materials, column MFI (g/ |  | 10 min 1)",
+      "source_table": "1",
+      "evidence": "Table 1, row Materials, column MFI (g/ |  | 10 min 1)",
+      "property_as_written": "MFI (g/10 min 1)"
+    },
+    {
+      "sample_id": "Virgin PE-HD (Blow Molding Grade)",
+      "property": "MFI (g/10 min 1)",
+      "value": "0.4a",
+      "unit": "(g/10 min 1)",
+      "condition": "not_reported",
+      "location": "Table 1, row Materials, column MFI (g/ |  | 10 min 1)",
+      "source_table": "1",
+      "evidence": "Table 1, row Materials, column MFI (g/ |  | 10 min 1)",
+      "property_as_written": "MFI (g/10 min 1)"
+    }
+  ],
+  "extraction_notes": [
+    "Table 1: dropped 18 record(s) with no value"
+  ],
+  "usage": {
+    "calls": 1,
+    "tokens": 3010,
+    "cost_usd": 0.0,
+    "seconds": 265.0
+  }
+}

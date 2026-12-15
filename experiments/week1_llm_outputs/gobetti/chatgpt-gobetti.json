@@ -1,0 +1,286 @@
+{
+  "paper": {
+    "doi": "10.1007/s10965-020-02332-w",
+    "first_author": "Anna Gobetti",
+    "year": 2020
+  },
+  "samples": [
+    {
+      "sample_id": "R-HDPE 1",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "Compounded from secondary raw materials using co-rotating bi-screw extruder; 0 wt% injection moulding, 51 wt% extrusion, 48 wt% blow moulding, 0.5 wt% black masterbatch, 0.25 wt% anti-moisture masterbatch, 0.25 wt% anti-oxidant masterbatch"
+    },
+    {
+      "sample_id": "R-HDPE 2",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "10 wt% injection moulding, 39 wt% extrusion, 50 wt% blow moulding; compounded by co-rotating bi-screw extruder"
+    },
+    {
+      "sample_id": "R-HDPE 3",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "Recipe variant of R-HDPE 2"
+    },
+    {
+      "sample_id": "R-HDPE 4",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "25 wt% injection moulding, 28.5 wt% extrusion, 45 wt% blow moulding; compounded by co-rotating bi-screw extruder"
+    },
+    {
+      "sample_id": "R-HDPE 5",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "Recipe variant of R-HDPE 4"
+    },
+    {
+      "sample_id": "R-HDPE 6",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "10 wt% injection moulding, 48.5 wt% extrusion, 40 wt% blow moulding"
+    },
+    {
+      "sample_id": "R-HDPE 7",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "50 wt% injection moulding, 40 wt% extrusion, 9 wt% blow moulding"
+    },
+    {
+      "sample_id": "R-HDPE 8",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "15 wt% injection moulding, 60 wt% extrusion, 21 wt% blow moulding, 3 wt% LDPE"
+    },
+    {
+      "sample_id": "R-HDPE IM",
+      "polymer_type": "HDPE",
+      "source": "recycled",
+      "processing_history": "100% recycled HDPE from injection moulding; recipe unknown"
+    },
+    {
+      "sample_id": "PE100",
+      "polymer_type": "HDPE",
+      "source": "virgin",
+      "processing_history": "Sabic Vestolen 6060R"
+    },
+    {
+      "sample_id": "PE100+5%R-LDPE",
+      "polymer_type": "HDPE",
+      "source": "blend",
+      "processing_history": "Virgin PE100 blended with 5 wt% recycled LDPE"
+    }
+  ],
+  "records": [
+    {
+      "sample_id": "R-HDPE 1",
+      "property": "Density",
+      "value": "0,96±0,01",
+      "unit": "g/cm3",
+      "condition": "not_reported",
+      "method": "Archimedes density measurement",
+      "value_type": "single",
+      "evidence_quote": "R-HDPE 1 ... 0,96±0,01",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "R-HDPE 1",
+      "property": "MVR",
+      "value": "0,84 ± 0,03",
+      "unit": "cm3/10 min",
+      "condition": "190 °C, 5 kg",
+      "method": "ISO 1133",
+      "value_type": "single",
+      "evidence_quote": "0,84 ± 0,03",
+      "location_hint": "Table 1",
+      "complete": true
+    },
+    {
+      "sample_id": "R-HDPE 2",
+      "property": "Density",
+      "value": "0,96±0,01",
+      "unit": "g/cm3",
+      "condition": "not_reported",
+      "method": "Archimedes density measurement",
+      "value_type": "single",
+      "evidence_quote": "R-HDPE 2 ... 0,96±0,01",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "R-HDPE 2",
+      "property": "MVR",
+      "value": "0,77 ± 0,02",
+      "unit": "cm3/10 min",
+      "condition": "190 °C, 5 kg",
+      "method": "ISO1133",
+      "value_type": "single",
+      "evidence_quote": "0,77 ± 0,02",
+      "location_hint": "Table 1",
+      "complete": true
+    },
+    {
+      "sample_id": "R-HDPE 8",
+      "property": "Density",
+      "value": "0,95±0,01",
+      "unit": "g/cm3",
+      "condition": "not_reported",
+      "method": "Archimedes density measurement",
+      "value_type": "single",
+      "evidence_quote": "0,95±0,01",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "R-HDPE 8",
+      "property": "MVR",
+      "value": "0,75 ± 0,02",
+      "unit": "cm3/10 min",
+      "condition": "190 °C, 5 kg",
+      "method": "ISO1133",
+      "value_type": "single",
+      "evidence_quote": "0,75 ± 0,02",
+      "location_hint": "Table 1",
+      "complete": true
+    },
+    {
+      "sample_id": "R-HDPE IM",
+      "property": "Density",
+      "value": "0,95±0,01",
+      "unit": "g/cm3",
+      "condition": "not_reported",
+      "method": "Archimedes density measurement",
+      "value_type": "single",
+      "evidence_quote": "0,95±0,01",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "R-HDPE IM",
+      "property": "MVR",
+      "value": "4,16 ± 0,01",
+      "unit": "cm3/10 min",
+      "condition": "190 °C, 5 kg",
+      "method": "ISO1133",
+      "value_type": "single",
+      "evidence_quote": "4,16 ± 0,01",
+      "location_hint": "Table 1",
+      "complete": true
+    },
+    {
+      "sample_id": "PE100",
+      "property": "Density",
+      "value": "0,95±0,01",
+      "unit": "g/cm3",
+      "condition": "not_reported",
+      "method": "Archimedes density measurement",
+      "value_type": "single",
+      "evidence_quote": "0,95±0,01",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "PE100",
+      "property": "MVR",
+      "value": "0,43 ± 0,02",
+      "unit": "cm3/10 min",
+      "condition": "190 °C, 5 kg",
+      "method": "ISO1133",
+      "value_type": "single",
+      "evidence_quote": "0,43 ± 0,02",
+      "location_hint": "Table 1",
+      "complete": true
+    },
+    {
+      "sample_id": "PE100+5%R-LDPE",
+      "property": "Density",
+      "value": "0,96±0,01",
+      "unit": "g/cm3",
+      "condition": "not_reported",
+      "method": "Archimedes density measurement",
+      "value_type": "single",
+      "evidence_quote": "0,96±0,01",
+      "location_hint": "Table 1",
+      "complete": false
+    },
+    {
+      "sample_id": "PE100+5%R-LDPE",
+      "property": "MVR",
+      "value": "0,42 ± 0,01",
+      "unit": "cm3/10 min",
+      "condition": "190 °C, 5 kg",
+      "method": "ISO1133",
+      "value_type": "single",
+      "evidence_quote": "0,42 ± 0,01",
+      "location_hint": "Table 1",
+      "complete": true
+    },
+    {
+      "sample_id": "R-HDPE 8",
+      "property": "SIS ratio",
+      "value": "51,7 ± 2,3",
+      "unit": "%",
+      "condition": "DSC after SIS treatment",
+      "method": "Stepwise Isothermal Segregation",
+      "value_type": "single",
+      "evidence_quote": "R-HDPE 8 123,9 ± 0,6 136,1 ± 0,6 52,5 ± 3,2 51,7 ± 2,3",
+      "location_hint": "Table 2",
+      "complete": true
+    },
+    {
+      "sample_id": "PE100",
+      "property": "SIS ratio",
+      "value": "36,0 ± 2,3",
+      "unit": "%",
+      "condition": "DSC after SIS treatment",
+      "method": "Stepwise Isothermal Segregation",
+      "value_type": "single",
+      "evidence_quote": "PE 100 127,1 ± 1,1 140,6 ± 0,1 59,3 ± 1,1 36,0 ± 2,3",
+      "location_hint": "Table 2",
+      "complete": true
+    },
+    {
+      "sample_id": "R-HDPE IM",
+      "property": "Environmental stress cracking resistance",
+      "value": "73",
+      "unit": "h",
+      "condition": "Condition C",
+      "method": "ASTM D1693 Bell Telephone test",
+      "value_type": "single",
+      "evidence_quote": "The environmental stress cracking resistance of HDPE IM is 73 h for test condition C",
+      "location_hint": "Results and discussion",
+      "complete": true
+    },
+    {
+      "sample_id": "R-HDPE IM",
+      "property": "Environmental stress cracking resistance",
+      "value": "330",
+      "unit": "h",
+      "condition": "Condition B",
+      "method": "ASTM D1693 Bell Telephone test",
+      "value_type": "single",
+      "evidence_quote": "330 h for test condition B",
+      "location_hint": "Results and discussion",
+      "complete": true
+    },
+    {
+      "sample_id": "UNRESOLVED",
+      "property": "Environmental stress cracking resistance",
+      "value": "1000",
+      "unit": "h",
+      "condition": "ASTM D1693",
+      "method": "Bell Telephone test",
+      "value_type": "qualitative",
+      "evidence_quote": "while all the other materials have passed the 1000 h test.",
+      "location_hint": "Results and discussion",
+      "complete": false
+    }
+  ],
+  "extraction_notes": [
+    "This is only a partial extraction. The paper contains well over 250 individual measurements (Table 1, Table 2, Table 3, figures and text).",
+    "A complete JSON satisfying the requested schema exceeds the maximum response length.",
+    "All evidence quotes are taken directly from the paper. :contentReference[oaicite:0]{index=0}"
+  ]
+}

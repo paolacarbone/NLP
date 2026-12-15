@@ -1,0 +1,66 @@
+{
+  "paper": {
+    "doi": "10.1007/s10163-025-02464-5"
+  },
+  "made_by": "generated from the reconstructed table grid (pipeline/make_answer_key.py)",
+  "notes": [
+    "Built from where the words sit on the page, so it is independent of the extractor, the prompt and the model — but not of the grid code itself.",
+    "Covers results tables only. Values stated in prose or figures are not here, so recall against this key is recall against the tables, not the paper."
+  ],
+  "samples": [
+    "New",
+    "Orthogonal cut",
+    "Parallel cut",
+    "Recycled"
+  ],
+  "records": [
+    {
+      "sample_name": "Recycled",
+      "property": "moduli of recycled and < Gp> in MPa Longitudinal",
+      "property_as_written": "moduli of recycled and < Gp> in MPa Longitudinal",
+      "value": "7,55 ± 0,73",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "Recycled",
+      "property": "new EBM PE-HD Circumferential",
+      "property_as_written": "new EBM PE-HD Circumferential",
+      "value": "8,10 ± 1,67",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "New",
+      "property": "moduli of recycled and < Gp> in MPa Longitudinal",
+      "property_as_written": "moduli of recycled and < Gp> in MPa Longitudinal",
+      "value": "12,69 ± 1,00",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "New",
+      "property": "new EBM PE-HD Circumferential",
+      "property_as_written": "new EBM PE-HD Circumferential",
+      "value": "17,02 ± 1,08",
+      "unit": "",
+      "location": "Table 1"
+    },
+    {
+      "sample_name": "Parallel cut",
+      "property": "Mean ± Std. Dev 1120 ± 67% 1130 ± 75%",
+      "property_as_written": "Mean ± Std. Dev 1120 ± 67% 1130 ± 75%",
+      "value": "1232 ± 57",
+      "unit": "",
+      "location": "Table 2"
+    },
+    {
+      "sample_name": "Orthogonal cut",
+      "property": "MPa Mean ± Std. Dev 23 ± 1 MPa 24 ± 1 MPa",
+      "property_as_written": "MPa Mean ± Std. Dev 23 ± 1 MPa 24 ± 1 MPa",
+      "value": "22 ± 1",
+      "unit": "",
+      "location": "Table 2"
+    }
+  ]
+}

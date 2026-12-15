@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Paper — Polymer data review</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <header class="app">
+    <h1><a href="/">Polymer data review</a></h1>
+    <span class="spacer"></span>
+    <label class="who">
+      Reviewer
+      <input type="text" id="editor" placeholder="your name" autocomplete="off">
+    </label>
+  </header>
+
+  <main>
+    <div class="crumb"><a href="/">← All papers</a></div>
+    <h2 class="title" id="paper-title">Loading…</h2>
+    <div class="meta" id="paper-meta"></div>
+
+    <p><a class="btn solid" id="review-link" href="#">Review what needs checking</a>
+      <span class="small muted">— goes through the doubtful records one at a time, with the table beside each value</span></p>
+
+    <div class="tiles" id="tiles"></div>
+
+    <details class="help">
+      <summary>How to review this page</summary>
+      <div>
+        <strong>Materials</strong> lists every plastic sample the paper measured, with the
+        description extracted for it. <strong>Measurements</strong> lists every value found,
+        each tied to one material.
+        <strong>Tables in the paper</strong> shows every table exactly as printed, so you can
+        check a value against its source without opening the PDF.
+        The <em>Checks</em> column shows what the automatic verification concluded: “verified”,
+        “failed” (worth a proper look — such rows also carry a red edge), or “not checked” where
+        that step has not run yet.
+        Click any cell to correct it, and set a verdict from the dropdown. Confirmed rows turn
+        green. Your name (top right) is recorded with every change, and the AI's original value
+        is always kept.
+      </div>
+    </details>
+
+    <div class="tabs">
+      <button class="tab on" data-tab="records">Measurements</button>
+      <button class="tab" data-tab="samples">Materials</button>
+      <button class="tab" data-tab="tables">Tables in the paper</button>
+    </div>
+
+    <!-- Measurements ------------------------------------------------------ -->
+    <section id="tab-records">
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="Search material, property, value…">
+        <button class="chip on" data-filter="all">All</button>
+        <button class="chip" data-filter="failed">Checks failed</button>
+        <button class="chip" data-filter="unchecked">Not checked</button>
+        <button class="chip" data-filter="unreviewed">Not yet reviewed</button>
+        <button class="chip" data-filter="corrected">Corrected</button>
+        <span class="grow"></span>
+        <span class="small muted" id="record-count"></span>
+      </div>
+      <div class="card">
+        <table id="records">
+          <thead>
+            <tr>
+              <th>Material</th>
+              <th>Property</th>
+              <th>Value</th>
+              <th>Unit</th>
+              <th>Condition</th>
+              <th>Method</th>
+              <th>Confidence</th>
+              <th>Checks</th>
+              <th>Verdict</th>
+              <th>Note</th>
+              <th>Source</th>
+            </tr>
+          </thead>
+          <tbody><tr><td colspan="10" class="state">Loading…</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Materials --------------------------------------------------------- -->
+    <section id="tab-samples" hidden>
+      <div class="toolbar">
+        <span class="small muted">Every field here is editable. Columns come from the data,
+          so a new description field appears automatically.</span>
+      </div>
+      <div class="card">
+        <table id="samples">
+          <thead><tr><th>Material</th></tr></thead>
+          <tbody><tr><td class="state">Loading…</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Tables printed in the paper --------------------------------------- -->
+    <section id="tab-tables" hidden>
+      <div class="toolbar">
+        <span class="small muted">Every table in the paper, cropped straight from the PDF —
+          useful for checking an extracted value against the printed source.</span>
+      </div>
+      <div id="tables-list"></div>
+    </section>
+  </main>
+
+  <script type="module" src="/static/js/paper-detail.js"></script>
+</body>
+</html>

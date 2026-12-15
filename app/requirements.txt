@@ -1,0 +1,33 @@
+# Dependencies for the app and the extraction pipeline.
+# Versions intentionally unpinned; pin them once it runs (pip freeze > requirements.lock).
+
+# --- 1. Backend core ---
+fastapi                 # the web API framework
+uvicorn[standard]       # the server that runs FastAPI locally and in deployment
+
+# --- 2. Config ---
+pydantic-settings       # reads settings from .env into a typed object
+python-dotenv           # loads .env during local development
+
+# --- 3. The language model ---
+# The pipeline talks to Ollama through the OpenAI client, because Ollama serves an
+# OpenAI-compatible API — so this is needed even though nothing here calls OpenAI
+# and no API key is involved. It was missing, and the README papered over that with
+# a separate `pip install openai`, which meant a clean install did not work.
+openai
+
+# --- 4. Performance ---
+cachetools              # TTL caching in front of slow lookups
+
+# --- 5. External metadata ---
+httpx                   # async HTTP client, used for Crossref DOI lookups
+
+# --- 6. PDFs ---
+pymupdf                 # table finding, grid reconstruction, text extraction
+
+# --- 7. Tests ---
+pytest
+
+# Removed: gspread and google-auth, listed here as "Google Sheets (the datastore)".
+# The datastore is SQLite and has been for some time — see app/backend/store.py.
+# They pulled in a Google service-account dependency the project does not use.
